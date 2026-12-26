@@ -1,0 +1,1 @@
+local m=workspace.GravityUmbrella.TimeProduction.BirthdayDecor;local b=m.Banner;b.Position+=Vector3.new(0,-.54,-.12);local g=b:FindFirstChildWhichIsA("SurfaceGui");g.LightInfluence=.75;g.AlwaysOnTop=false;return "birthday banner layout polished"

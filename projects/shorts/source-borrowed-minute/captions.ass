@@ -1,0 +1,154 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Arial,48,&H00FFFFFF,&H0000CCFF,&H0010161B,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,55,55,220,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.18,0:00:01.14,Main,,0,0,0,,TODAY, EVERY {\c&H43D8FF&}CLOCK{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.14,0:00:01.89,Main,,0,0,0,,IN TOWN STOPPED
+Dialogue: 0,0:00:01.89,0:00:03.13,Main,,0,0,0,,BUT SOMEBODY'S OVEN
+Dialogue: 0,0:00:03.13,0:00:03.78,Main,,0,0,0,,WAS STILL TICKING
+Dialogue: 0,0:00:04.00,0:00:04.60,Main,,0,0,0,,IN THIS TOWN,
+Dialogue: 0,0:00:04.60,0:00:05.30,Main,,0,0,0,,YOU CAN BORROW
+Dialogue: 0,0:00:05.30,0:00:05.89,Main,,0,0,0,,A {\c&H43D8FF&}MINUTE{\c&HFFFFFF&} FROM
+Dialogue: 0,0:00:05.89,0:00:06.50,Main,,0,0,0,,THE GIANT {\c&H43D8FF&}CLOCK{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.50,0:00:07.19,Main,,0,0,0,,IN THE SQUARE
+Dialogue: 0,0:00:07.19,0:00:07.99,Main,,0,0,0,,JUST REMEMBER TO
+Dialogue: 0,0:00:07.99,0:00:08.56,Main,,0,0,0,,RETURN IT
+Dialogue: 0,0:00:08.77,0:00:09.51,Main,,0,0,0,,I NEEDED ONE
+Dialogue: 0,0:00:09.51,0:00:10.46,Main,,0,0,0,,EXTRA {\c&H43D8FF&}MINUTE{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:10.46,0:00:11.52,Main,,0,0,0,,DELIVER FLOUR TO
+Dialogue: 0,0:00:11.52,0:00:12.30,Main,,0,0,0,,THE BAKERY I
+Dialogue: 0,0:00:12.30,0:00:13.01,Main,,0,0,0,,PRESSED THE {\c&H43D8FF&}CLOCK{\c&HFFFFFF&},
+Dialogue: 0,0:00:13.01,0:00:13.70,Main,,0,0,0,,AND A LITTLE
+Dialogue: 0,0:00:13.70,0:00:14.34,Main,,0,0,0,,GOLD TOKEN FELL
+Dialogue: 0,0:00:14.34,0:00:14.64,Main,,0,0,0,,OUT
+Dialogue: 0,0:00:14.85,0:00:15.58,Main,,0,0,0,,THE STREET SLOWED
+Dialogue: 0,0:00:15.58,0:00:16.25,Main,,0,0,0,,DOWN MY FRIEND
+Dialogue: 0,0:00:16.25,0:00:17.00,Main,,0,0,0,,HELD A DOOR
+Dialogue: 0,0:00:17.00,0:00:17.64,Main,,0,0,0,,OPEN, AND I
+Dialogue: 0,0:00:17.64,0:00:18.87,Main,,0,0,0,,RUSHED INSIDE JUST
+Dialogue: 0,0:00:18.87,0:00:19.83,Main,,0,0,0,,BEFORE THE FLOUR
+Dialogue: 0,0:00:19.83,0:00:20.18,Main,,0,0,0,,SHOP SHUT
+Dialogue: 0,0:00:20.39,0:00:21.12,Main,,0,0,0,,WHEN WE REACHED
+Dialogue: 0,0:00:21.12,0:00:22.11,Main,,0,0,0,,THE BAKERY, THERE
+Dialogue: 0,0:00:22.11,0:00:22.84,Main,,0,0,0,,WERE DOZENS OF
+Dialogue: 0,0:00:22.84,0:00:23.83,Main,,0,0,0,,GOLD {\c&H43D8FF&}TOKENS{\c&HFFFFFF&} STACKED
+Dialogue: 0,0:00:23.83,0:00:24.38,Main,,0,0,0,,BY THE OVEN
+Dialogue: 0,0:00:24.38,0:00:25.06,Main,,0,0,0,,THE BAKER WAS
+Dialogue: 0,0:00:25.06,0:00:26.02,Main,,0,0,0,,COVERED IN FLOUR
+Dialogue: 0,0:00:26.23,0:00:26.77,Main,,0,0,0,,SHE WAS TRYING
+Dialogue: 0,0:00:26.77,0:00:27.71,Main,,0,0,0,,TO FINISH ONE
+Dialogue: 0,0:00:27.71,0:00:28.45,Main,,0,0,0,,BIG {\c&H43D8FF&}BIRTHDAY{\c&HFFFFFF&} {\c&H43D8FF&}CAKE{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.45,0:00:29.16,Main,,0,0,0,,THE {\c&H43D8FF&}CLOCK{\c&HFFFFFF&} SAID
+Dialogue: 0,0:00:29.16,0:00:29.72,Main,,0,0,0,,SHE ONLY HAD
+Dialogue: 0,0:00:29.72,0:00:30.65,Main,,0,0,0,,THREE MINUTES LEFT
+Dialogue: 0,0:00:30.86,0:00:31.53,Main,,0,0,0,,SO SHE BORROWED
+Dialogue: 0,0:00:31.53,0:00:32.81,Main,,0,0,0,,ANOTHER {\c&H43D8FF&}MINUTE{\c&HFFFFFF&} THEN
+Dialogue: 0,0:00:32.81,0:00:33.63,Main,,0,0,0,,ANOTHER THEN ENOUGH
+Dialogue: 0,0:00:33.63,0:00:34.46,Main,,0,0,0,,MINUTES TO FILL
+Dialogue: 0,0:00:34.46,0:00:35.30,Main,,0,0,0,,AN ENTIRE MIXING
+Dialogue: 0,0:00:35.30,0:00:35.55,Main,,0,0,0,,BOWL
+Dialogue: 0,0:00:35.76,0:00:36.77,Main,,0,0,0,,SUDDENLY, THE SCHOOL
+Dialogue: 0,0:00:36.77,0:00:37.53,Main,,0,0,0,,BELL FROZE HALFWAY
+Dialogue: 0,0:00:37.53,0:00:38.35,Main,,0,0,0,,THROUGH RINGING THE
+Dialogue: 0,0:00:38.35,0:00:39.11,Main,,0,0,0,,BUS STOPPED AT
+Dialogue: 0,0:00:39.11,0:00:40.16,Main,,0,0,0,,A CROSSWALK EVEN
+Dialogue: 0,0:00:40.16,0:00:40.96,Main,,0,0,0,,THE FOUNTAIN STOPPED
+Dialogue: 0,0:00:40.96,0:00:41.56,Main,,0,0,0,,IN MIDAIR
+Dialogue: 0,0:00:41.78,0:00:42.39,Main,,0,0,0,,I RAN BACK
+Dialogue: 0,0:00:42.39,0:00:42.96,Main,,0,0,0,,TO THE GIANT
+Dialogue: 0,0:00:42.96,0:00:43.84,Main,,0,0,0,,{\c&H43D8FF&}CLOCK{\c&HFFFFFF&} AND DROPPED
+Dialogue: 0,0:00:43.84,0:00:44.63,Main,,0,0,0,,IN MY GOLD
+Dialogue: 0,0:00:44.63,0:00:45.47,Main,,0,0,0,,TOKEN IT SPUN
+Dialogue: 0,0:00:45.47,0:00:46.33,Main,,0,0,0,,AROUND AND CAME
+Dialogue: 0,0:00:46.33,0:00:47.17,Main,,0,0,0,,STRAIGHT BACK OUT
+Dialogue: 0,0:00:47.38,0:00:48.08,Main,,0,0,0,,A LITTLE SIGN
+Dialogue: 0,0:00:48.08,0:00:48.60,Main,,0,0,0,,LIT UP RETURN
+Dialogue: 0,0:00:48.60,0:00:49.42,Main,,0,0,0,,ALL THE BORROWED
+Dialogue: 0,0:00:49.42,0:00:50.27,Main,,0,0,0,,MINUTES, AND THE
+Dialogue: 0,0:00:50.27,0:00:51.02,Main,,0,0,0,,TOWN CAN MOVE
+Dialogue: 0,0:00:51.02,0:00:51.33,Main,,0,0,0,,AGAIN
+Dialogue: 0,0:00:51.54,0:00:52.15,Main,,0,0,0,,WE RAN BACK
+Dialogue: 0,0:00:52.15,0:00:52.87,Main,,0,0,0,,TO THE BAKERY
+Dialogue: 0,0:00:52.87,0:00:53.82,Main,,0,0,0,,THE BAKER LOOKED
+Dialogue: 0,0:00:53.82,0:00:54.86,Main,,0,0,0,,AT THE UNFINISHED
+Dialogue: 0,0:00:54.86,0:00:55.56,Main,,0,0,0,,{\c&H43D8FF&}CAKE{\c&HFFFFFF&}, THEN AT
+Dialogue: 0,0:00:55.56,0:00:55.93,Main,,0,0,0,,HER BOWL OF
+Dialogue: 0,0:00:55.93,0:00:56.71,Main,,0,0,0,,{\c&H43D8FF&}TOKENS{\c&HFFFFFF&} SHE DIDN'T
+Dialogue: 0,0:00:56.71,0:00:57.26,Main,,0,0,0,,KNOW WHAT TO
+Dialogue: 0,0:00:57.26,0:00:57.53,Main,,0,0,0,,DO
+Dialogue: 0,0:00:57.74,0:00:58.48,Main,,0,0,0,,MY FRIEND PICKED
+Dialogue: 0,0:00:58.48,0:00:59.23,Main,,0,0,0,,UP A ROLLING
+Dialogue: 0,0:00:59.23,0:00:59.92,Main,,0,0,0,,PIN I GRABBED
+Dialogue: 0,0:00:59.92,0:01:00.50,Main,,0,0,0,,A PIPING BAG
+Dialogue: 0,0:01:00.50,0:01:01.21,Main,,0,0,0,,WE DECIDED TO
+Dialogue: 0,0:01:01.21,0:01:02.25,Main,,0,0,0,,FINISH IT TOGETHER,
+Dialogue: 0,0:01:02.25,0:01:02.98,Main,,0,0,0,,WITH NO EXTRA
+Dialogue: 0,0:01:02.98,0:01:03.52,Main,,0,0,0,,MINUTES
+Dialogue: 0,0:01:03.74,0:01:04.43,Main,,0,0,0,,A GIRL CARRIED
+Dialogue: 0,0:01:04.43,0:01:05.32,Main,,0,0,0,,CANDLES ACROSS THE
+Dialogue: 0,0:01:05.32,0:01:06.48,Main,,0,0,0,,COUNTER A NEIGHBOR
+Dialogue: 0,0:01:06.48,0:01:07.07,Main,,0,0,0,,PUT THE TRAYS
+Dialogue: 0,0:01:07.07,0:01:07.77,Main,,0,0,0,,IN THE OVEN
+Dialogue: 0,0:01:07.77,0:01:08.94,Main,,0,0,0,,THE DELIVERY DRIVER
+Dialogue: 0,0:01:08.94,0:01:09.43,Main,,0,0,0,,BROUGHT A BOX
+Dialogue: 0,0:01:09.43,0:01:10.31,Main,,0,0,0,,OF STRAWBERRIES
+Dialogue: 0,0:01:10.52,0:01:11.30,Main,,0,0,0,,THEN MY {\c&H43D8FF&}CAKE{\c&HFFFFFF&}
+Dialogue: 0,0:01:11.30,0:01:11.88,Main,,0,0,0,,LAYER SLID RIGHT
+Dialogue: 0,0:01:11.88,0:01:12.60,Main,,0,0,0,,OFF THE TABLE
+Dialogue: 0,0:01:12.60,0:01:13.10,Main,,0,0,0,,I CAUGHT IT
+Dialogue: 0,0:01:13.10,0:01:13.73,Main,,0,0,0,,WITH BOTH HANDS
+Dialogue: 0,0:01:13.73,0:01:14.60,Main,,0,0,0,,BEFORE IT HIT
+Dialogue: 0,0:01:14.60,0:01:15.12,Main,,0,0,0,,THE FLOOR
+Dialogue: 0,0:01:15.33,0:01:16.06,Main,,0,0,0,,WE STACKED IT,
+Dialogue: 0,0:01:16.06,0:01:16.88,Main,,0,0,0,,SPREAD THE ICING,
+Dialogue: 0,0:01:16.88,0:01:17.71,Main,,0,0,0,,AND PLACED THE
+Dialogue: 0,0:01:17.71,0:01:18.71,Main,,0,0,0,,LAST STRAWBERRY ON
+Dialogue: 0,0:01:18.71,0:01:19.29,Main,,0,0,0,,TOP THE BAKER
+Dialogue: 0,0:01:19.29,0:01:20.23,Main,,0,0,0,,FINALLY TOOK HER
+Dialogue: 0,0:01:20.23,0:01:20.90,Main,,0,0,0,,HANDS OFF THE
+Dialogue: 0,0:01:20.90,0:01:21.50,Main,,0,0,0,,MIXING BOWL
+Dialogue: 0,0:01:21.71,0:01:22.78,Main,,0,0,0,,WE CARRIED EVERY
+Dialogue: 0,0:01:22.78,0:01:23.40,Main,,0,0,0,,GOLD TOKEN BACK
+Dialogue: 0,0:01:23.40,0:01:24.05,Main,,0,0,0,,TO THE {\c&H43D8FF&}CLOCK{\c&HFFFFFF&}
+Dialogue: 0,0:01:24.05,0:01:24.68,Main,,0,0,0,,MY FRIEND LIFTED
+Dialogue: 0,0:01:24.68,0:01:25.18,Main,,0,0,0,,THE BOWL, AND
+Dialogue: 0,0:01:25.18,0:01:25.95,Main,,0,0,0,,I TIPPED THE
+Dialogue: 0,0:01:25.95,0:01:26.94,Main,,0,0,0,,MINUTES INSIDE
+Dialogue: 0,0:01:27.14,0:01:27.78,Main,,0,0,0,,THE SCHOOL BELL
+Dialogue: 0,0:01:27.78,0:01:28.70,Main,,0,0,0,,FINISHED RINGING THE
+Dialogue: 0,0:01:28.70,0:01:29.74,Main,,0,0,0,,BUS PULLED AWAY
+Dialogue: 0,0:01:29.74,0:01:30.30,Main,,0,0,0,,AND THE FOUNTAIN
+Dialogue: 0,0:01:30.30,0:01:31.16,Main,,0,0,0,,SPLASHED ME RIGHT
+Dialogue: 0,0:01:31.16,0:01:31.80,Main,,0,0,0,,IN THE FACE
+Dialogue: 0,0:01:32.01,0:01:32.73,Main,,0,0,0,,WHEN WE REACHED
+Dialogue: 0,0:01:32.73,0:01:33.60,Main,,0,0,0,,THE BAKERY AGAIN,
+Dialogue: 0,0:01:33.60,0:01:34.79,Main,,0,0,0,,EVERYONE WAS HIDING
+Dialogue: 0,0:01:34.79,0:01:35.59,Main,,0,0,0,,BEHIND THE COUNTER
+Dialogue: 0,0:01:35.59,0:01:36.46,Main,,0,0,0,,THEN THEY JUMPED
+Dialogue: 0,0:01:36.46,0:01:36.88,Main,,0,0,0,,OUT AND SANG
+Dialogue: 0,0:01:36.88,0:01:37.78,Main,,0,0,0,,HAPPY {\c&H43D8FF&}BIRTHDAY{\c&HFFFFFF&} TO
+Dialogue: 0,0:01:37.78,0:01:38.24,Main,,0,0,0,,THE BAKER
+Dialogue: 0,0:01:38.44,0:01:39.43,Main,,0,0,0,,SHE HAD FORGOTTEN
+Dialogue: 0,0:01:39.43,0:01:40.12,Main,,0,0,0,,HER OWN {\c&H43D8FF&}BIRTHDAY{\c&HFFFFFF&}
+Dialogue: 0,0:01:40.12,0:01:40.76,Main,,0,0,0,,THE LITTLE GIRL
+Dialogue: 0,0:01:40.76,0:01:41.48,Main,,0,0,0,,SHE WAS BAKING
+Dialogue: 0,0:01:41.48,0:01:42.11,Main,,0,0,0,,FOR HAD BEEN
+Dialogue: 0,0:01:42.11,0:01:43.24,Main,,0,0,0,,PLANNING THIS SURPRISE
+Dialogue: 0,0:01:43.24,0:01:43.59,Main,,0,0,0,,ALL WEEK
+Dialogue: 0,0:01:43.80,0:01:44.34,Main,,0,0,0,,THE GIANT {\c&H43D8FF&}CLOCK{\c&HFFFFFF&}
+Dialogue: 0,0:01:44.34,0:01:45.38,Main,,0,0,0,,AWARDED THE BAKER
+Dialogue: 0,0:01:45.38,0:01:46.46,Main,,0,0,0,,ONE MORE {\c&H43D8FF&}MINUTE{\c&HFFFFFF&}
+Dialogue: 0,0:01:46.46,0:01:47.36,Main,,0,0,0,,THIS TIME, SHE
+Dialogue: 0,0:01:47.36,0:01:47.94,Main,,0,0,0,,DIDN'T BORROW IT
+Dialogue: 0,0:01:47.94,0:01:48.59,Main,,0,0,0,,SHE SAT DOWN,
+Dialogue: 0,0:01:48.59,0:01:49.38,Main,,0,0,0,,ATE A SLICE
+Dialogue: 0,0:01:49.38,0:01:50.12,Main,,0,0,0,,OF {\c&H43D8FF&}CAKE{\c&HFFFFFF&}, AND
+Dialogue: 0,0:01:50.12,0:01:50.60,Main,,0,0,0,,TOOK IT FOR
+Dialogue: 0,0:01:50.60,0:01:51.01,Main,,0,0,0,,HERSELF

@@ -1,0 +1,127 @@
+{
+  "voice": "am_adam",
+  "duration": 111.66666666666667,
+  "words": 408,
+  "lines": [
+    {
+      "key": "hook",
+      "text": "Today, every clock in town stopped. But somebody's oven was still ticking.",
+      "start": 0.18,
+      "end": 3.7853
+    },
+    {
+      "key": "world",
+      "text": "In this town, you can borrow a minute from the giant clock in the square. Just remember to return it.",
+      "start": 3.9953,
+      "end": 8.5607
+    },
+    {
+      "key": "work",
+      "text": "I needed one extra minute to deliver flour to the bakery. I pressed the clock, and a little gold token fell out.",
+      "start": 8.7707,
+      "end": 14.6373
+    },
+    {
+      "key": "token",
+      "text": "The street slowed down. My friend held a door open, and I rushed inside just before the flour shop shut.",
+      "start": 14.8473,
+      "end": 20.1807
+    },
+    {
+      "key": "bakery",
+      "text": "When we reached the bakery, there were dozens of gold tokens stacked by the oven. The baker was covered in flour.",
+      "start": 20.3907,
+      "end": 26.0227
+    },
+    {
+      "key": "why",
+      "text": "She was trying to finish one big birthday cake. The clock said she only had three minutes left.",
+      "start": 26.2327,
+      "end": 30.6487
+    },
+    {
+      "key": "borrow",
+      "text": "So she borrowed another minute. Then another. Then enough minutes to fill an entire mixing bowl.",
+      "start": 30.8587,
+      "end": 35.552
+    },
+    {
+      "key": "freeze",
+      "text": "Suddenly, the school bell froze halfway through ringing. The bus stopped at a crosswalk. Even the fountain stopped in midair.",
+      "start": 35.762,
+      "end": 41.5647
+    },
+    {
+      "key": "escape",
+      "text": "I ran back to the giant clock and dropped in my gold token. It spun around and came straight back out.",
+      "start": 41.7747,
+      "end": 47.172
+    },
+    {
+      "key": "rule",
+      "text": "A little sign lit up. Return all the borrowed minutes, and the town can move again.",
+      "start": 47.382,
+      "end": 51.3287
+    },
+    {
+      "key": "offer",
+      "text": "We ran back to the bakery. The baker looked at the unfinished cake, then at her bowl of tokens. She didn't know what to do.",
+      "start": 51.5387,
+      "end": 57.5333
+    },
+    {
+      "key": "helper",
+      "text": "My friend picked up a rolling pin. I grabbed a piping bag. We decided to finish it together, with no extra minutes.",
+      "start": 57.7433,
+      "end": 63.5247
+    },
+    {
+      "key": "teams",
+      "text": "A girl carried candles across the counter. A neighbor put the trays in the oven. The delivery driver brought a box of strawberries.",
+      "start": 63.7347,
+      "end": 70.3053
+    },
+    {
+      "key": "spill",
+      "text": "Then my cake layer slid right off the table. I caught it with both hands before it hit the floor.",
+      "start": 70.5153,
+      "end": 75.1233
+    },
+    {
+      "key": "finish",
+      "text": "We stacked it, spread the icing, and placed the last strawberry on top. The baker finally took her hands off the mixing bowl.",
+      "start": 75.3333,
+      "end": 81.4987
+    },
+    {
+      "key": "return",
+      "text": "We carried every gold token back to the clock. My friend lifted the bowl, and I tipped the minutes inside.",
+      "start": 81.7087,
+      "end": 86.9353
+    },
+    {
+      "key": "restart",
+      "text": "The school bell finished ringing. The bus pulled away. And the fountain splashed me right in the face.",
+      "start": 87.1453,
+      "end": 91.796
+    },
+    {
+      "key": "reveal",
+      "text": "When we reached the bakery again, everyone was hiding behind the counter. Then they jumped out and sang happy birthday to the baker.",
+      "start": 92.006,
+      "end": 98.2353
+    },
+    {
+      "key": "meaning",
+      "text": "She had forgotten her own birthday. The little girl she was baking for had been planning this surprise all week.",
+      "start": 98.4453,
+      "end": 103.5867
+    },
+    {
+      "key": "end",
+      "text": "The giant clock awarded the baker one more minute. This time, she didn't borrow it. She sat down, ate a slice of cake, and took it for herself.",
+      "start": 103.7967,
+      "end": 111.0073
+    }
+  ]
+}

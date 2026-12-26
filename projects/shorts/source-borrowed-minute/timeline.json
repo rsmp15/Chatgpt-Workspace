@@ -1,0 +1,846 @@
+{
+  "voice": "am_adam",
+  "duration": 111.66666666666667,
+  "words": 408,
+  "lines": [
+    {
+      "key": "hook",
+      "text": "Today, every clock in town stopped. But somebody's oven was still ticking.",
+      "start": 0.18,
+      "end": 3.7853
+    },
+    {
+      "key": "world",
+      "text": "In this town, you can borrow a minute from the giant clock in the square. Just remember to return it.",
+      "start": 3.9953,
+      "end": 8.5607
+    },
+    {
+      "key": "work",
+      "text": "I needed one extra minute to deliver flour to the bakery. I pressed the clock, and a little gold token fell out.",
+      "start": 8.7707,
+      "end": 14.6373
+    },
+    {
+      "key": "token",
+      "text": "The street slowed down. My friend held a door open, and I rushed inside just before the flour shop shut.",
+      "start": 14.8473,
+      "end": 20.1807
+    },
+    {
+      "key": "bakery",
+      "text": "When we reached the bakery, there were dozens of gold tokens stacked by the oven. The baker was covered in flour.",
+      "start": 20.3907,
+      "end": 26.0227
+    },
+    {
+      "key": "why",
+      "text": "She was trying to finish one big birthday cake. The clock said she only had three minutes left.",
+      "start": 26.2327,
+      "end": 30.6487
+    },
+    {
+      "key": "borrow",
+      "text": "So she borrowed another minute. Then another. Then enough minutes to fill an entire mixing bowl.",
+      "start": 30.8587,
+      "end": 35.552
+    },
+    {
+      "key": "freeze",
+      "text": "Suddenly, the school bell froze halfway through ringing. The bus stopped at a crosswalk. Even the fountain stopped in midair.",
+      "start": 35.762,
+      "end": 41.5647
+    },
+    {
+      "key": "escape",
+      "text": "I ran back to the giant clock and dropped in my gold token. It spun around and came straight back out.",
+      "start": 41.7747,
+      "end": 47.172
+    },
+    {
+      "key": "rule",
+      "text": "A little sign lit up. Return all the borrowed minutes, and the town can move again.",
+      "start": 47.382,
+      "end": 51.3287
+    },
+    {
+      "key": "offer",
+      "text": "We ran back to the bakery. The baker looked at the unfinished cake, then at her bowl of tokens. She didn't know what to do.",
+      "start": 51.5387,
+      "end": 57.5333
+    },
+    {
+      "key": "helper",
+      "text": "My friend picked up a rolling pin. I grabbed a piping bag. We decided to finish it together, with no extra minutes.",
+      "start": 57.7433,
+      "end": 63.5247
+    },
+    {
+      "key": "teams",
+      "text": "A girl carried candles across the counter. A neighbor put the trays in the oven. The delivery driver brought a box of strawberries.",
+      "start": 63.7347,
+      "end": 70.3053
+    },
+    {
+      "key": "spill",
+      "text": "Then my cake layer slid right off the table. I caught it with both hands before it hit the floor.",
+      "start": 70.5153,
+      "end": 75.1233
+    },
+    {
+      "key": "finish",
+      "text": "We stacked it, spread the icing, and placed the last strawberry on top. The baker finally took her hands off the mixing bowl.",
+      "start": 75.3333,
+      "end": 81.4987
+    },
+    {
+      "key": "return",
+      "text": "We carried every gold token back to the clock. My friend lifted the bowl, and I tipped the minutes inside.",
+      "start": 81.7087,
+      "end": 86.9353
+    },
+    {
+      "key": "restart",
+      "text": "The school bell finished ringing. The bus pulled away. And the fountain splashed me right in the face.",
+      "start": 87.1453,
+      "end": 91.796
+    },
+    {
+      "key": "reveal",
+      "text": "When we reached the bakery again, everyone was hiding behind the counter. Then they jumped out and sang happy birthday to the baker.",
+      "start": 92.006,
+      "end": 98.2353
+    },
+    {
+      "key": "meaning",
+      "text": "She had forgotten her own birthday. The little girl she was baking for had been planning this surprise all week.",
+      "start": 98.4453,
+      "end": 103.5867
+    },
+    {
+      "key": "end",
+      "text": "The giant clock awarded the baker one more minute. This time, she didn't borrow it. She sat down, ate a slice of cake, and took it for herself.",
+      "start": 103.7967,
+      "end": 111.0073
+    }
+  ],
+  "phrase_captions": [
+    {
+      "start": 0.18,
+      "end": 1.138,
+      "text": "Today, every clock"
+    },
+    {
+      "start": 1.138,
+      "end": 1.893,
+      "text": "in town stopped."
+    },
+    {
+      "start": 1.893,
+      "end": 3.126,
+      "text": "But somebody's oven"
+    },
+    {
+      "start": 3.126,
+      "end": 3.785,
+      "text": "was still ticking."
+    },
+    {
+      "start": 3.995,
+      "end": 4.6,
+      "text": "In this town,"
+    },
+    {
+      "start": 4.6,
+      "end": 5.298,
+      "text": "you can borrow"
+    },
+    {
+      "start": 5.298,
+      "end": 5.886,
+      "text": "a minute from"
+    },
+    {
+      "start": 5.886,
+      "end": 6.502,
+      "text": "the giant clock"
+    },
+    {
+      "start": 6.502,
+      "end": 7.188,
+      "text": "in the square."
+    },
+    {
+      "start": 7.188,
+      "end": 7.991,
+      "text": "Just remember to"
+    },
+    {
+      "start": 7.991,
+      "end": 8.561,
+      "text": "return it."
+    },
+    {
+      "start": 8.771,
+      "end": 9.513,
+      "text": "I needed one"
+    },
+    {
+      "start": 9.513,
+      "end": 10.462,
+      "text": "extra minute to"
+    },
+    {
+      "start": 10.462,
+      "end": 11.515,
+      "text": "deliver flour to"
+    },
+    {
+      "start": 11.515,
+      "end": 12.302,
+      "text": "the bakery. I"
+    },
+    {
+      "start": 12.302,
+      "end": 13.008,
+      "text": "pressed the clock,"
+    },
+    {
+      "start": 13.008,
+      "end": 13.698,
+      "text": "and a little"
+    },
+    {
+      "start": 13.698,
+      "end": 14.343,
+      "text": "gold token fell"
+    },
+    {
+      "start": 14.343,
+      "end": 14.637,
+      "text": "out."
+    },
+    {
+      "start": 14.847,
+      "end": 15.581,
+      "text": "The street slowed"
+    },
+    {
+      "start": 15.581,
+      "end": 16.251,
+      "text": "down. My friend"
+    },
+    {
+      "start": 16.251,
+      "end": 17.003,
+      "text": "held a door"
+    },
+    {
+      "start": 17.003,
+      "end": 17.644,
+      "text": "open, and I"
+    },
+    {
+      "start": 17.644,
+      "end": 18.872,
+      "text": "rushed inside just"
+    },
+    {
+      "start": 18.872,
+      "end": 19.828,
+      "text": "before the flour"
+    },
+    {
+      "start": 19.828,
+      "end": 20.181,
+      "text": "shop shut."
+    },
+    {
+      "start": 20.391,
+      "end": 21.121,
+      "text": "When we reached"
+    },
+    {
+      "start": 21.121,
+      "end": 22.114,
+      "text": "the bakery, there"
+    },
+    {
+      "start": 22.114,
+      "end": 22.838,
+      "text": "were dozens of"
+    },
+    {
+      "start": 22.838,
+      "end": 23.834,
+      "text": "gold tokens stacked"
+    },
+    {
+      "start": 23.834,
+      "end": 24.376,
+      "text": "by the oven."
+    },
+    {
+      "start": 24.376,
+      "end": 25.055,
+      "text": "The baker was"
+    },
+    {
+      "start": 25.055,
+      "end": 26.023,
+      "text": "covered in flour."
+    },
+    {
+      "start": 26.233,
+      "end": 26.766,
+      "text": "She was trying"
+    },
+    {
+      "start": 26.766,
+      "end": 27.706,
+      "text": "to finish one"
+    },
+    {
+      "start": 27.706,
+      "end": 28.452,
+      "text": "big birthday cake."
+    },
+    {
+      "start": 28.452,
+      "end": 29.157,
+      "text": "The clock said"
+    },
+    {
+      "start": 29.157,
+      "end": 29.715,
+      "text": "she only had"
+    },
+    {
+      "start": 29.715,
+      "end": 30.649,
+      "text": "three minutes left."
+    },
+    {
+      "start": 30.859,
+      "end": 31.533,
+      "text": "So she borrowed"
+    },
+    {
+      "start": 31.533,
+      "end": 32.807,
+      "text": "another minute. Then"
+    },
+    {
+      "start": 32.807,
+      "end": 33.629,
+      "text": "another. Then enough"
+    },
+    {
+      "start": 33.629,
+      "end": 34.463,
+      "text": "minutes to fill"
+    },
+    {
+      "start": 34.463,
+      "end": 35.297,
+      "text": "an entire mixing"
+    },
+    {
+      "start": 35.297,
+      "end": 35.552,
+      "text": "bowl."
+    },
+    {
+      "start": 35.762,
+      "end": 36.769,
+      "text": "Suddenly, the school"
+    },
+    {
+      "start": 36.769,
+      "end": 37.531,
+      "text": "bell froze halfway"
+    },
+    {
+      "start": 37.531,
+      "end": 38.352,
+      "text": "through ringing. The"
+    },
+    {
+      "start": 38.352,
+      "end": 39.109,
+      "text": "bus stopped at"
+    },
+    {
+      "start": 39.109,
+      "end": 40.165,
+      "text": "a crosswalk. Even"
+    },
+    {
+      "start": 40.165,
+      "end": 40.96,
+      "text": "the fountain stopped"
+    },
+    {
+      "start": 40.96,
+      "end": 41.565,
+      "text": "in midair."
+    },
+    {
+      "start": 41.775,
+      "end": 42.394,
+      "text": "I ran back"
+    },
+    {
+      "start": 42.394,
+      "end": 42.961,
+      "text": "to the giant"
+    },
+    {
+      "start": 42.961,
+      "end": 43.838,
+      "text": "clock and dropped"
+    },
+    {
+      "start": 43.838,
+      "end": 44.629,
+      "text": "in my gold"
+    },
+    {
+      "start": 44.629,
+      "end": 45.471,
+      "text": "token. It spun"
+    },
+    {
+      "start": 45.471,
+      "end": 46.327,
+      "text": "around and came"
+    },
+    {
+      "start": 46.327,
+      "end": 47.172,
+      "text": "straight back out."
+    },
+    {
+      "start": 47.382,
+      "end": 48.079,
+      "text": "A little sign"
+    },
+    {
+      "start": 48.079,
+      "end": 48.603,
+      "text": "lit up. Return"
+    },
+    {
+      "start": 48.603,
+      "end": 49.422,
+      "text": "all the borrowed"
+    },
+    {
+      "start": 49.422,
+      "end": 50.266,
+      "text": "minutes, and the"
+    },
+    {
+      "start": 50.266,
+      "end": 51.015,
+      "text": "town can move"
+    },
+    {
+      "start": 51.015,
+      "end": 51.329,
+      "text": "again."
+    },
+    {
+      "start": 51.539,
+      "end": 52.152,
+      "text": "We ran back"
+    },
+    {
+      "start": 52.152,
+      "end": 52.871,
+      "text": "to the bakery."
+    },
+    {
+      "start": 52.871,
+      "end": 53.815,
+      "text": "The baker looked"
+    },
+    {
+      "start": 53.815,
+      "end": 54.856,
+      "text": "at the unfinished"
+    },
+    {
+      "start": 54.856,
+      "end": 55.563,
+      "text": "cake, then at"
+    },
+    {
+      "start": 55.563,
+      "end": 55.928,
+      "text": "her bowl of"
+    },
+    {
+      "start": 55.928,
+      "end": 56.706,
+      "text": "tokens. She didn't"
+    },
+    {
+      "start": 56.706,
+      "end": 57.256,
+      "text": "know what to"
+    },
+    {
+      "start": 57.256,
+      "end": 57.533,
+      "text": "do."
+    },
+    {
+      "start": 57.743,
+      "end": 58.479,
+      "text": "My friend picked"
+    },
+    {
+      "start": 58.479,
+      "end": 59.226,
+      "text": "up a rolling"
+    },
+    {
+      "start": 59.226,
+      "end": 59.922,
+      "text": "pin. I grabbed"
+    },
+    {
+      "start": 59.922,
+      "end": 60.505,
+      "text": "a piping bag."
+    },
+    {
+      "start": 60.505,
+      "end": 61.213,
+      "text": "We decided to"
+    },
+    {
+      "start": 61.213,
+      "end": 62.252,
+      "text": "finish it together,"
+    },
+    {
+      "start": 62.252,
+      "end": 62.979,
+      "text": "with no extra"
+    },
+    {
+      "start": 62.979,
+      "end": 63.525,
+      "text": "minutes."
+    },
+    {
+      "start": 63.735,
+      "end": 64.426,
+      "text": "A girl carried"
+    },
+    {
+      "start": 64.426,
+      "end": 65.324,
+      "text": "candles across the"
+    },
+    {
+      "start": 65.324,
+      "end": 66.479,
+      "text": "counter. A neighbor"
+    },
+    {
+      "start": 66.479,
+      "end": 67.071,
+      "text": "put the trays"
+    },
+    {
+      "start": 67.071,
+      "end": 67.767,
+      "text": "in the oven."
+    },
+    {
+      "start": 67.767,
+      "end": 68.938,
+      "text": "The delivery driver"
+    },
+    {
+      "start": 68.938,
+      "end": 69.434,
+      "text": "brought a box"
+    },
+    {
+      "start": 69.434,
+      "end": 70.305,
+      "text": "of strawberries."
+    },
+    {
+      "start": 70.515,
+      "end": 71.299,
+      "text": "Then my cake"
+    },
+    {
+      "start": 71.299,
+      "end": 71.877,
+      "text": "layer slid right"
+    },
+    {
+      "start": 71.877,
+      "end": 72.604,
+      "text": "off the table."
+    },
+    {
+      "start": 72.604,
+      "end": 73.095,
+      "text": "I caught it"
+    },
+    {
+      "start": 73.095,
+      "end": 73.728,
+      "text": "with both hands"
+    },
+    {
+      "start": 73.728,
+      "end": 74.595,
+      "text": "before it hit"
+    },
+    {
+      "start": 74.595,
+      "end": 75.123,
+      "text": "the floor."
+    },
+    {
+      "start": 75.333,
+      "end": 76.061,
+      "text": "We stacked it,"
+    },
+    {
+      "start": 76.061,
+      "end": 76.881,
+      "text": "spread the icing,"
+    },
+    {
+      "start": 76.881,
+      "end": 77.708,
+      "text": "and placed the"
+    },
+    {
+      "start": 77.708,
+      "end": 78.706,
+      "text": "last strawberry on"
+    },
+    {
+      "start": 78.706,
+      "end": 79.293,
+      "text": "top. The baker"
+    },
+    {
+      "start": 79.293,
+      "end": 80.231,
+      "text": "finally took her"
+    },
+    {
+      "start": 80.231,
+      "end": 80.905,
+      "text": "hands off the"
+    },
+    {
+      "start": 80.905,
+      "end": 81.499,
+      "text": "mixing bowl."
+    },
+    {
+      "start": 81.709,
+      "end": 82.778,
+      "text": "We carried every"
+    },
+    {
+      "start": 82.778,
+      "end": 83.402,
+      "text": "gold token back"
+    },
+    {
+      "start": 83.402,
+      "end": 84.046,
+      "text": "to the clock."
+    },
+    {
+      "start": 84.046,
+      "end": 84.675,
+      "text": "My friend lifted"
+    },
+    {
+      "start": 84.675,
+      "end": 85.175,
+      "text": "the bowl, and"
+    },
+    {
+      "start": 85.175,
+      "end": 85.954,
+      "text": "I tipped the"
+    },
+    {
+      "start": 85.954,
+      "end": 86.935,
+      "text": "minutes inside."
+    },
+    {
+      "start": 87.145,
+      "end": 87.778,
+      "text": "The school bell"
+    },
+    {
+      "start": 87.778,
+      "end": 88.697,
+      "text": "finished ringing. The"
+    },
+    {
+      "start": 88.697,
+      "end": 89.745,
+      "text": "bus pulled away."
+    },
+    {
+      "start": 89.745,
+      "end": 90.296,
+      "text": "And the fountain"
+    },
+    {
+      "start": 90.296,
+      "end": 91.163,
+      "text": "splashed me right"
+    },
+    {
+      "start": 91.163,
+      "end": 91.796,
+      "text": "in the face."
+    },
+    {
+      "start": 92.006,
+      "end": 92.729,
+      "text": "When we reached"
+    },
+    {
+      "start": 92.729,
+      "end": 93.598,
+      "text": "the bakery again,"
+    },
+    {
+      "start": 93.598,
+      "end": 94.789,
+      "text": "everyone was hiding"
+    },
+    {
+      "start": 94.789,
+      "end": 95.592,
+      "text": "behind the counter."
+    },
+    {
+      "start": 95.592,
+      "end": 96.455,
+      "text": "Then they jumped"
+    },
+    {
+      "start": 96.455,
+      "end": 96.881,
+      "text": "out and sang"
+    },
+    {
+      "start": 96.881,
+      "end": 97.785,
+      "text": "happy birthday to"
+    },
+    {
+      "start": 97.785,
+      "end": 98.235,
+      "text": "the baker."
+    },
+    {
+      "start": 98.445,
+      "end": 99.429,
+      "text": "She had forgotten"
+    },
+    {
+      "start": 99.429,
+      "end": 100.12,
+      "text": "her own birthday."
+    },
+    {
+      "start": 100.12,
+      "end": 100.765,
+      "text": "The little girl"
+    },
+    {
+      "start": 100.765,
+      "end": 101.478,
+      "text": "she was baking"
+    },
+    {
+      "start": 101.478,
+      "end": 102.114,
+      "text": "for had been"
+    },
+    {
+      "start": 102.114,
+      "end": 103.241,
+      "text": "planning this surprise"
+    },
+    {
+      "start": 103.241,
+      "end": 103.587,
+      "text": "all week."
+    },
+    {
+      "start": 103.797,
+      "end": 104.336,
+      "text": "The giant clock"
+    },
+    {
+      "start": 104.336,
+      "end": 105.382,
+      "text": "awarded the baker"
+    },
+    {
+      "start": 105.382,
+      "end": 106.456,
+      "text": "one more minute."
+    },
+    {
+      "start": 106.456,
+      "end": 107.363,
+      "text": "This time, she"
+    },
+    {
+      "start": 107.363,
+      "end": 107.936,
+      "text": "didn't borrow it."
+    },
+    {
+      "start": 107.936,
+      "end": 108.589,
+      "text": "She sat down,"
+    },
+    {
+      "start": 108.589,
+      "end": 109.383,
+      "text": "ate a slice"
+    },
+    {
+      "start": 109.383,
+      "end": 110.124,
+      "text": "of cake, and"
+    },
+    {
+      "start": 110.124,
+      "end": 110.6,
+      "text": "took it for"
+    },
+    {
+      "start": 110.6,
+      "end": 111.007,
+      "text": "herself."
+    }
+  ],
+  "caption_precision": "estimated phrase alignment snapped to speech energy; line boundaries measured directly",
+  "narration_is_voiceover": true
+}

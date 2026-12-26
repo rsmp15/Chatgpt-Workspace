@@ -1,0 +1,1 @@
+local b=workspace.GravityUmbrella.TimeProduction.Bakery;for _,p in b:GetDescendants()do if p:IsA("PointLight")then p.Brightness=math.min(p.Brightness,.95)end end;b.Floor.Color=Color3.fromRGB(165,127,91);b.BackWall.Color=Color3.fromRGB(204,174,135);return true

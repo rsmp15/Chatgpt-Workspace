@@ -4,3 +4,5 @@ The current candidate V5 is the production baseline; older code and quality repo
 
 
 Episode 02 Pocket-Sized Weather — complete and delivered (110.37s, 60 angles, upgraded navy uniform). Episode 03 The Borrowed Minute — in production; premise and next steps in source-pocket-sized-weather/NEXT-EPISODE-PITCH.md. Preserve all completed work and continue separate folders.
+
+Episode 03 The Borrowed Minute — complete and delivered (111.67s, 60 shots, original bakery and clock sets). Episode 04 The Color of a Promise — in progress, pitch and production resume guide in source-borrowed-minute/. No finished claim yet.
