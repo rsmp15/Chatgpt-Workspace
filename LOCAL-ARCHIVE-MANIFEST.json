@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Stone-Guardian-Editable-Production.zip",
+    "bytes": 47439015,
+    "sha256": "549f29026f81ecb22905a47605d93d0d054d157fcfcd4f6d7841ea91ef6cd633",
+    "check": true
+  },
+  {
+    "name": "The-Remote-V4-Source.zip",
+    "bytes": 46955477,
+    "sha256": "e798f9b999976d15fc3e6e859fbb159f976f883b50e16da327801073c98670b4",
+    "check": true
+  },
+  {
+    "name": "Three-Impossible-Gadgets-V2-Source.zip",
+    "bytes": 21593932,
+    "sha256": "ae09f1ae2e8d2c506ff45395c9cb5a6c6593df09b949b5d192d12395e58d22ed",
+    "check": true
+  },
+  {
+    "name": "TypeScript - Answer Bank.pdf",
+    "bytes": 1375805,
+    "sha256": "6be2cc18286a4fe4d30a07d5f3fa3ede100c059b97aec4d4c5c4e20220a72b5f",
+    "check": true
+  },
+  {
+    "name": "TypeScript - Question Bank.pdf",
+    "bytes": 2856433,
+    "sha256": "ea94c69389a4b2af9f67e1e2e82ad853f231b00f8ba8b8eb9784f286be5b2ee6",
+    "check": true
+  }
+]
