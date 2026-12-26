@@ -1,0 +1,7 @@
+# PoseMate — improvement request, 26 Dec 2026
+
+Private repo https://github.com/rsmp15/POSEMATE, default main, owner/write access verified at request time. Android app app.posemate published under Aspire Official. AI camera pose guide; preserve camera access, existing guide/overlay, authorized assets, user media privacy and app identity. Prior daily pose-image automation and red-themed onboarding redesign were goals, not confirmed releases.
+
+Owner requests only GPT-6.3 Astra for development, continuous improvements where sensible, and resume after the workspace backup when Astra access is available. The first attempted Astra worker could not start because model was unsupported on that coding route; no alternate model was used. Owner said Codex credits are exhausted. No PoseMate code changed or new branch pushed in this request. Do not start duplicate or fallback model work.
+
+When authorized model/usage returns: inspect latest source and active writers; select one small high-value change in a separate private feature branch. Prioritize first-use activation, reliable camera guide/sharing, accessibility, crash/performance and monetization-readiness without new charges. Verify source, tests and runtime where possible; report exact SHA, test evidence, blockers and next steps. No main merge, Play release, paid provider, subscription/charge, live publishing, or secrets without specific authorization.
