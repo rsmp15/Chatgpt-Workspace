@@ -1,32 +1,14 @@
-# Selene / Rafael — current handover (26 Dec 2026)
+# Selene / Rafael - verified RC3 handover, 27 Dec 2026 IST
 
-## Product goal
-AI ad-production workspace: sign in, set up brand/workspace and products, create/edit image and video ads, save to private Library, export, review campaigns and prepare/schedule posts only when integrations are authorized. HeyOz is the primary functional reference; Fastlane and Relay Studio secondary. Preserve Selene's original features, especially Campaigns, Film Hero and FAQ. Use authorized references and original assets, not third-party source code or media without rights.
+## Status (26 Dec 23:55 IST)
+Private source repo: https://github.com/rsmp15/Rafael. Existing staging: https://selene-staging-rsmp15.onrender.com/ . Candidate worktree D:\03_STARTUP\Selene-Native-RC3-20261226, branch codex/selene-native-release-candidate-3-20261226, commit d8aba599c6665ec9eb3dfef824fb2d0fc2e0c66a, clean. Candidate tree 9141ae2fed51d86761a699dbdfab4f249390be1d. Four lane heads: Foundation b13f228, Brand/Radar c14812a, Creative bcc28bc, Growth 4d23ee7. 23 new sprint commits integrated; one creative syntax correction. Original D:\03_STARTUP\Rafale 94 staged entries preserved. Do not modify that checkout.
 
-Repo: https://github.com/rsmp15/Rafael (private). Staging: https://selene-staging-rsmp15.onrender.com/ . Source branches historically `codex/selene-staging-hardening` and `codex/selene-production-test`. Last verified staging Git branch: `b3d61fa394498a5df7e9a435c80b581d4213462e` (rechecked 26 Dec); last verified Render frontend at same base, ingestion `41d7d66`, rendering `6f141ec`. Do not assume today's live revision without checking. No release from today's sprint.
+Verified on RC3: 776/776 app tests, 179/179 release checks, 22/22 worker tests, 12 browser journeys, 36 desktop and 36 mobile route checks, 118 extended interaction checkpoints (32 groups), 111 axe sweeps with 0 automated violations. Invalid demo quote blocks submit; removing demo restores standard pricing. No live paid provider, deploy, or production publishing. Candidate is code-ready according to local gates, NOT live production certified. Last verified live staging was older b3d61fa, with outdated workers; verify exact deployed front/backend/worker SHA, auth and protected CI environment before real acceptance. GitHub protected environment/variables or runner budget were not verified. Original four native chats hit workspace credit limits on GPT-6.3 Astra Persistent; do not substitute for those tasks without direction.
 
-## Four-lane sprint
-Common starting commit: b3d61fa394498a5df7e9a435c80b581d4213462e. Four original Work conversations are represented by these regular project handoffs; they are not relocated sessions and do not transfer authorization.
+## Recover without the departing ChatGPT workspace
+The full portable delta from an independently remote-verified base is [RC3-from-b3d61fa.patch](recovery/RC3-from-b3d61fa.patch). Base b3d61fa394498a5df7e9a435c80b581d4213462e is on Rafael's remote. Patch SHA256 1a914e94140d826374b6cc88974af13c83c0cc4d47091928b14990a74765eda1. A temporary Git index applied it to the base and reproduced exact candidate tree 9141ae2fed51d86761a699dbdfab4f249390be1d. This preserves current file content, not the original merge commit history. The original worktree still has exact commit history; keep it.
 
-| Lane / branch | Project handoff | Ownership / last state |
-|---|---|---|
-| Foundation — codex/selene-sprint-foundation | [01 Foundation](https://chatgpt.com/g/g-p-6cb6e15476c88191a31c309009e3225c/c/6b2f9667-7d48-83ec-9713-42537dd4ae44) | Clerk auth, workspaces/RBAC, settings/team/admin/security, credits, private media/jobs/Library, shared schema/contracts, integration and CI. Out of credits; no remote branch verified. |
-| Onboarding — codex/selene-sprint-onboarding | [02 Brand and Products](https://chatgpt.com/g/g-p-6cb6e15476c88191a31c309009e3225c/c/6b2f968e-6b40-83ee-9ef8-46d8edfb55a0) | Setup, website read/manual fallback, Brand DNA, reviewed products and logo/photos, Radar. Pushed [656520c](https://github.com/rsmp15/Rafael/commit/656520cf441cd2e75ea353d5b676c4f11d5133b8); credits exhausted. |
-| Creative — codex/selene-sprint-creative | [03 Creative](https://chatgpt.com/g/g-p-6cb6e15476c88191a31c309009e3225c/c/6b2f96d8-0008-83ee-8b35-a11d6e10d9bd) | Home/agent, create tools, editable image/video, templates, variants, UGC, render/exports. Reported 8 local authorization/retry tests; credits exhausted, no pushed branch verified. |
-| Growth — codex/selene-sprint-growth | [04 Growth](https://chatgpt.com/g/g-p-6cb6e15476c88191a31c309009e3225c/c/6b2f970b-0ec4-83ee-92e2-7f3c3f5ffb17) | Campaigns, calendar, publishing, connections, analytics, trends, marketplace and referrals. Interrupted; no pushed branch verified. |
+Recovery: clone Rafael into a new directory (authorize independent access); checkout -b recover/selene-rc3 b3d61fa394498a5df7e9a435c80b581d4213462e; git apply --check <path-to-patch>; git apply --index <path-to-patch>; git write-tree (must match exact tree above); commit locally. Rerun repository documented checks. Do not simply overwrite source project or deploy. Previous 26 Dec handover is in archive/; the new candidate supersedes its earlier state.
 
-Foundation sole shared-contract and integration owner. Recover original unpushed checkouts before replacing writers; no duplicated implementation. Incomplete work does not become staging-ready simply by merging. Owner requested GPT-6.3 Astra Persistent for full Selene parity. Do not switch modes/models without owner approval.
-
-## Latest onboarding fix and acceptance
-656520c changes only Convex workspace backend and onboarding test. It accepts product.photoRef (null explicit opt-out, omitted legacy crawl-image inheritance), separates it from logo, rejects unfinished website reads on reviewed-product path and protects edits from duplicate finish. Commit records 67 local tests, typecheck and scoped lint; **no browser persistence, live provider or deploy verified**. The StudioWizard currently passes the selected photo to starter-ad render but finishes with name/useLogo only; SetupAssets labels photo as ads-only. Explicitly choose whether catalog gets the photo, then verify independent logo and product photo, opt-out, review, refresh, retry, no duplicate and no overwriting later edits.
-
-## Practical gates
-- Test real first-use auth and workspace isolation, validated saved Brand DNA, one reviewed product, website ingest provenance and competitor sources, manual/retry/refresh fallback, and exactly three usable no-spend starter PNGs. Verify file contents, catalog and private Library separately. 
-- Real image flow: preserve brief through media selection; approval, product/logo, editable static ad, valid downloadable PNG, persistent private Library, two workspaces cannot access each other's media. 
-- Video is separate: obtain quote/approval for any provider cost, run once, verify terminal result and actual playable private MP4 after refresh/download; no mock-as-live or uncertain retry.
-- Campaigns, Settings, Analytics and Schedule & Post regressions; never publish or send a job without explicit authorization. CI and phone/desktop evidence on exact candidate. staging-only release through approved gates; no main/production change, credentials, billing or provider spend without approval.
-
-## Existing assets and references
-420 curated ad references (14 filters ×30) are reviewer-only private Cloudinary assets; not cleared for public publishing, do not expose signed URLs. Legacy public template assets require rights review. Starter ads should use editable named slots and original assets/brand info. Canva conversion limited; 42 original ad sequence concept: two static + one UGC per niche; do not treat a design export as live generation.
-
-Use historical documents under `archive/` for detail. Dates and claims within them have not been updated. 
+## Launch prompts
+Four lane-specific copy/paste briefs: [FOUR-WORKSTREAMS.md](FOUR-WORKSTREAMS.md). Use isolated new worktrees from exact RC3, each has scoped ownership. All provider spends, live publishing, deployments and credentials require separate authorization. No duplicate writers. Current owner priority is Shorts; this handover is preservation, not a request to restart Selene.

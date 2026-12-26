@@ -1,0 +1,2516 @@
+{
+  "version": 3,
+  "worlds": [
+    {
+      "id": "maplewood",
+      "title": "Maplewood Film City",
+      "genre": "Modern town / Everyday",
+      "description": "The original connected backlot. Market square, homes, hospital, station, sports, carnival and two waterfall sets.",
+      "status": "runtime-verified",
+      "url": "../film-city.html",
+      "thumbnail": "./previews-cinematic/maplewood-quality-master.png",
+      "locations": 19,
+      "tags": [
+        "modern",
+        "village",
+        "city",
+        "schools",
+        "carnival",
+        "mountains",
+        "everyday",
+        "sports"
+      ],
+      "locationNames": [
+        "Village master",
+        "Market square",
+        "Maplewood lane",
+        "Academy courtyard",
+        "Maple Lake",
+        "Film City gate",
+        "Main street",
+        "Historic village",
+        "City services",
+        "North downtown",
+        "Country station",
+        "Sports grounds",
+        "Carnival",
+        "Watermill reserve",
+        "Original village aerial",
+        "Maplewood family living & kitchen",
+        "Maplewood school learning hub",
+        "Maplewood clinic and reception",
+        "Connected interior wing"
+      ],
+      "placements": 485,
+      "cinematicPass": "runtime-verified",
+      "qualityPass": "runtime-verified",
+      "interiorThumbnail": "./previews-cinematic/maplewood-quality-annex-maple-family-home.png",
+      "verifiedViews": [
+        {
+          "id": "master",
+          "image": "./previews-cinematic/maplewood-quality-master.png"
+        },
+        {
+          "id": "school",
+          "image": "./previews-cinematic/maplewood-quality-school.png"
+        },
+        {
+          "id": "lake",
+          "image": "./previews-cinematic/maplewood-quality-lake.png"
+        },
+        {
+          "id": "reserve",
+          "image": "./previews-cinematic/maplewood-quality-reserve.png"
+        },
+        {
+          "id": "annex-maple-family-home",
+          "image": "./previews-cinematic/maplewood-quality-annex-maple-family-home.png"
+        },
+        {
+          "id": "annex-maple-learning-hub",
+          "image": "./previews-cinematic/maplewood-quality-annex-maple-learning-hub.png"
+        },
+        {
+          "id": "annex-maple-health-clinic",
+          "image": "./previews-cinematic/maplewood-quality-annex-maple-health-clinic.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/maplewood-quality-annex-connected-wing.png"
+        }
+      ],
+      "authoredOriginalRigPlacements": 0,
+      "originalPlantPlacements": 9,
+      "originalAnimalPlacements": 2,
+      "originalRigPlacements": 2
+    },
+    {
+      "id": "neon-harbor",
+      "title": "Neon Harbor",
+      "genre": "Sci-fi / Metropolis",
+      "description": "A cinematic city after rain, with illuminated storefronts, towering streets, and an urban waterfront.",
+      "status": "runtime-verified",
+      "module": "./world-neon.mjs",
+      "thumbnail": "./previews-cinematic/neon-harbor-avenue-final.png",
+      "tags": [
+        "city",
+        "neon",
+        "cyberpunk",
+        "night",
+        "rain",
+        "metropolis",
+        "urban"
+      ],
+      "locations": 8,
+      "placements": 203,
+      "locationNames": [
+        "Rain-lit avenue",
+        "Lantern passage",
+        "Midnight quay",
+        "Harbor city aerial",
+        "Sora Cafe | inside",
+        "City Diner | inside",
+        "Night Market | inside",
+        "Orbit | residential studio"
+      ],
+      "verifiedViews": [
+        {
+          "id": "avenue",
+          "image": "./previews-cinematic/neon-harbor-avenue.png"
+        },
+        {
+          "id": "lantern",
+          "image": "./previews-cinematic/neon-harbor-lantern.png"
+        },
+        {
+          "id": "quay",
+          "image": "./previews-cinematic/neon-harbor-quay.png"
+        },
+        {
+          "id": "establishing",
+          "image": "./previews-cinematic/neon-harbor-establishing.png"
+        },
+        {
+          "id": "sora-cafe-interior",
+          "image": "./previews-cinematic/neon-harbor-sora-cafe-interior.png"
+        },
+        {
+          "id": "city-diner-interior",
+          "image": "./previews-cinematic/neon-harbor-city-diner-interior.png"
+        },
+        {
+          "id": "night-market-interior",
+          "image": "./previews-cinematic/neon-harbor-night-market-interior.png"
+        },
+        {
+          "id": "orbit-residence-interior",
+          "image": "./previews-cinematic/neon-harbor-orbit-residence-interior.png"
+        }
+      ],
+      "cinematicPass": "runtime-verified",
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 0,
+      "originalPlantPlacements": 0,
+      "originalAnimalPlacements": 0,
+      "originalRigPlacements": 0,
+      "qualityViews": [
+        {
+          "id": "avenue",
+          "image": "./previews-cinematic/neon-harbor-avenue.png"
+        },
+        {
+          "id": "lantern",
+          "image": "./previews-cinematic/neon-harbor-lantern.png"
+        },
+        {
+          "id": "sora-cafe-interior",
+          "image": "./previews-cinematic/neon-harbor-sora-cafe-interior.png"
+        },
+        {
+          "id": "city-diner-interior",
+          "image": "./previews-cinematic/neon-harbor-city-diner-interior.png"
+        },
+        {
+          "id": "night-market-interior",
+          "image": "./previews-cinematic/neon-harbor-night-market-interior.png"
+        },
+        {
+          "id": "orbit-residence-interior",
+          "image": "./previews-cinematic/neon-harbor-orbit-residence-interior.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/neon-harbor-sora-cafe-interior.png"
+    },
+    {
+      "id": "emerald-coast",
+      "title": "Emerald Coast",
+      "genre": "Nature / Adventure",
+      "description": "A living coastal wilderness: windswept cliffs, moving ocean, waterfalls and a historic coastal settlement.",
+      "status": "runtime-verified",
+      "module": "./world-coast.mjs",
+      "thumbnail": "./previews-cinematic/emerald-coast-harbor-cove-final.png",
+      "tags": [
+        "nature",
+        "ocean",
+        "beach",
+        "cliff",
+        "waterfall",
+        "coast",
+        "wilderness",
+        "adventure"
+      ],
+      "locations": 9,
+      "placements": 283,
+      "locationNames": [
+        "Coastal establishing shot",
+        "Crescent Harbour",
+        "Beach boardwalk",
+        "Lighthouse ridge",
+        "Emerald Falls",
+        "Lighthouse keeperÃ¢â‚¬â„¢s quarters",
+        "Harbour chandlery & chart room",
+        "Seaside inn dining hall",
+        "Connected interior wing"
+      ],
+      "verifiedViews": [
+        {
+          "id": "coast-master",
+          "image": "./previews-cinematic/emerald-coast-coast-master.png"
+        },
+        {
+          "id": "harbor-cove",
+          "image": "./previews-cinematic/emerald-coast-harbor-cove.png"
+        },
+        {
+          "id": "beach-travel",
+          "image": "./previews-cinematic/emerald-coast-beach-travel.png"
+        },
+        {
+          "id": "lighthouse-trail",
+          "image": "./previews-cinematic/emerald-coast-lighthouse-trail.png"
+        },
+        {
+          "id": "falls-ravine",
+          "image": "./previews-cinematic/emerald-coast-falls-ravine.png"
+        },
+        {
+          "id": "annex-keeper-quarters",
+          "image": "./previews-cinematic/emerald-coast-annex-keeper-quarters.png"
+        },
+        {
+          "id": "annex-harbour-chandlery",
+          "image": "./previews-cinematic/emerald-coast-annex-harbour-chandlery.png"
+        },
+        {
+          "id": "annex-seaside-inn",
+          "image": "./previews-cinematic/emerald-coast-annex-seaside-inn.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/emerald-coast-annex-connected-wing.png"
+        }
+      ],
+      "cinematicPass": "runtime-verified",
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 0,
+      "originalPlantPlacements": 9,
+      "originalAnimalPlacements": 2,
+      "originalRigPlacements": 2,
+      "qualityViews": [
+        {
+          "id": "harbor-cove",
+          "image": "./previews-cinematic/emerald-coast-harbor-cove.png"
+        },
+        {
+          "id": "annex-keeper-quarters",
+          "image": "./previews-cinematic/emerald-coast-annex-keeper-quarters.png"
+        },
+        {
+          "id": "annex-harbour-chandlery",
+          "image": "./previews-cinematic/emerald-coast-annex-harbour-chandlery.png"
+        },
+        {
+          "id": "annex-seaside-inn",
+          "image": "./previews-cinematic/emerald-coast-annex-seaside-inn.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/emerald-coast-annex-connected-wing.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/emerald-coast-annex-keeper-quarters.png"
+    },
+    {
+      "id": "aurelia-sanctum",
+      "title": "Aurelia Sky Sanctum",
+      "genre": "Divine / Fantasy",
+      "description": "A fictional celestial realm of monumental palaces, elevated gardens, luminous cascades and drifting clouds.",
+      "status": "runtime-verified",
+      "module": "./world-sanctum.mjs",
+      "thumbnail": "./previews-cinematic/aurelia-sanctum-golden-entry-final.png",
+      "tags": [
+        "divine",
+        "mythology",
+        "fantasy",
+        "temple",
+        "heaven",
+        "palace",
+        "floating"
+      ],
+      "locations": 9,
+      "placements": 166,
+      "locationNames": [
+        "The Sun Court | hero",
+        "Floating City | aerial",
+        "Solar Rotunda | interior",
+        "Hanging Garden | arcade",
+        "Cascades | cliff reveal",
+        "Marble council chamber",
+        "Celestial archive & reading room",
+        "OracleÃ¢â‚¬â„¢s winter garden atrium",
+        "Connected interior wing"
+      ],
+      "verifiedViews": [
+        {
+          "id": "golden-entry",
+          "image": "./previews-cinematic/aurelia-sanctum-golden-entry.png"
+        },
+        {
+          "id": "aurelia-aerial",
+          "image": "./previews-cinematic/aurelia-sanctum-aurelia-aerial.png"
+        },
+        {
+          "id": "solar-oracle",
+          "image": "./previews-cinematic/aurelia-sanctum-solar-oracle.png"
+        },
+        {
+          "id": "west-orchard",
+          "image": "./previews-cinematic/aurelia-sanctum-west-orchard.png"
+        },
+        {
+          "id": "cascade-reveal",
+          "image": "./previews-cinematic/aurelia-sanctum-cascade-reveal.png"
+        },
+        {
+          "id": "annex-marble-council",
+          "image": "./previews-cinematic/aurelia-sanctum-annex-marble-council.png"
+        },
+        {
+          "id": "annex-celestial-archive",
+          "image": "./previews-cinematic/aurelia-sanctum-annex-celestial-archive.png"
+        },
+        {
+          "id": "annex-oracle-atrium",
+          "image": "./previews-cinematic/aurelia-sanctum-annex-oracle-atrium.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/aurelia-sanctum-annex-connected-wing.png"
+        }
+      ],
+      "cinematicPass": "runtime-verified",
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 0,
+      "originalPlantPlacements": 9,
+      "originalAnimalPlacements": 2,
+      "originalRigPlacements": 2,
+      "qualityViews": [
+        {
+          "id": "golden-entry",
+          "image": "./previews-cinematic/aurelia-sanctum-golden-entry.png"
+        },
+        {
+          "id": "solar-oracle",
+          "image": "./previews-cinematic/aurelia-sanctum-solar-oracle.png"
+        },
+        {
+          "id": "annex-marble-council",
+          "image": "./previews-cinematic/aurelia-sanctum-annex-marble-council.png"
+        },
+        {
+          "id": "annex-celestial-archive",
+          "image": "./previews-cinematic/aurelia-sanctum-annex-celestial-archive.png"
+        },
+        {
+          "id": "annex-oracle-atrium",
+          "image": "./previews-cinematic/aurelia-sanctum-annex-oracle-atrium.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/aurelia-sanctum-annex-connected-wing.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/aurelia-sanctum-annex-marble-council.png"
+    },
+    {
+      "id": "blackthorn",
+      "title": "Blackthorn Estate",
+      "genre": "Horror / Mystery",
+      "description": "Gothic estate with a fortified approach, cemetery chapel, lantern-lit woodland and atmospheric great hall.",
+      "status": "runtime-verified",
+      "tags": [
+        "horror",
+        "thriller",
+        "mystery"
+      ],
+      "module": "./world-blackthorn.mjs",
+      "locations": 9,
+      "placements": 260,
+      "locationNames": [
+        "Blackthorn at dusk",
+        "Gate of thorns",
+        "Quiet cemetery",
+        "The disappearing path",
+        "The ruined great hall",
+        "Blackthorn manor library",
+        "Grand manor drawing room",
+        "Chapel sacristy & vestry",
+        "Connected interior wing"
+      ],
+      "verifiedViews": [
+        {
+          "id": "estate-master",
+          "image": "./previews-cinematic/blackthorn-estate-master.png"
+        },
+        {
+          "id": "iron-gate",
+          "image": "./previews-cinematic/blackthorn-iron-gate.png"
+        },
+        {
+          "id": "chapel",
+          "image": "./previews-cinematic/blackthorn-chapel.png"
+        },
+        {
+          "id": "woodland",
+          "image": "./previews-cinematic/blackthorn-woodland.png"
+        },
+        {
+          "id": "great-hall",
+          "image": "./previews-cinematic/blackthorn-great-hall.png"
+        },
+        {
+          "id": "annex-manor-library",
+          "image": "./previews-cinematic/blackthorn-annex-manor-library.png"
+        },
+        {
+          "id": "annex-manor-drawing",
+          "image": "./previews-cinematic/blackthorn-annex-manor-drawing.png"
+        },
+        {
+          "id": "annex-chapel-sacristy",
+          "image": "./previews-cinematic/blackthorn-annex-chapel-sacristy.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/blackthorn-annex-connected-wing.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/blackthorn-iron-gate.png",
+      "cinematicPass": "runtime-verified",
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 0,
+      "originalPlantPlacements": 2,
+      "originalAnimalPlacements": 1,
+      "originalRigPlacements": 1,
+      "qualityViews": [
+        {
+          "id": "iron-gate",
+          "image": "./previews-cinematic/blackthorn-iron-gate.png"
+        },
+        {
+          "id": "great-hall",
+          "image": "./previews-cinematic/blackthorn-great-hall.png"
+        },
+        {
+          "id": "annex-manor-library",
+          "image": "./previews-cinematic/blackthorn-annex-manor-library.png"
+        },
+        {
+          "id": "annex-manor-drawing",
+          "image": "./previews-cinematic/blackthorn-annex-manor-drawing.png"
+        },
+        {
+          "id": "annex-chapel-sacristy",
+          "image": "./previews-cinematic/blackthorn-annex-chapel-sacristy.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/blackthorn-annex-connected-wing.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/blackthorn-annex-manor-library.png"
+    },
+    {
+      "id": "crown-and-chronicle",
+      "title": "Crown and Chronicle",
+      "genre": "History / Period",
+      "description": "A fortified medieval town with a royal gate, lively guild market, courtyard, river and candlelit great hall.",
+      "status": "runtime-verified",
+      "tags": [
+        "history",
+        "period",
+        "medieval",
+        "ancient"
+      ],
+      "module": "./world-crown.mjs",
+      "locations": 8,
+      "placements": 253,
+      "locationNames": [
+        "The KingÃ¢â‚¬â„¢s Approach | hero",
+        "Guild Market | street",
+        "Royal Courtyard | ensemble",
+        "The Great Hall | throne nave",
+        "Chronicle Vista | broad aerial",
+        "Royal Bedchamber | furnished private suite",
+        "Royal Banquet | larger furnished long hall",
+        "Castle Kitchen | historical service room"
+      ],
+      "verifiedViews": [
+        {
+          "id": "kings-approach",
+          "image": "./previews-cinematic/crown-and-chronicle-kings-approach.png"
+        },
+        {
+          "id": "guild-market",
+          "image": "./previews-cinematic/crown-and-chronicle-guild-market.png"
+        },
+        {
+          "id": "royal-courtyard",
+          "image": "./previews-cinematic/crown-and-chronicle-royal-courtyard.png"
+        },
+        {
+          "id": "great-hall",
+          "image": "./previews-cinematic/crown-and-chronicle-great-hall.png"
+        },
+        {
+          "id": "chronicle-vista",
+          "image": "./previews-cinematic/crown-and-chronicle-chronicle-vista.png"
+        },
+        {
+          "id": "royal-bedchamber",
+          "image": "./previews-cinematic/crown-and-chronicle-royal-bedchamber.png"
+        },
+        {
+          "id": "royal-banquet",
+          "image": "./previews-cinematic/crown-and-chronicle-royal-banquet.png"
+        },
+        {
+          "id": "castle-kitchen",
+          "image": "./previews-cinematic/crown-and-chronicle-castle-kitchen.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/crown-and-chronicle-kings-approach.png",
+      "cinematicPass": "runtime-verified",
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 0,
+      "originalPlantPlacements": 9,
+      "originalAnimalPlacements": 2,
+      "originalRigPlacements": 2,
+      "qualityViews": [
+        {
+          "id": "guild-market",
+          "image": "./previews-cinematic/crown-and-chronicle-guild-market.png"
+        },
+        {
+          "id": "great-hall",
+          "image": "./previews-cinematic/crown-and-chronicle-great-hall.png"
+        },
+        {
+          "id": "royal-bedchamber",
+          "image": "./previews-cinematic/crown-and-chronicle-royal-bedchamber.png"
+        },
+        {
+          "id": "royal-banquet",
+          "image": "./previews-cinematic/crown-and-chronicle-royal-banquet.png"
+        },
+        {
+          "id": "castle-kitchen",
+          "image": "./previews-cinematic/crown-and-chronicle-castle-kitchen.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/crown-and-chronicle-royal-bedchamber.png"
+    },
+    {
+      "id": "velocity-ridge",
+      "title": "Velocity Ridge",
+      "genre": "Motorsport / Sports",
+      "description": "A continuous racing circuit and pit lane with starter grid, grandstands, race control and a mountain access road.",
+      "status": "runtime-verified",
+      "tags": [
+        "motorsport",
+        "sports",
+        "racing"
+      ],
+      "module": "./world-velocity.mjs",
+      "locations": 9,
+      "placements": 176,
+      "locationNames": [
+        "Lights out on the grid",
+        "Pit lane operations",
+        "Ridge chicane",
+        "Team paddock and podium",
+        "Full circuit aerial",
+        "Race engineering garage",
+        "Driver briefing lounge",
+        "Race strategy operations suite",
+        "Connected interior wing"
+      ],
+      "verifiedViews": [
+        {
+          "id": "grid",
+          "image": "./previews-cinematic/velocity-ridge-grid.png"
+        },
+        {
+          "id": "pit",
+          "image": "./previews-cinematic/velocity-ridge-pit.png"
+        },
+        {
+          "id": "ridge",
+          "image": "./previews-cinematic/velocity-ridge-ridge.png"
+        },
+        {
+          "id": "paddock",
+          "image": "./previews-cinematic/velocity-ridge-paddock.png"
+        },
+        {
+          "id": "establishing",
+          "image": "./previews-cinematic/velocity-ridge-establishing.png"
+        },
+        {
+          "id": "annex-engineering-garage",
+          "image": "./previews-cinematic/velocity-ridge-annex-engineering-garage.png"
+        },
+        {
+          "id": "annex-driver-briefing",
+          "image": "./previews-cinematic/velocity-ridge-annex-driver-briefing.png"
+        },
+        {
+          "id": "annex-strategy-operations",
+          "image": "./previews-cinematic/velocity-ridge-annex-strategy-operations.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/velocity-ridge-annex-connected-wing.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/velocity-ridge-grid.png",
+      "cinematicPass": "runtime-verified",
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 0,
+      "originalPlantPlacements": 0,
+      "originalAnimalPlacements": 0,
+      "originalRigPlacements": 0,
+      "qualityViews": [
+        {
+          "id": "grid",
+          "image": "./previews-cinematic/velocity-ridge-grid.png"
+        },
+        {
+          "id": "pit",
+          "image": "./previews-cinematic/velocity-ridge-pit.png"
+        },
+        {
+          "id": "annex-engineering-garage",
+          "image": "./previews-cinematic/velocity-ridge-annex-engineering-garage.png"
+        },
+        {
+          "id": "annex-driver-briefing",
+          "image": "./previews-cinematic/velocity-ridge-annex-driver-briefing.png"
+        },
+        {
+          "id": "annex-strategy-operations",
+          "image": "./previews-cinematic/velocity-ridge-annex-strategy-operations.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/velocity-ridge-annex-connected-wing.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/velocity-ridge-annex-engineering-garage.png"
+    },
+    {
+      "id": "rosewater",
+      "title": "Rosewater Gardens",
+      "genre": "Romance / Drama",
+      "description": "A romantic estate with wedding gardens, cafe pavilion, flower-lined lake and animated fountains.",
+      "status": "runtime-verified",
+      "tags": [
+        "romance",
+        "drama",
+        "comedy",
+        "everyday"
+      ],
+      "module": "./world-rosewater.mjs",
+      "locations": 9,
+      "placements": 241,
+      "locationNames": [
+        "Estate master / golden hour",
+        "Vows in the rose arbor",
+        "Maison Rose / conversation",
+        "A walk after sunset",
+        "The fountain / a quiet reveal",
+        "Rosewater bridal preparation suite",
+        "Grand reception banquet room",
+        "Villa breakfast and salon",
+        "Connected interior wing"
+      ],
+      "verifiedViews": [
+        {
+          "id": "estate-master",
+          "image": "./previews-cinematic/rosewater-estate-master.png"
+        },
+        {
+          "id": "wedding-aisle",
+          "image": "./previews-cinematic/rosewater-wedding-aisle.png"
+        },
+        {
+          "id": "cafe-talk",
+          "image": "./previews-cinematic/rosewater-cafe-talk.png"
+        },
+        {
+          "id": "lakeside-walk",
+          "image": "./previews-cinematic/rosewater-lakeside-walk.png"
+        },
+        {
+          "id": "fountain-close",
+          "image": "./previews-cinematic/rosewater-fountain-close.png"
+        },
+        {
+          "id": "annex-bridal-suite",
+          "image": "./previews-cinematic/rosewater-annex-bridal-suite.png"
+        },
+        {
+          "id": "annex-grand-reception",
+          "image": "./previews-cinematic/rosewater-annex-grand-reception.png"
+        },
+        {
+          "id": "annex-villa-breakfast",
+          "image": "./previews-cinematic/rosewater-annex-villa-breakfast.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/rosewater-annex-connected-wing.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/rosewater-wedding-aisle.png",
+      "cinematicPass": "runtime-verified",
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 0,
+      "originalPlantPlacements": 9,
+      "originalAnimalPlacements": 2,
+      "originalRigPlacements": 2,
+      "qualityViews": [
+        {
+          "id": "wedding-aisle",
+          "image": "./previews-cinematic/rosewater-wedding-aisle.png"
+        },
+        {
+          "id": "cafe-talk",
+          "image": "./previews-cinematic/rosewater-cafe-talk.png"
+        },
+        {
+          "id": "annex-bridal-suite",
+          "image": "./previews-cinematic/rosewater-annex-bridal-suite.png"
+        },
+        {
+          "id": "annex-grand-reception",
+          "image": "./previews-cinematic/rosewater-annex-grand-reception.png"
+        },
+        {
+          "id": "annex-villa-breakfast",
+          "image": "./previews-cinematic/rosewater-annex-villa-breakfast.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/rosewater-annex-connected-wing.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/rosewater-annex-bridal-suite.png"
+    },
+    {
+      "id": "parallax",
+      "title": "Parallax",
+      "genre": "Surreal / Experimental",
+      "description": "A floating city of impossible clockwork, mirrored chambers, inverted waterfalls and surreal stairways.",
+      "status": "runtime-verified",
+      "tags": [
+        "surreal",
+        "experimental",
+        "abstract"
+      ],
+      "module": "./world-parallax.mjs",
+      "locations": 9,
+      "placements": 155,
+      "locationNames": [
+        "Chronolith | clockwork hero",
+        "Observatory | aerial",
+        "Divergent Paths | gallery",
+        "Reversal | gravity hero",
+        "Hours | intimate mechanical insert",
+        "Chronolith clockmakerÃ¢â‚¬â„¢s atelier",
+        "Hall of impossible reflections",
+        "Dreamland sleeping chamber",
+        "Connected interior wing"
+      ],
+      "verifiedViews": [
+        {
+          "id": "impossible-hours",
+          "image": "./previews-cinematic/parallax-impossible-hours.png"
+        },
+        {
+          "id": "fractured-city",
+          "image": "./previews-cinematic/parallax-fractured-city.png"
+        },
+        {
+          "id": "mirror-maze",
+          "image": "./previews-cinematic/parallax-mirror-maze.png"
+        },
+        {
+          "id": "water-falls-up",
+          "image": "./previews-cinematic/parallax-water-falls-up.png"
+        },
+        {
+          "id": "clock-detail",
+          "image": "./previews-cinematic/parallax-clock-detail.png"
+        },
+        {
+          "id": "annex-clockmaker-workshop",
+          "image": "./previews-cinematic/parallax-annex-clockmaker-workshop.png"
+        },
+        {
+          "id": "annex-mirror-gallery-room",
+          "image": "./previews-cinematic/parallax-annex-mirror-gallery-room.png"
+        },
+        {
+          "id": "annex-dream-inn",
+          "image": "./previews-cinematic/parallax-annex-dream-inn.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/parallax-annex-connected-wing.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/parallax-impossible-hours.png",
+      "cinematicPass": "runtime-verified",
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 0,
+      "originalPlantPlacements": 9,
+      "originalAnimalPlacements": 1,
+      "originalRigPlacements": 1,
+      "qualityViews": [
+        {
+          "id": "impossible-hours",
+          "image": "./previews-cinematic/parallax-impossible-hours.png"
+        },
+        {
+          "id": "mirror-maze",
+          "image": "./previews-cinematic/parallax-mirror-maze.png"
+        },
+        {
+          "id": "annex-clockmaker-workshop",
+          "image": "./previews-cinematic/parallax-annex-clockmaker-workshop.png"
+        },
+        {
+          "id": "annex-mirror-gallery-room",
+          "image": "./previews-cinematic/parallax-annex-mirror-gallery-room.png"
+        },
+        {
+          "id": "annex-dream-inn",
+          "image": "./previews-cinematic/parallax-annex-dream-inn.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/parallax-annex-connected-wing.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/parallax-annex-clockmaker-workshop.png"
+    },
+    {
+      "id": "verdant-kingdom",
+      "title": "Verdant Kingdom",
+      "genre": "Fantasy / Magical",
+      "description": "A lush magical forest kingdom with a marble academy, wooded gate, monumental nave and crystal falls.",
+      "status": "runtime-verified",
+      "tags": [
+        "fantasy",
+        "magic",
+        "academy"
+      ],
+      "module": "./world-verdant.mjs",
+      "locations": 9,
+      "placements": 220,
+      "locationNames": [
+        "A kingdom beneath the canopy",
+        "The Lantern Walk",
+        "Courtyard of First Light",
+        "Sunlit academy nave",
+        "The Jade Crystal Cascade",
+        "Academy grand library",
+        "Advanced alchemy laboratory",
+        "Academy dormitory common room",
+        "Connected interior wing"
+      ],
+      "verifiedViews": [
+        {
+          "id": "verdant-master",
+          "image": "./previews-cinematic/verdant-kingdom-verdant-master.png"
+        },
+        {
+          "id": "verdant-gate",
+          "image": "./previews-cinematic/verdant-kingdom-verdant-gate.png"
+        },
+        {
+          "id": "verdant-academy",
+          "image": "./previews-cinematic/verdant-kingdom-verdant-academy.png"
+        },
+        {
+          "id": "verdant-nave",
+          "image": "./previews-cinematic/verdant-kingdom-verdant-nave.png"
+        },
+        {
+          "id": "verdant-falls",
+          "image": "./previews-cinematic/verdant-kingdom-verdant-falls.png"
+        },
+        {
+          "id": "annex-academy-library",
+          "image": "./previews-cinematic/verdant-kingdom-annex-academy-library.png"
+        },
+        {
+          "id": "annex-advanced-alchemy",
+          "image": "./previews-cinematic/verdant-kingdom-annex-advanced-alchemy.png"
+        },
+        {
+          "id": "annex-academy-common",
+          "image": "./previews-cinematic/verdant-kingdom-annex-academy-common.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/verdant-kingdom-annex-connected-wing.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/verdant-kingdom-verdant-gate.png",
+      "cinematicPass": "runtime-verified",
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 0,
+      "originalPlantPlacements": 9,
+      "originalAnimalPlacements": 2,
+      "originalRigPlacements": 2,
+      "qualityViews": [
+        {
+          "id": "verdant-academy",
+          "image": "./previews-cinematic/verdant-kingdom-verdant-academy.png"
+        },
+        {
+          "id": "verdant-nave",
+          "image": "./previews-cinematic/verdant-kingdom-verdant-nave.png"
+        },
+        {
+          "id": "annex-academy-library",
+          "image": "./previews-cinematic/verdant-kingdom-annex-academy-library.png"
+        },
+        {
+          "id": "annex-advanced-alchemy",
+          "image": "./previews-cinematic/verdant-kingdom-annex-advanced-alchemy.png"
+        },
+        {
+          "id": "annex-academy-common",
+          "image": "./previews-cinematic/verdant-kingdom-annex-academy-common.png"
+        },
+        {
+          "id": "annex-connected-wing",
+          "image": "./previews-cinematic/verdant-kingdom-annex-connected-wing.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/verdant-kingdom-annex-academy-library.png"
+    },
+    {
+      "id": "pantheon-first-light",
+      "title": "Pantheon of the First Light",
+      "genre": "Mythic celestial fantasy",
+      "description": "A vast celestial realm of basalt, copper and jade, inhabited by six original elemental keepers. Seven connected terraces offer cinematic editorial sets from the solar court to the storm forge and moon observatory.",
+      "status": "runtime-verified",
+      "module": "./world-pantheon.mjs",
+      "tags": [
+        "god",
+        "gods",
+        "celestial",
+        "mythology",
+        "palace",
+        "deity",
+        "sun",
+        "moon",
+        "storm",
+        "heaven"
+      ],
+      "locations": 13,
+      "placements": 111,
+      "locationNames": [
+        "The Pantheon | monumental arrival",
+        "Solar Throne | Dawn Herald",
+        "The Tempest Forge | elemental workshop",
+        "The Lunar Archive | armillary",
+        "Skybridge | kingdom panorama",
+        "Star Shrine | floating seed",
+        "Garden | cherry blossom and lotus pools",
+        "Sky Village | lantern market",
+        "Kingdom Vista | aerial epic",
+        "Celestial Council | royal banquet chamber",
+        "Royal Library | archive interior",
+        "Storm Atelier | furnished celestial workshop",
+        "Lunar Sanctuary | ritual library"
+      ],
+      "verifiedViews": [
+        {
+          "id": "pantheon-palace",
+          "image": "./previews-cinematic/pantheon-first-light-pantheon-palace.png"
+        },
+        {
+          "id": "sun-throne",
+          "image": "./previews-cinematic/pantheon-first-light-sun-throne.png"
+        },
+        {
+          "id": "storm-forge",
+          "image": "./previews-cinematic/pantheon-first-light-storm-forge.png"
+        },
+        {
+          "id": "lunar-observatory",
+          "image": "./previews-cinematic/pantheon-first-light-lunar-observatory.png"
+        },
+        {
+          "id": "skybridge",
+          "image": "./previews-cinematic/pantheon-first-light-skybridge.png"
+        },
+        {
+          "id": "star-shrine",
+          "image": "./previews-cinematic/pantheon-first-light-star-shrine.png"
+        },
+        {
+          "id": "celestial-garden",
+          "image": "./previews-cinematic/pantheon-first-light-celestial-garden.png"
+        },
+        {
+          "id": "heavenly-village",
+          "image": "./previews-cinematic/pantheon-first-light-heavenly-village.png"
+        },
+        {
+          "id": "pantheon-vista",
+          "image": "./previews-cinematic/pantheon-first-light-pantheon-vista.png"
+        },
+        {
+          "id": "celestial-council",
+          "image": "./previews-cinematic/pantheon-first-light-celestial-council.png"
+        },
+        {
+          "id": "palace-library",
+          "image": "./previews-cinematic/pantheon-first-light-palace-library.png"
+        },
+        {
+          "id": "storm-atelier",
+          "image": "./previews-cinematic/pantheon-first-light-storm-atelier.png"
+        },
+        {
+          "id": "moon-sanctuary",
+          "image": "./previews-cinematic/pantheon-first-light-moon-sanctuary.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/pantheon-first-light-pantheon-palace.png",
+      "cinematicPass": "runtime-verified",
+      "originalRigPlacements": 10,
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 10,
+      "originalPlantPlacements": 0,
+      "originalAnimalPlacements": 0,
+      "qualityViews": [
+        {
+          "id": "sun-throne",
+          "image": "./previews-cinematic/pantheon-first-light-sun-throne.png"
+        },
+        {
+          "id": "star-shrine",
+          "image": "./previews-cinematic/pantheon-first-light-star-shrine.png"
+        },
+        {
+          "id": "celestial-council",
+          "image": "./previews-cinematic/pantheon-first-light-celestial-council.png"
+        },
+        {
+          "id": "palace-library",
+          "image": "./previews-cinematic/pantheon-first-light-palace-library.png"
+        },
+        {
+          "id": "storm-atelier",
+          "image": "./previews-cinematic/pantheon-first-light-storm-atelier.png"
+        },
+        {
+          "id": "moon-sanctuary",
+          "image": "./previews-cinematic/pantheon-first-light-moon-sanctuary.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/pantheon-first-light-celestial-council.png"
+    },
+    {
+      "id": "lithic",
+      "title": "Lithic â€“ Rockfolk Kingdom",
+      "genre": "High fantasy / adventure / imaginative drama",
+      "description": "An original imaginative fantasy civilization: nine practical stone-built sets, luminous mineral culture and articulated rock-humanoid inhabitants.",
+      "status": "runtime-verified",
+      "module": "./world-lithic.mjs",
+      "tags": [
+        "rock",
+        "rockfolk",
+        "stone",
+        "giant",
+        "crystals",
+        "mine",
+        "forge",
+        "waterfall",
+        "fantasy"
+      ],
+      "locations": 10,
+      "placements": 145,
+      "locationNames": [
+        "The Living Canyon",
+        "The Awakened Colossus",
+        "Stonefolk market lane",
+        "Mineral mine portal",
+        "Crystal artisan workshop",
+        "Waterfall Sanctuary",
+        "The Emberstone Forge",
+        "Regent of the Mountain Hall",
+        "The Skyspan Road",
+        "Kingdom of Lithic"
+      ],
+      "verifiedViews": [
+        {
+          "id": "canyon-city",
+          "image": "./previews-cinematic/lithic-canyon-city.png"
+        },
+        {
+          "id": "giant-awakens",
+          "image": "./previews-cinematic/lithic-giant-awakens.png"
+        },
+        {
+          "id": "village-market",
+          "image": "./previews-cinematic/lithic-village-market.png"
+        },
+        {
+          "id": "mine-luminescence",
+          "image": "./previews-cinematic/lithic-mine-luminescence.png"
+        },
+        {
+          "id": "crystal-workshop",
+          "image": "./previews-cinematic/lithic-crystal-workshop.png"
+        },
+        {
+          "id": "oasis-falls",
+          "image": "./previews-cinematic/lithic-oasis-falls.png"
+        },
+        {
+          "id": "forge-embers",
+          "image": "./previews-cinematic/lithic-forge-embers.png"
+        },
+        {
+          "id": "mountain-regent",
+          "image": "./previews-cinematic/lithic-mountain-regent.png"
+        },
+        {
+          "id": "skyspan-bridge",
+          "image": "./previews-cinematic/lithic-skyspan-bridge.png"
+        },
+        {
+          "id": "lithic-master",
+          "image": "./previews-cinematic/lithic-lithic-master.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/lithic-giant-awakens.png",
+      "cinematicPass": "runtime-verified",
+      "originalRigPlacements": 20,
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 20,
+      "originalPlantPlacements": 0,
+      "originalAnimalPlacements": 0,
+      "qualityViews": [
+        {
+          "id": "giant-awakens",
+          "image": "./previews-cinematic/lithic-giant-awakens.png"
+        },
+        {
+          "id": "crystal-workshop",
+          "image": "./previews-cinematic/lithic-crystal-workshop.png"
+        },
+        {
+          "id": "oasis-falls",
+          "image": "./previews-cinematic/lithic-oasis-falls.png"
+        },
+        {
+          "id": "forge-embers",
+          "image": "./previews-cinematic/lithic-forge-embers.png"
+        },
+        {
+          "id": "mountain-regent",
+          "image": "./previews-cinematic/lithic-mountain-regent.png"
+        }
+      ]
+    },
+    {
+      "id": "meridian-interchange",
+      "title": "Meridian Interchange",
+      "genre": "Transportation / travel / urban logistics",
+      "description": "A complete connected regional transportation production district with intercity rail, subway, airport terminal, runway, helicopter landing, bus depot, taxi rank, tram, freight park, ferry terminal, cycling and a scenic aerial cableway.",
+      "status": "runtime-verified",
+      "module": "./world-transit.mjs",
+      "tags": [
+        "transport",
+        "train",
+        "metro",
+        "tram",
+        "taxi",
+        "bus",
+        "car",
+        "airport",
+        "aircraft",
+        "helicopter",
+        "ferry",
+        "cableway",
+        "bicycle",
+        "scooter",
+        "truck",
+        "logistics"
+      ],
+      "locations": 19,
+      "placements": 284,
+      "locationNames": [
+        "Intercity | platform departure",
+        "Metro | underground arrival",
+        "Airport | departures curb",
+        "Airport | airside gate",
+        "Runway | threshold and taxiway",
+        "Helipad | emergency departure",
+        "Bus depot | coach departures",
+        "Urban boulevard | taxi rank",
+        "Tram | avenue stop",
+        "Logistics | freight yard",
+        "Ferry terminal | boarding quay",
+        "Micromobility | bicycle and scooter hub",
+        "Cableway | moving gondolas",
+        "Airport | check-in hall",
+        "Airport | baggage reclaim",
+        "Airport | departure lounge",
+        "Intercity | ticket concourse",
+        "Metro | entry concourse",
+        "Ferry | passenger waiting lounge"
+      ],
+      "verifiedViews": [
+        {
+          "id": "intercity",
+          "image": "./previews-cinematic/meridian-interchange-intercity.png"
+        },
+        {
+          "id": "metro",
+          "image": "./previews-cinematic/meridian-interchange-metro.png"
+        },
+        {
+          "id": "terminal",
+          "image": "./previews-cinematic/meridian-interchange-terminal.png"
+        },
+        {
+          "id": "gates",
+          "image": "./previews-cinematic/meridian-interchange-gates.png"
+        },
+        {
+          "id": "runway",
+          "image": "./previews-cinematic/meridian-interchange-runway.png"
+        },
+        {
+          "id": "heli",
+          "image": "./previews-cinematic/meridian-interchange-heli.png"
+        },
+        {
+          "id": "bus",
+          "image": "./previews-cinematic/meridian-interchange-bus.png"
+        },
+        {
+          "id": "taxi",
+          "image": "./previews-cinematic/meridian-interchange-taxi.png"
+        },
+        {
+          "id": "tram",
+          "image": "./previews-cinematic/meridian-interchange-tram.png"
+        },
+        {
+          "id": "logistics",
+          "image": "./previews-cinematic/meridian-interchange-logistics.png"
+        },
+        {
+          "id": "ferry",
+          "image": "./previews-cinematic/meridian-interchange-ferry.png"
+        },
+        {
+          "id": "cycle",
+          "image": "./previews-cinematic/meridian-interchange-cycle.png"
+        },
+        {
+          "id": "cable",
+          "image": "./previews-cinematic/meridian-interchange-cable.png"
+        },
+        {
+          "id": "airport-hall",
+          "image": "./previews-cinematic/meridian-interchange-airport-hall.png"
+        },
+        {
+          "id": "airport-baggage",
+          "image": "./previews-cinematic/meridian-interchange-airport-baggage.png"
+        },
+        {
+          "id": "airport-lounge",
+          "image": "./previews-cinematic/meridian-interchange-airport-lounge.png"
+        },
+        {
+          "id": "rail-concourse",
+          "image": "./previews-cinematic/meridian-interchange-rail-concourse.png"
+        },
+        {
+          "id": "metro-ticket",
+          "image": "./previews-cinematic/meridian-interchange-metro-ticket.png"
+        },
+        {
+          "id": "ferry-waiting",
+          "image": "./previews-cinematic/meridian-interchange-ferry-waiting.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/meridian-interchange-intercity.png",
+      "cinematicPass": "runtime-verified",
+      "originalRigPlacements": 0,
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 0,
+      "originalPlantPlacements": 0,
+      "originalAnimalPlacements": 0,
+      "qualityViews": [
+        {
+          "id": "intercity",
+          "image": "./previews-cinematic/meridian-interchange-intercity.png"
+        },
+        {
+          "id": "terminal",
+          "image": "./previews-cinematic/meridian-interchange-terminal.png"
+        },
+        {
+          "id": "ferry",
+          "image": "./previews-cinematic/meridian-interchange-ferry.png"
+        },
+        {
+          "id": "airport-hall",
+          "image": "./previews-cinematic/meridian-interchange-airport-hall.png"
+        },
+        {
+          "id": "airport-baggage",
+          "image": "./previews-cinematic/meridian-interchange-airport-baggage.png"
+        },
+        {
+          "id": "airport-lounge",
+          "image": "./previews-cinematic/meridian-interchange-airport-lounge.png"
+        },
+        {
+          "id": "rail-concourse",
+          "image": "./previews-cinematic/meridian-interchange-rail-concourse.png"
+        },
+        {
+          "id": "metro-ticket",
+          "image": "./previews-cinematic/meridian-interchange-metro-ticket.png"
+        },
+        {
+          "id": "ferry-waiting",
+          "image": "./previews-cinematic/meridian-interchange-ferry-waiting.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/meridian-interchange-airport-hall.png"
+    },
+    {
+      "id": "ocean",
+      "title": "The Pearl Kingdom Â· Oceans Below",
+      "genre": "Mermaid ocean adventure / underwater fantasy",
+      "description": "An oceanic film city of living reefs, giant kelp, pressure observatories, pearl palaces, shell bazaars, drowned ships, luminous grottoes and a surface fishing harbor.",
+      "status": "runtime-verified",
+      "module": "./world-ocean.mjs",
+      "tags": [
+        "underwater",
+        "mermaid",
+        "merfolk",
+        "ocean",
+        "sea",
+        "kelp",
+        "reef",
+        "shipwreck",
+        "palace",
+        "submarine",
+        "harbor"
+      ],
+      "locations": 12,
+      "placements": 145,
+      "locationNames": [
+        "Living Reef | heroine arrival",
+        "Kelp Forest | underwater passage",
+        "Nautilus | pressure observatory",
+        "Pearl Crown | ceremonial palace",
+        "Shell Bazaar | market aisle",
+        "Drowned Galleon | treasure reveal",
+        "Grotto | pearl shrine mystery",
+        "Lagoon | surface harbor",
+        "Pearl Throne | inhabited ceremonial chamber",
+        "Pearl Suite | private royal bedroom",
+        "Banquet Gallery | dining chamber",
+        "Nautilus | operational submarine observatory"
+      ],
+      "verifiedViews": [
+        {
+          "id": "living-reef",
+          "image": "./previews-cinematic/ocean-living-reef.png"
+        },
+        {
+          "id": "kelp-cathedral",
+          "image": "./previews-cinematic/ocean-kelp-cathedral.png"
+        },
+        {
+          "id": "nautilus-dome",
+          "image": "./previews-cinematic/ocean-nautilus-dome.png"
+        },
+        {
+          "id": "pearl-palace",
+          "image": "./previews-cinematic/ocean-pearl-palace.png"
+        },
+        {
+          "id": "shell-bazaar",
+          "image": "./previews-cinematic/ocean-shell-bazaar.png"
+        },
+        {
+          "id": "drowned-galleon",
+          "image": "./previews-cinematic/ocean-drowned-galleon.png"
+        },
+        {
+          "id": "pearl-grotto",
+          "image": "./previews-cinematic/ocean-pearl-grotto.png"
+        },
+        {
+          "id": "moon-tide-harbor",
+          "image": "./previews-cinematic/ocean-moon-tide-harbor.png"
+        },
+        {
+          "id": "palace-throne",
+          "image": "./previews-cinematic/ocean-palace-throne.png"
+        },
+        {
+          "id": "private-pearl-suite",
+          "image": "./previews-cinematic/ocean-private-pearl-suite.png"
+        },
+        {
+          "id": "royal-banquet",
+          "image": "./previews-cinematic/ocean-royal-banquet.png"
+        },
+        {
+          "id": "nautilus-interior",
+          "image": "./previews-cinematic/ocean-nautilus-interior.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/ocean-pearl-palace.png",
+      "cinematicPass": "runtime-verified",
+      "originalRigPlacements": 14,
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 14,
+      "originalPlantPlacements": 0,
+      "originalAnimalPlacements": 0,
+      "qualityViews": [
+        {
+          "id": "living-reef",
+          "image": "./previews-cinematic/ocean-living-reef.png"
+        },
+        {
+          "id": "pearl-palace",
+          "image": "./previews-cinematic/ocean-pearl-palace.png"
+        },
+        {
+          "id": "shell-bazaar",
+          "image": "./previews-cinematic/ocean-shell-bazaar.png"
+        },
+        {
+          "id": "palace-throne",
+          "image": "./previews-cinematic/ocean-palace-throne.png"
+        },
+        {
+          "id": "private-pearl-suite",
+          "image": "./previews-cinematic/ocean-private-pearl-suite.png"
+        },
+        {
+          "id": "royal-banquet",
+          "image": "./previews-cinematic/ocean-royal-banquet.png"
+        },
+        {
+          "id": "nautilus-interior",
+          "image": "./previews-cinematic/ocean-nautilus-interior.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/ocean-palace-throne.png"
+    },
+    {
+      "id": "saffron-expanse",
+      "title": "Saffron Expanse",
+      "genre": "Desert / historical adventure",
+      "description": "Red sandstone desert adventure country: a trading town, glazed palace and palm oasis, caravan camp, adobe village, monumental canyon and ancient ruins beneath endless amber dunes.",
+      "status": "runtime-verified",
+      "module": "./world-saffron.mjs",
+      "tags": [
+        "desert",
+        "oasis",
+        "sandstone",
+        "dunes",
+        "caravan",
+        "camel",
+        "adobe",
+        "ruins"
+      ],
+      "locations": 11,
+      "placements": 171,
+      "locationNames": [
+        "Bazaar | market lane",
+        "Palace | turquoise pool",
+        "Oasis | date palms and still water",
+        "Caravan | canvas and saddle camels",
+        "Red Canyon | canyon corridor",
+        "Ancient Ruin | sandstone gateway",
+        "Ember Dunes | caravan horizon",
+        "Adobe Village | village well",
+        "Royal Suite | furnished palace room",
+        "Merchant House | furnished store",
+        "Caravan Lodging | roofed resting interior"
+      ],
+      "verifiedViews": [
+        {
+          "id": "saffron-bazaar",
+          "image": "./previews-cinematic/saffron-expanse-saffron-bazaar.png"
+        },
+        {
+          "id": "palace-courtyard",
+          "image": "./previews-cinematic/saffron-expanse-palace-courtyard.png"
+        },
+        {
+          "id": "oasis-reveal",
+          "image": "./previews-cinematic/saffron-expanse-oasis-reveal.png"
+        },
+        {
+          "id": "caravan-camp",
+          "image": "./previews-cinematic/saffron-expanse-caravan-camp.png"
+        },
+        {
+          "id": "canyon-pass",
+          "image": "./previews-cinematic/saffron-expanse-canyon-pass.png"
+        },
+        {
+          "id": "forgotten-ruins",
+          "image": "./previews-cinematic/saffron-expanse-forgotten-ruins.png"
+        },
+        {
+          "id": "dune-travel",
+          "image": "./previews-cinematic/saffron-expanse-dune-travel.png"
+        },
+        {
+          "id": "adobe-village",
+          "image": "./previews-cinematic/saffron-expanse-adobe-village.png"
+        },
+        {
+          "id": "saffron-royal-suite",
+          "image": "./previews-cinematic/saffron-expanse-saffron-royal-suite.png"
+        },
+        {
+          "id": "bazaar-interior",
+          "image": "./previews-cinematic/saffron-expanse-bazaar-interior.png"
+        },
+        {
+          "id": "caravan-lodging",
+          "image": "./previews-cinematic/saffron-expanse-caravan-lodging.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/saffron-expanse-saffron-bazaar.png",
+      "cinematicPass": "runtime-verified",
+      "originalRigPlacements": 6,
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 6,
+      "originalPlantPlacements": 0,
+      "originalAnimalPlacements": 0,
+      "qualityViews": [
+        {
+          "id": "oasis-reveal",
+          "image": "./previews-cinematic/saffron-expanse-oasis-reveal.png"
+        },
+        {
+          "id": "caravan-camp",
+          "image": "./previews-cinematic/saffron-expanse-caravan-camp.png"
+        },
+        {
+          "id": "saffron-royal-suite",
+          "image": "./previews-cinematic/saffron-expanse-saffron-royal-suite.png"
+        },
+        {
+          "id": "bazaar-interior",
+          "image": "./previews-cinematic/saffron-expanse-bazaar-interior.png"
+        },
+        {
+          "id": "caravan-lodging",
+          "image": "./previews-cinematic/saffron-expanse-caravan-lodging.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/saffron-expanse-saffron-royal-suite.png"
+    },
+    {
+      "id": "interiors",
+      "title": "Everyday Interior Studios",
+      "genre": "Everyday drama / coming-of-age / family / workplace",
+      "description": "Twelve original fully furnished indoor filming sets for realistic family, school, healthcare, cafÃ©, office, shopping and community stories.",
+      "status": "runtime-verified",
+      "module": "./world-interiors.mjs",
+      "tags": [
+        "interior",
+        "room",
+        "home",
+        "school",
+        "hospital",
+        "shop",
+        "cafe",
+        "office",
+        "library",
+        "courtroom",
+        "apartment"
+      ],
+      "locations": 26,
+      "placements": 318,
+      "locationNames": [
+        "Family living room",
+        "Kitchen and dining",
+        "Teen bedroom",
+        "Secondary classroom",
+        "School corridor",
+        "Hospital patient ward",
+        "Neighborhood cafÃƒÂ©",
+        "Office team room",
+        "Neighborhood supermarket",
+        "Community library",
+        "Court hearing room",
+        "Compact studio apartment",
+        "Family conversation reverse",
+        "Care and reassurance",
+        "Family reading and entry",
+        "Utility pantry and laundry",
+        "Bedroom dressing suite",
+        "School science lab",
+        "School administration",
+        "Clinic reception and examination",
+        "CafÃƒÂ© back kitchen",
+        "Office conference and project room",
+        "Retail stock and delivery",
+        "Quiet reading and archive",
+        "Court consultation chambers",
+        "Apartment utility bathroom"
+      ],
+      "verifiedViews": [
+        {
+          "id": "living-hero",
+          "image": "./previews-cinematic/interiors-living-hero.png"
+        },
+        {
+          "id": "kitchen-hero",
+          "image": "./previews-cinematic/interiors-kitchen-hero.png"
+        },
+        {
+          "id": "bedroom-hero",
+          "image": "./previews-cinematic/interiors-bedroom-hero.png"
+        },
+        {
+          "id": "classroom-hero",
+          "image": "./previews-cinematic/interiors-classroom-hero.png"
+        },
+        {
+          "id": "hallway-hero",
+          "image": "./previews-cinematic/interiors-hallway-hero.png"
+        },
+        {
+          "id": "hospital-hero",
+          "image": "./previews-cinematic/interiors-hospital-hero.png"
+        },
+        {
+          "id": "cafeteria-hero",
+          "image": "./previews-cinematic/interiors-cafeteria-hero.png"
+        },
+        {
+          "id": "office-hero",
+          "image": "./previews-cinematic/interiors-office-hero.png"
+        },
+        {
+          "id": "market-hero",
+          "image": "./previews-cinematic/interiors-market-hero.png"
+        },
+        {
+          "id": "library-hero",
+          "image": "./previews-cinematic/interiors-library-hero.png"
+        },
+        {
+          "id": "court-hero",
+          "image": "./previews-cinematic/interiors-court-hero.png"
+        },
+        {
+          "id": "apartment-hero",
+          "image": "./previews-cinematic/interiors-apartment-hero.png"
+        },
+        {
+          "id": "family-dialogue",
+          "image": "./previews-cinematic/interiors-family-dialogue.png"
+        },
+        {
+          "id": "medical-conversation",
+          "image": "./previews-cinematic/interiors-medical-conversation.png"
+        },
+        {
+          "id": "family-reading",
+          "image": "./previews-cinematic/interiors-family-reading.png"
+        },
+        {
+          "id": "utility-pantry",
+          "image": "./previews-cinematic/interiors-utility-pantry.png"
+        },
+        {
+          "id": "dressing-bath",
+          "image": "./previews-cinematic/interiors-dressing-bath.png"
+        },
+        {
+          "id": "science-lab",
+          "image": "./previews-cinematic/interiors-science-lab.png"
+        },
+        {
+          "id": "school-admin",
+          "image": "./previews-cinematic/interiors-school-admin.png"
+        },
+        {
+          "id": "clinic-exam",
+          "image": "./previews-cinematic/interiors-clinic-exam.png"
+        },
+        {
+          "id": "cafe-kitchen",
+          "image": "./previews-cinematic/interiors-cafe-kitchen.png"
+        },
+        {
+          "id": "project-room",
+          "image": "./previews-cinematic/interiors-project-room.png"
+        },
+        {
+          "id": "stock-delivery",
+          "image": "./previews-cinematic/interiors-stock-delivery.png"
+        },
+        {
+          "id": "quiet-archive",
+          "image": "./previews-cinematic/interiors-quiet-archive.png"
+        },
+        {
+          "id": "court-chambers",
+          "image": "./previews-cinematic/interiors-court-chambers.png"
+        },
+        {
+          "id": "apartment-utility",
+          "image": "./previews-cinematic/interiors-apartment-utility.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/interiors-living-hero.png",
+      "cinematicPass": "runtime-verified",
+      "originalRigPlacements": 0,
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 0,
+      "originalPlantPlacements": 0,
+      "originalAnimalPlacements": 0,
+      "qualityViews": [
+        {
+          "id": "living-hero",
+          "image": "./previews-cinematic/interiors-living-hero.png"
+        },
+        {
+          "id": "classroom-hero",
+          "image": "./previews-cinematic/interiors-classroom-hero.png"
+        },
+        {
+          "id": "hospital-hero",
+          "image": "./previews-cinematic/interiors-hospital-hero.png"
+        },
+        {
+          "id": "cafeteria-hero",
+          "image": "./previews-cinematic/interiors-cafeteria-hero.png"
+        },
+        {
+          "id": "office-hero",
+          "image": "./previews-cinematic/interiors-office-hero.png"
+        },
+        {
+          "id": "market-hero",
+          "image": "./previews-cinematic/interiors-market-hero.png"
+        },
+        {
+          "id": "library-hero",
+          "image": "./previews-cinematic/interiors-library-hero.png"
+        },
+        {
+          "id": "family-reading",
+          "image": "./previews-cinematic/interiors-family-reading.png"
+        },
+        {
+          "id": "utility-pantry",
+          "image": "./previews-cinematic/interiors-utility-pantry.png"
+        },
+        {
+          "id": "dressing-bath",
+          "image": "./previews-cinematic/interiors-dressing-bath.png"
+        },
+        {
+          "id": "science-lab",
+          "image": "./previews-cinematic/interiors-science-lab.png"
+        },
+        {
+          "id": "school-admin",
+          "image": "./previews-cinematic/interiors-school-admin.png"
+        },
+        {
+          "id": "clinic-exam",
+          "image": "./previews-cinematic/interiors-clinic-exam.png"
+        },
+        {
+          "id": "cafe-kitchen",
+          "image": "./previews-cinematic/interiors-cafe-kitchen.png"
+        },
+        {
+          "id": "project-room",
+          "image": "./previews-cinematic/interiors-project-room.png"
+        },
+        {
+          "id": "stock-delivery",
+          "image": "./previews-cinematic/interiors-stock-delivery.png"
+        },
+        {
+          "id": "quiet-archive",
+          "image": "./previews-cinematic/interiors-quiet-archive.png"
+        },
+        {
+          "id": "court-chambers",
+          "image": "./previews-cinematic/interiors-court-chambers.png"
+        },
+        {
+          "id": "apartment-utility",
+          "image": "./previews-cinematic/interiors-apartment-utility.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/interiors-family-reading.png"
+    },
+    {
+      "id": "frostfall-alps",
+      "title": "Frostfall Alps",
+      "genre": "Winter / Alpine / holiday / nature",
+      "description": "A connected original winter alpine valley with festive market village, real ski lodge and lift, groomed slope, snowy wildlife forest, reflective skating lake, snowmobile loop, geothermal springs waterfall, mountain summit refuge and scenic aerial.",
+      "status": "runtime-verified",
+      "module": "./world-alpine.mjs",
+      "tags": [
+        "winter",
+        "snow",
+        "ski",
+        "mountain",
+        "alps",
+        "ice skating",
+        "snowmobile",
+        "cable car",
+        "holiday"
+      ],
+      "locations": 14,
+      "placements": 266,
+      "locationNames": [
+        "Winter market | village square",
+        "Ski lodge | arrival terrace",
+        "Pine forest | winter wildlife",
+        "Frozen lake | skating rink",
+        "Ski slope | cableway",
+        "Snowmobile trail | mountain route",
+        "Thermal springs | frozen waterfall",
+        "Summit cabin | lookout",
+        "Lodge | fireplace lounge",
+        "Lodge | alpine dining room",
+        "Lodge | ski equipment room",
+        "Village | festive shop interior",
+        "Summit | cabin refuge interior",
+        "Frostfall Alps | valley aerial"
+      ],
+      "verifiedViews": [
+        {
+          "id": "market",
+          "image": "./previews-cinematic/frostfall-alps-market.png"
+        },
+        {
+          "id": "lodge",
+          "image": "./previews-cinematic/frostfall-alps-lodge.png"
+        },
+        {
+          "id": "forest",
+          "image": "./previews-cinematic/frostfall-alps-forest.png"
+        },
+        {
+          "id": "ice",
+          "image": "./previews-cinematic/frostfall-alps-ice.png"
+        },
+        {
+          "id": "slope",
+          "image": "./previews-cinematic/frostfall-alps-slope.png"
+        },
+        {
+          "id": "snowmobile",
+          "image": "./previews-cinematic/frostfall-alps-snowmobile.png"
+        },
+        {
+          "id": "springs",
+          "image": "./previews-cinematic/frostfall-alps-springs.png"
+        },
+        {
+          "id": "summit",
+          "image": "./previews-cinematic/frostfall-alps-summit.png"
+        },
+        {
+          "id": "lodge-lounge",
+          "image": "./previews-cinematic/frostfall-alps-lodge-lounge.png"
+        },
+        {
+          "id": "lodge-dining",
+          "image": "./previews-cinematic/frostfall-alps-lodge-dining.png"
+        },
+        {
+          "id": "ski-equipment",
+          "image": "./previews-cinematic/frostfall-alps-ski-equipment.png"
+        },
+        {
+          "id": "market-shop",
+          "image": "./previews-cinematic/frostfall-alps-market-shop.png"
+        },
+        {
+          "id": "summit-interior",
+          "image": "./previews-cinematic/frostfall-alps-summit-interior.png"
+        },
+        {
+          "id": "aerial",
+          "image": "./previews-cinematic/frostfall-alps-aerial.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/frostfall-alps-market.png",
+      "cinematicPass": "runtime-verified",
+      "originalRigPlacements": 0,
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 0,
+      "originalPlantPlacements": 0,
+      "originalAnimalPlacements": 0,
+      "qualityViews": [
+        {
+          "id": "market",
+          "image": "./previews-cinematic/frostfall-alps-market.png"
+        },
+        {
+          "id": "lodge",
+          "image": "./previews-cinematic/frostfall-alps-lodge.png"
+        },
+        {
+          "id": "forest",
+          "image": "./previews-cinematic/frostfall-alps-forest.png"
+        },
+        {
+          "id": "springs",
+          "image": "./previews-cinematic/frostfall-alps-springs.png"
+        },
+        {
+          "id": "lodge-lounge",
+          "image": "./previews-cinematic/frostfall-alps-lodge-lounge.png"
+        },
+        {
+          "id": "lodge-dining",
+          "image": "./previews-cinematic/frostfall-alps-lodge-dining.png"
+        },
+        {
+          "id": "ski-equipment",
+          "image": "./previews-cinematic/frostfall-alps-ski-equipment.png"
+        },
+        {
+          "id": "market-shop",
+          "image": "./previews-cinematic/frostfall-alps-market-shop.png"
+        },
+        {
+          "id": "summit-interior",
+          "image": "./previews-cinematic/frostfall-alps-summit-interior.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/frostfall-alps-lodge-lounge.png"
+    },
+    {
+      "id": "altair-orbit",
+      "title": "Altair Orbit - The Helios Expedition",
+      "genre": "Space / Extraterrestrial science",
+      "description": "A connected lunar film-city expedition with civilian spaceport, sealed habitats, robot survey teams, xeno-botanists, crystal crater, living greenhouse and orbital science observation set.",
+      "status": "runtime-verified",
+      "module": "./world-orbit.mjs",
+      "tags": [
+        "space",
+        "alien",
+        "planet",
+        "orbit",
+        "research",
+        "rover",
+        "spacecraft",
+        "lab",
+        "moon",
+        "scientific"
+      ],
+      "locations": 20,
+      "placements": 198,
+      "locationNames": [
+        "Helios expedition / lunar master",
+        "Passenger shuttle / arrival",
+        "Maintenance bay / shuttle service",
+        "Mission control / telemetry",
+        "Laboratory / indigenous botanist",
+        "Biodome / crop ecology",
+        "Rover traverse / survey expedition",
+        "Helios crater / prismatic valley",
+        "Orbital habitat / panorama",
+        "Orbital Alpha / docking exterior",
+        "Habitat / pressure access corridor",
+        "Crew lounge / social commons",
+        "Habitation / sleeping capsules",
+        "Habitation / galley and mess",
+        "Medical observation / crew care",
+        "Equipment stores / logistics",
+        "Research / mineral and Lumin biology",
+        "Hydroponic nursery / cultivation shelves",
+        "Orbital lower deck / crew lounge",
+        "Orbital lower deck / berthing cabins"
+      ],
+      "verifiedViews": [
+        {
+          "id": "colony-master",
+          "image": "./previews-cinematic/altair-orbit-colony-master.png"
+        },
+        {
+          "id": "arrival-pad",
+          "image": "./previews-cinematic/altair-orbit-arrival-pad.png"
+        },
+        {
+          "id": "repair-hangar",
+          "image": "./previews-cinematic/altair-orbit-repair-hangar.png"
+        },
+        {
+          "id": "mission-control",
+          "image": "./previews-cinematic/altair-orbit-mission-control.png"
+        },
+        {
+          "id": "xeno-lab",
+          "image": "./previews-cinematic/altair-orbit-xeno-lab.png"
+        },
+        {
+          "id": "living-dome",
+          "image": "./previews-cinematic/altair-orbit-living-dome.png"
+        },
+        {
+          "id": "rover-traverse",
+          "image": "./previews-cinematic/altair-orbit-rover-traverse.png"
+        },
+        {
+          "id": "crystal-valley",
+          "image": "./previews-cinematic/altair-orbit-crystal-valley.png"
+        },
+        {
+          "id": "orbital-window",
+          "image": "./previews-cinematic/altair-orbit-orbital-window.png"
+        },
+        {
+          "id": "orbital-dock",
+          "image": "./previews-cinematic/altair-orbit-orbital-dock.png"
+        },
+        {
+          "id": "habitat-corridor",
+          "image": "./previews-cinematic/altair-orbit-habitat-corridor.png"
+        },
+        {
+          "id": "crew-commons",
+          "image": "./previews-cinematic/altair-orbit-crew-commons.png"
+        },
+        {
+          "id": "crew-bunks",
+          "image": "./previews-cinematic/altair-orbit-crew-bunks.png"
+        },
+        {
+          "id": "crew-mess",
+          "image": "./previews-cinematic/altair-orbit-crew-mess.png"
+        },
+        {
+          "id": "medical-bay",
+          "image": "./previews-cinematic/altair-orbit-medical-bay.png"
+        },
+        {
+          "id": "equipment-stores",
+          "image": "./previews-cinematic/altair-orbit-equipment-stores.png"
+        },
+        {
+          "id": "sample-research",
+          "image": "./previews-cinematic/altair-orbit-sample-research.png"
+        },
+        {
+          "id": "hydroponic-nursery",
+          "image": "./previews-cinematic/altair-orbit-hydroponic-nursery.png"
+        },
+        {
+          "id": "orbital-commons",
+          "image": "./previews-cinematic/altair-orbit-orbital-commons.png"
+        },
+        {
+          "id": "orbital-berths",
+          "image": "./previews-cinematic/altair-orbit-orbital-berths.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/altair-orbit-arrival-pad.png",
+      "cinematicPass": "runtime-verified",
+      "originalRigPlacements": 12,
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 12,
+      "originalPlantPlacements": 0,
+      "originalAnimalPlacements": 0,
+      "qualityViews": [
+        {
+          "id": "xeno-lab",
+          "image": "./previews-cinematic/altair-orbit-xeno-lab.png"
+        },
+        {
+          "id": "living-dome",
+          "image": "./previews-cinematic/altair-orbit-living-dome.png"
+        },
+        {
+          "id": "rover-traverse",
+          "image": "./previews-cinematic/altair-orbit-rover-traverse.png"
+        },
+        {
+          "id": "orbital-window",
+          "image": "./previews-cinematic/altair-orbit-orbital-window.png"
+        },
+        {
+          "id": "habitat-corridor",
+          "image": "./previews-cinematic/altair-orbit-habitat-corridor.png"
+        },
+        {
+          "id": "crew-commons",
+          "image": "./previews-cinematic/altair-orbit-crew-commons.png"
+        },
+        {
+          "id": "crew-bunks",
+          "image": "./previews-cinematic/altair-orbit-crew-bunks.png"
+        },
+        {
+          "id": "crew-mess",
+          "image": "./previews-cinematic/altair-orbit-crew-mess.png"
+        },
+        {
+          "id": "medical-bay",
+          "image": "./previews-cinematic/altair-orbit-medical-bay.png"
+        },
+        {
+          "id": "equipment-stores",
+          "image": "./previews-cinematic/altair-orbit-equipment-stores.png"
+        },
+        {
+          "id": "sample-research",
+          "image": "./previews-cinematic/altair-orbit-sample-research.png"
+        },
+        {
+          "id": "hydroponic-nursery",
+          "image": "./previews-cinematic/altair-orbit-hydroponic-nursery.png"
+        },
+        {
+          "id": "orbital-commons",
+          "image": "./previews-cinematic/altair-orbit-orbital-commons.png"
+        },
+        {
+          "id": "orbital-berths",
+          "image": "./previews-cinematic/altair-orbit-orbital-berths.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/altair-orbit-habitat-corridor.png"
+    },
+    {
+      "id": "epoch",
+      "title": "Epoch Â· Before the First Horizon",
+      "genre": "Prehistoric / jungle expedition fantasy",
+      "description": "Natural-history cinematic prehistoric film set: textured, irregular canyon and rainforest terrain, subtle atmospheric depth, anatomically shaped articulated dinosaurs, natural materials and larger exploration interiors.",
+      "status": "runtime-verified",
+      "module": "./world-epoch.mjs",
+      "tags": [
+        "prehistoric",
+        "dinosaur",
+        "dino",
+        "jungle",
+        "volcano",
+        "fossil",
+        "swamp",
+        "expedition"
+      ],
+      "locations": 11,
+      "placements": 348,
+      "locationNames": [
+        "Primordial Jungle | dinosaur encounter",
+        "Herd | river crossing",
+        "Giant Ferns | emerald grove",
+        "Cinder Ridge | volcano reveal",
+        "Fossil Cave | archaeological reveal",
+        "Mistveil | cascade encounter",
+        "Rootwater | reflective mangrove",
+        "Dawn Expedition | camp arrival",
+        "Fossil Cavern | deep archaeological chamber",
+        "Expedition Lodge | furnished planning room",
+        "Nursery Meadow | family and nesting eggs"
+      ],
+      "verifiedViews": [
+        {
+          "id": "primordial-jungle",
+          "image": "./previews-cinematic/epoch-primordial-jungle.png"
+        },
+        {
+          "id": "river-crossing",
+          "image": "./previews-cinematic/epoch-river-crossing.png"
+        },
+        {
+          "id": "fern-cathedral",
+          "image": "./previews-cinematic/epoch-fern-cathedral.png"
+        },
+        {
+          "id": "cinder-ridge",
+          "image": "./previews-cinematic/epoch-cinder-ridge.png"
+        },
+        {
+          "id": "fossil-dig",
+          "image": "./previews-cinematic/epoch-fossil-dig.png"
+        },
+        {
+          "id": "mistveil-falls",
+          "image": "./previews-cinematic/epoch-mistveil-falls.png"
+        },
+        {
+          "id": "rootwater-swamp",
+          "image": "./previews-cinematic/epoch-rootwater-swamp.png"
+        },
+        {
+          "id": "dawn-expedition",
+          "image": "./previews-cinematic/epoch-dawn-expedition.png"
+        },
+        {
+          "id": "interior-fossil-cavern",
+          "image": "./previews-cinematic/epoch-interior-fossil-cavern.png"
+        },
+        {
+          "id": "expedition-lodge",
+          "image": "./previews-cinematic/epoch-expedition-lodge.png"
+        },
+        {
+          "id": "dinosaurs-nursery",
+          "image": "./previews-cinematic/epoch-dinosaurs-nursery.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/epoch-river-crossing.png",
+      "cinematicPass": "runtime-verified",
+      "originalRigPlacements": 15,
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 15,
+      "originalPlantPlacements": 0,
+      "originalAnimalPlacements": 0,
+      "qualityViews": [
+        {
+          "id": "primordial-jungle",
+          "image": "./previews-cinematic/epoch-primordial-jungle.png"
+        },
+        {
+          "id": "river-crossing",
+          "image": "./previews-cinematic/epoch-river-crossing.png"
+        },
+        {
+          "id": "fern-cathedral",
+          "image": "./previews-cinematic/epoch-fern-cathedral.png"
+        },
+        {
+          "id": "cinder-ridge",
+          "image": "./previews-cinematic/epoch-cinder-ridge.png"
+        },
+        {
+          "id": "fossil-dig",
+          "image": "./previews-cinematic/epoch-fossil-dig.png"
+        },
+        {
+          "id": "mistveil-falls",
+          "image": "./previews-cinematic/epoch-mistveil-falls.png"
+        },
+        {
+          "id": "rootwater-swamp",
+          "image": "./previews-cinematic/epoch-rootwater-swamp.png"
+        },
+        {
+          "id": "dawn-expedition",
+          "image": "./previews-cinematic/epoch-dawn-expedition.png"
+        },
+        {
+          "id": "interior-fossil-cavern",
+          "image": "./previews-cinematic/epoch-interior-fossil-cavern.png"
+        },
+        {
+          "id": "expedition-lodge",
+          "image": "./previews-cinematic/epoch-expedition-lodge.png"
+        },
+        {
+          "id": "dinosaurs-nursery",
+          "image": "./previews-cinematic/epoch-dinosaurs-nursery.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/epoch-interior-fossil-cavern.png",
+      "realismPass": "runtime-verified"
+    },
+    {
+      "id": "helix-metropolis",
+      "title": "Helix Metropolis",
+      "genre": "Superhero / futuristic city / rescue",
+      "description": "Original superhero alliance headquarters and eight cinematic sets: command chamber, helipad, speed training gym, quantum lab, rescue street, transit and interdimensional gateway.",
+      "status": "runtime-verified",
+      "module": "./world-hero.mjs",
+      "tags": [
+        "superhero",
+        "hero",
+        "powers",
+        "city",
+        "avenger-inspired",
+        "original",
+        "headquarters",
+        "rescue",
+        "sci-fi",
+        "laboratory",
+        "portal"
+      ],
+      "locations": 19,
+      "placements": 346,
+      "locationNames": [
+        "Helix metropolis / establishing",
+        "Alliance headquarters / welcome plaza",
+        "Operations chamber / holographic district",
+        "Aerial response deck / armored flyer",
+        "Kinetic training hall / speed specialist",
+        "Quantum laboratory / scientist hero",
+        "Civilian rescue / stone guardian",
+        "Harborline boulevard / commuter support",
+        "Aether Gateway / portal promenade",
+        "Solstice / character portrait",
+        "Helix lobby / welcome and visitor check-in",
+        "Helix HQ / multi-floor stair and lift",
+        "Alliance mezzanine / team lounge and cafe",
+        "Alliance mezzanine / suit fitting and locker room",
+        "Operations suite / analytics and meeting zone",
+        "Kinetic annex / recovery and wellness clinic",
+        "Quantum annex / precision maintenance workshop",
+        "Quantum annex / labelled logistics storage",
+        "Helix civic gardens / city animals and greenery"
+      ],
+      "verifiedViews": [
+        {
+          "id": "helix-tower",
+          "image": "./previews-cinematic/helix-metropolis-helix-tower.png"
+        },
+        {
+          "id": "alliance-lobby",
+          "image": "./previews-cinematic/helix-metropolis-alliance-lobby.png"
+        },
+        {
+          "id": "war-room",
+          "image": "./previews-cinematic/helix-metropolis-war-room.png"
+        },
+        {
+          "id": "aerial-pad",
+          "image": "./previews-cinematic/helix-metropolis-aerial-pad.png"
+        },
+        {
+          "id": "kinetic-gym",
+          "image": "./previews-cinematic/helix-metropolis-kinetic-gym.png"
+        },
+        {
+          "id": "quantum-lab",
+          "image": "./previews-cinematic/helix-metropolis-quantum-lab.png"
+        },
+        {
+          "id": "city-rescue",
+          "image": "./previews-cinematic/helix-metropolis-city-rescue.png"
+        },
+        {
+          "id": "harborline-transit",
+          "image": "./previews-cinematic/helix-metropolis-harborline-transit.png"
+        },
+        {
+          "id": "aether-gateway",
+          "image": "./previews-cinematic/helix-metropolis-aether-gateway.png"
+        },
+        {
+          "id": "hero-profile",
+          "image": "./previews-cinematic/helix-metropolis-hero-profile.png"
+        },
+        {
+          "id": "reception-interior",
+          "image": "./previews-cinematic/helix-metropolis-reception-interior.png"
+        },
+        {
+          "id": "tower-connector",
+          "image": "./previews-cinematic/helix-metropolis-tower-connector.png"
+        },
+        {
+          "id": "team-lounge",
+          "image": "./previews-cinematic/helix-metropolis-team-lounge.png"
+        },
+        {
+          "id": "wardrobe-suite",
+          "image": "./previews-cinematic/helix-metropolis-wardrobe-suite.png"
+        },
+        {
+          "id": "command-suite",
+          "image": "./previews-cinematic/helix-metropolis-command-suite.png"
+        },
+        {
+          "id": "recovery-clinic",
+          "image": "./previews-cinematic/helix-metropolis-recovery-clinic.png"
+        },
+        {
+          "id": "lab-workshop",
+          "image": "./previews-cinematic/helix-metropolis-lab-workshop.png"
+        },
+        {
+          "id": "lab-inventory",
+          "image": "./previews-cinematic/helix-metropolis-lab-inventory.png"
+        },
+        {
+          "id": "civic-greenway",
+          "image": "./previews-cinematic/helix-metropolis-civic-greenway.png"
+        }
+      ],
+      "thumbnail": "./previews-cinematic/helix-metropolis-hero-profile.png",
+      "cinematicPass": "runtime-verified",
+      "originalRigPlacements": 21,
+      "qualityPass": "runtime-verified",
+      "authoredOriginalRigPlacements": 21,
+      "originalPlantPlacements": 0,
+      "originalAnimalPlacements": 0,
+      "qualityViews": [
+        {
+          "id": "alliance-lobby",
+          "image": "./previews-cinematic/helix-metropolis-alliance-lobby.png"
+        },
+        {
+          "id": "war-room",
+          "image": "./previews-cinematic/helix-metropolis-war-room.png"
+        },
+        {
+          "id": "kinetic-gym",
+          "image": "./previews-cinematic/helix-metropolis-kinetic-gym.png"
+        },
+        {
+          "id": "hero-profile",
+          "image": "./previews-cinematic/helix-metropolis-hero-profile.png"
+        },
+        {
+          "id": "reception-interior",
+          "image": "./previews-cinematic/helix-metropolis-reception-interior.png"
+        },
+        {
+          "id": "tower-connector",
+          "image": "./previews-cinematic/helix-metropolis-tower-connector.png"
+        },
+        {
+          "id": "team-lounge",
+          "image": "./previews-cinematic/helix-metropolis-team-lounge.png"
+        },
+        {
+          "id": "wardrobe-suite",
+          "image": "./previews-cinematic/helix-metropolis-wardrobe-suite.png"
+        },
+        {
+          "id": "command-suite",
+          "image": "./previews-cinematic/helix-metropolis-command-suite.png"
+        },
+        {
+          "id": "recovery-clinic",
+          "image": "./previews-cinematic/helix-metropolis-recovery-clinic.png"
+        },
+        {
+          "id": "lab-workshop",
+          "image": "./previews-cinematic/helix-metropolis-lab-workshop.png"
+        },
+        {
+          "id": "lab-inventory",
+          "image": "./previews-cinematic/helix-metropolis-lab-inventory.png"
+        },
+        {
+          "id": "civic-greenway",
+          "image": "./previews-cinematic/helix-metropolis-civic-greenway.png"
+        }
+      ],
+      "interiorThumbnail": "./previews-cinematic/helix-metropolis-reception-interior.png"
+    }
+  ],
+  "variationPolicy": {
+    "goal": 100000,
+    "implemented": "Authored flagship worlds, deterministic atmosphere recipes, 54 authored component kits and 12 multiset blueprints, saved scenes, cross-world staging of original characters/wildlife/botanicals, and larger furnished connected interiors. No inflated scene totals."
+  },
+  "verifiedSummary": {
+    "flagships": 20,
+    "cameraSetups": 253,
+    "placementsIncludingMaplewoodCast": 4786,
+    "authoredOriginalRigPlacements": 112,
+    "reusableOriginalRigIdentities": 73,
+    "singleSetKits": 54,
+    "multiSetBlueprints": 12,
+    "note": "Counts distinguish imported model/approved cast placements and procedural creature/character placements; repeated placements are not unique files. User-placed scenes and original assets are not counted as independent authored worlds.",
+    "originalPlantPlacements": 65,
+    "ecologyAnimalPlacements": 14,
+    "qualityUpgradedWorlds": 20,
+    "newQualityCameraSetups": 95,
+    "epochRealismPass": true
+  }
+}

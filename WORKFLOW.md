@@ -10,3 +10,6 @@
 8. When maintaining this backup, verify it remains private, update the relevant project's current notes only for meaningful, verified changes, keep historic document archives unchanged, and commit a dated update. If facts are unverified, label them. Stop any update if ownership/privacy cannot be verified.
 
 Owner requested GitHub continuity backup on 26 December 2026, not a production code repository.
+
+## 27 Dec 2026 continuity update
+The owner requested a handover before Business access ends. Reconstruct work using the project map, dated verified notes, the recovery patch and selected original code. Source worktrees, raw media, models, licensed third-party assets, account sessions and credentials are not transferred. Verify repo privacy and owner access before each sync. Current priority is continuous original Shorts without routine clarification; no public posting or paid jobs. Update individual handovers with verified results, not plans; avoid duplicate active jobs and preserve archive.

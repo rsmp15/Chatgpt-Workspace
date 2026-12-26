@@ -1,0 +1,1654 @@
+{
+  "characters": {
+    "rstyle-varsity-npc": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Full image, same raster and coordinate system."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          160,
+          48,
+          255,
+          158
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          164,
+          85,
+          251,
+          158
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          143,
+          141,
+          285,
+          263
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          131,
+          183,
+          173,
+          259
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          252,
+          183,
+          302,
+          281
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          165,
+          244,
+          255,
+          350
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          165,
+          246,
+          213,
+          343
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          209,
+          246,
+          255,
+          350
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      }
+    ],
+    "rstyle-plaid-npc": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Full image, same raster and coordinate system."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          160,
+          48,
+          260,
+          155
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          171,
+          84,
+          254,
+          155
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          155,
+          135,
+          272,
+          253
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          109,
+          179,
+          165,
+          244
+        ],
+        "gridSize": 8,
+        "note": "Rigid-limb reference: the visible lower arm is the hand region."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          248,
+          183,
+          324,
+          266
+        ],
+        "gridSize": 8,
+        "note": "Rigid-limb reference: the visible lower arm is the hand region."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          161,
+          237,
+          262,
+          337
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          161,
+          237,
+          212,
+          329
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          206,
+          237,
+          262,
+          337
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      }
+    ],
+    "rstyle-bacon-npc": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Full image, same raster and coordinate system."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          153,
+          42,
+          271,
+          151
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          176,
+          82,
+          249,
+          152
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          146,
+          130,
+          279,
+          251
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          116,
+          172,
+          173,
+          248
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          258,
+          187,
+          312,
+          276
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          165,
+          237,
+          259,
+          341
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          167,
+          239,
+          213,
+          337
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          211,
+          239,
+          259,
+          341
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      }
+    ],
+    "rstyle-crown-npc": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Full image, same raster and coordinate system."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          159,
+          48,
+          270,
+          175
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          162,
+          110,
+          250,
+          172
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          150,
+          142,
+          276,
+          270
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          108,
+          180,
+          167,
+          254
+        ],
+        "gridSize": 8,
+        "note": "Rigid-limb reference: the visible lower arm is the hand region."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          248,
+          193,
+          319,
+          278
+        ],
+        "gridSize": 8,
+        "note": "Rigid-limb reference: the visible lower arm is the hand region."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          159,
+          248,
+          263,
+          345
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          159,
+          249,
+          211,
+          338
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          205,
+          249,
+          263,
+          345
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      }
+    ],
+    "rstyle-silver-dancer": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Full image, same raster and coordinate system."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          120,
+          77,
+          329,
+          246
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          151,
+          133,
+          275,
+          240
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          131,
+          220,
+          322,
+          398
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          62,
+          325,
+          148,
+          417
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          291,
+          338,
+          378,
+          420
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          145,
+          384,
+          298,
+          420
+        ],
+        "gridSize": 8,
+        "note": "The reference is cropped at the upper thighs. Lower leg geometry is not visible and cannot be compared."
+      }
+    ],
+    "rstyle-battle-dummy": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Full image, same raster and coordinate system."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          147,
+          30,
+          278,
+          149
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          167,
+          86,
+          249,
+          151
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          143,
+          135,
+          275,
+          256
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          96,
+          178,
+          165,
+          248
+        ],
+        "gridSize": 8,
+        "note": "Rigid-limb reference: the visible lower arm is the hand region."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          251,
+          183,
+          334,
+          275
+        ],
+        "gridSize": 8,
+        "note": "Rigid-limb reference: the visible lower arm is the hand region."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          150,
+          237,
+          266,
+          351
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          150,
+          237,
+          212,
+          337
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          205,
+          237,
+          266,
+          351
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      }
+    ],
+    "rstyle-street-avatar": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Full image, same raster and coordinate system."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          165,
+          57,
+          254,
+          159
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          173,
+          87,
+          248,
+          157
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          148,
+          145,
+          281,
+          259
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          116,
+          181,
+          175,
+          255
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          258,
+          188,
+          309,
+          281
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          166,
+          242,
+          263,
+          345
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          166,
+          242,
+          215,
+          337
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          209,
+          242,
+          263,
+          345
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      }
+    ],
+    "rstyle-frost-boss": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Full image, same raster and coordinate system."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          192,
+          54,
+          275,
+          166
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          197,
+          94,
+          268,
+          165
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          151,
+          131,
+          309,
+          235
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          144,
+          164,
+          205,
+          240
+        ],
+        "gridSize": 8,
+        "note": "Armored hand/lower arm is partially occluded; compare only visible geometry."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          258,
+          172,
+          308,
+          241
+        ],
+        "gridSize": 8,
+        "note": "Armored hand/lower arm is partially occluded; compare only visible geometry."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          184,
+          215,
+          262,
+          295
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          184,
+          216,
+          224,
+          290
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          221,
+          216,
+          262,
+          295
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "wings",
+        "label": "Wing geometry",
+        "box": [
+          64,
+          8,
+          416,
+          183
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "ornament",
+        "label": "Decorative accessory",
+        "box": [
+          0,
+          190,
+          184,
+          376
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      }
+    ],
+    "rstyle-classic-builder": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Full image, same raster and coordinate system."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          162,
+          53,
+          256,
+          155
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          169,
+          86,
+          252,
+          154
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          143,
+          137,
+          279,
+          262
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          102,
+          183,
+          162,
+          245
+        ],
+        "gridSize": 8,
+        "note": "Rigid-limb reference: the visible lower arm is the hand region."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          250,
+          198,
+          326,
+          273
+        ],
+        "gridSize": 8,
+        "note": "Rigid-limb reference: the visible lower arm is the hand region."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          157,
+          242,
+          264,
+          346
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          157,
+          243,
+          211,
+          336
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          206,
+          243,
+          264,
+          346
+        ],
+        "gridSize": 8,
+        "note": "Same reference-coordinate crop; any misaligned geometry remains visible."
+      }
+    ],
+    "rstyle-milo": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          121,
+          5,
+          300,
+          153
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          146,
+          59,
+          252,
+          148
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          150,
+          143,
+          262,
+          264
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          99,
+          188,
+          174,
+          270
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          243,
+          188,
+          322,
+          277
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          128,
+          255,
+          279,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          130,
+          255,
+          209,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          209,
+          255,
+          278,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      }
+    ],
+    "rstyle-ivy": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          121,
+          5,
+          300,
+          153
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          146,
+          59,
+          252,
+          148
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          150,
+          143,
+          262,
+          264
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          99,
+          188,
+          174,
+          270
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          243,
+          188,
+          322,
+          277
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          128,
+          255,
+          279,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          130,
+          255,
+          209,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          209,
+          255,
+          278,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      }
+    ],
+    "rstyle-nico": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          121,
+          5,
+          300,
+          153
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          146,
+          59,
+          252,
+          148
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          150,
+          143,
+          262,
+          264
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          99,
+          188,
+          174,
+          270
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          243,
+          188,
+          322,
+          277
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          128,
+          255,
+          279,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          130,
+          255,
+          209,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          209,
+          255,
+          278,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      }
+    ],
+    "rstyle-grandma": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          121,
+          5,
+          300,
+          153
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          146,
+          59,
+          252,
+          148
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          150,
+          143,
+          262,
+          264
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          99,
+          188,
+          174,
+          270
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          243,
+          188,
+          322,
+          277
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          128,
+          255,
+          279,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          130,
+          255,
+          209,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          209,
+          255,
+          278,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      }
+    ],
+    "rstyle-lila": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          121,
+          5,
+          300,
+          153
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          146,
+          59,
+          252,
+          148
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          150,
+          143,
+          262,
+          264
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          99,
+          188,
+          174,
+          270
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          243,
+          188,
+          322,
+          277
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          128,
+          255,
+          279,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          130,
+          255,
+          209,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          209,
+          255,
+          278,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      }
+    ],
+    "rstyle-joss": [
+      {
+        "key": "overall",
+        "label": "Overall mesh",
+        "box": [
+          0,
+          0,
+          420,
+          420
+        ],
+        "gridSize": 12,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "head",
+        "label": "Head & hair",
+        "box": [
+          121,
+          5,
+          300,
+          153
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "face",
+        "label": "Face only",
+        "box": [
+          146,
+          59,
+          252,
+          148
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "torso",
+        "label": "Middle body",
+        "box": [
+          150,
+          143,
+          262,
+          264
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "leftHand",
+        "label": "Screen-left hand / lower arm",
+        "box": [
+          99,
+          188,
+          174,
+          270
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "rightHand",
+        "label": "Screen-right hand / lower arm",
+        "box": [
+          243,
+          188,
+          322,
+          277
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "legs",
+        "label": "Both legs",
+        "box": [
+          128,
+          255,
+          279,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "leftLeg",
+        "label": "Screen-left leg",
+        "box": [
+          130,
+          255,
+          209,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      },
+      {
+        "key": "rightLeg",
+        "label": "Screen-right leg",
+        "box": [
+          209,
+          255,
+          278,
+          411
+        ],
+        "gridSize": 8,
+        "note": "Original Frame Studio model and block adaptation rendered from the same camera."
+      }
+    ]
+  }
+}

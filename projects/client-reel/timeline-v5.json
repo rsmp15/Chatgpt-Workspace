@@ -1,0 +1,126 @@
+{
+  "source_audio": "D:\\Downloads\\download.mp4",
+  "fps": 30,
+  "frames": 429,
+  "duration": 14.3,
+  "method": "manual editorial cut points based on detected spectral-flux transients and low-frequency return",
+  "shots": [
+    {
+      "source": "WhatsApp Video 2026-12-25 at 11.02.52 PM.mp4",
+      "purpose": "Hero floral arch; immediate hook",
+      "start_seconds": 0.0,
+      "target_audio_onset_seconds": 0,
+      "error_ms": 0.0,
+      "end_seconds": 1.1666666666666667,
+      "transition": "cut"
+    },
+    {
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "purpose": "Bouquet detail",
+      "start_seconds": 1.1666666666666667,
+      "target_audio_onset_seconds": 1.161,
+      "error_ms": 5.67,
+      "end_seconds": 2.3,
+      "transition": "zoom"
+    },
+    {
+      "source": "WhatsApp Video 2026-12-25 at 11.02.53 PM.mp4",
+      "purpose": "Craftsmanship: petal placement",
+      "start_seconds": 2.3,
+      "target_audio_onset_seconds": 2.316,
+      "error_ms": -16.0,
+      "end_seconds": 3.466666666666667,
+      "transition": "cut"
+    },
+    {
+      "source": "WhatsApp Video 2026-12-25 at 11.02.53 PM.mp4",
+      "purpose": "Finished flower heart",
+      "start_seconds": 3.466666666666667,
+      "target_audio_onset_seconds": 3.471,
+      "error_ms": -4.33,
+      "end_seconds": 4.633333333333334,
+      "transition": "cut"
+    },
+    {
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "purpose": "Diagonal grand entry reveal",
+      "start_seconds": 4.633333333333334,
+      "target_audio_onset_seconds": 4.627,
+      "error_ms": 6.33,
+      "end_seconds": 5.8,
+      "transition": "zoom"
+    },
+    {
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "purpose": "Crystal chandelier macro",
+      "start_seconds": 5.8,
+      "target_audio_onset_seconds": 5.788,
+      "error_ms": 12.0,
+      "end_seconds": 6.966666666666667,
+      "transition": "cut"
+    },
+    {
+      "source": "WhatsApp Video 2026-12-25 at 11.02.52 PM.mp4",
+      "purpose": "Canopy through corridor",
+      "start_seconds": 6.966666666666667,
+      "target_audio_onset_seconds": 6.954,
+      "error_ms": 12.67,
+      "end_seconds": 8.7,
+      "transition": "whip"
+    },
+    {
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "purpose": "Evening entrance wide",
+      "start_seconds": 8.7,
+      "target_audio_onset_seconds": 8.684,
+      "error_ms": 16.0,
+      "end_seconds": 9.266666666666667,
+      "transition": "zoom"
+    },
+    {
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "purpose": "Crystal light detail",
+      "start_seconds": 9.266666666666667,
+      "target_audio_onset_seconds": 9.265,
+      "error_ms": 1.67,
+      "end_seconds": 10.133333333333333,
+      "transition": "cut"
+    },
+    {
+      "source": "WhatsApp Video 2026-12-25 at 11.02.52 PM.mp4",
+      "purpose": "White floral macro",
+      "start_seconds": 10.133333333333333,
+      "target_audio_onset_seconds": 10.13,
+      "error_ms": 3.33,
+      "end_seconds": 10.7,
+      "transition": "whip"
+    },
+    {
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "purpose": "Overhead floral canopy",
+      "start_seconds": 10.7,
+      "target_audio_onset_seconds": 10.687,
+      "error_ms": 13.0,
+      "end_seconds": 11.566666666666666,
+      "transition": "cut"
+    },
+    {
+      "source": "hatsApp Video 2026-12-25 at 11.02.53 PM.mp4",
+      "purpose": "Ceremony statue close detail",
+      "start_seconds": 11.566666666666666,
+      "target_audio_onset_seconds": 11.558,
+      "error_ms": 8.67,
+      "end_seconds": 12.433333333333334,
+      "transition": "zoom"
+    },
+    {
+      "source": "hatsApp Video 2026-12-25 at 11.02.53 PM.mp4",
+      "purpose": "Final hero pullback and brand",
+      "start_seconds": 12.433333333333334,
+      "target_audio_onset_seconds": 12.423,
+      "error_ms": 10.33,
+      "end_seconds": 14.3,
+      "transition": "light"
+    }
+  ]
+}

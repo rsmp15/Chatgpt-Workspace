@@ -1,13 +1,13 @@
 # ChatGPT Workspace
-
 Private, owner-authorized continuity repository for Ritesh's projects. This is a portable project handover, not a replacement for ChatGPT memory or a transfer of live sessions.
 
 ## Start here
+- [PROJECTS.md](PROJECTS.md) - current project map.
+- [Original Shorts](projects/shorts/CURRENT.md) - PRIMARY ACTIVE project; V5 native baseline, production plan, original story register, selected editable sources.
+- [Selene RC3](projects/selene/CURRENT.md) - verified exact-tree recovery patch and [four workstream prompts](projects/selene/FOUR-WORKSTREAMS.md); staging not released.
+- [Film City](projects/film-city/CURRENT.md) - Three.js local scene toolkit handover and selected source snapshot.
+- [WORKFLOW.md](WORKFLOW.md) - how to maintain this backup.
+- Other historic projects remain mapped below.
 
-- `PROJECTS.md` — current project map and status.
-- `projects/selene/` — Selene scope, handovers, sprint branches and acceptance criteria.
-- `projects/vega/` — VEGA decisions and safeguards.
-- `projects/film-city/` — Film City V3 scope and paused implementation brief.
-- `WORKFLOW.md` — how to resume work and maintain this repository.
+Only owner-authorized project notes, decisions, curated authored source and portable recovery patches belong here. Do not commit tokens, credentials, environment secrets, raw private conversation exports, private assistant instructions, unrelated personal data, third-party asset binaries or private client media. Validate actual source repository, access and current branch before continuing. This repository does not transfer accounts, app sessions, model entitlement or live deployment status.
 
-Only user-owned project notes and decisions belong here. Never commit credentials, tokens, environment files, raw private conversation exports, hidden assistant instructions, or sensitive unrelated personal information. Validate the current source repository, access and branch state before continuing work; this repository is a dated reference, not a live deployment status.

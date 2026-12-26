@@ -1,0 +1,290 @@
+[
+  {
+    "world": "maplewood",
+    "rooms": [
+      {
+        "id": "annex-maple-family-home",
+        "title": "Maplewood family living & kitchen",
+        "props": 21,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-maple-learning-hub",
+        "title": "Maplewood school learning hub",
+        "props": 24,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-maple-health-clinic",
+        "title": "Maplewood clinic and reception",
+        "props": 14,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      }
+    ],
+    "cameraCount": 4
+  },
+  {
+    "world": "emerald-coast",
+    "rooms": [
+      {
+        "id": "annex-keeper-quarters",
+        "title": "Lighthouse keeper’s quarters",
+        "props": 17,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-harbour-chandlery",
+        "title": "Harbour chandlery & chart room",
+        "props": 18,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-seaside-inn",
+        "title": "Seaside inn dining hall",
+        "props": 20,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      }
+    ],
+    "cameraCount": 4
+  },
+  {
+    "world": "aurelia-sanctum",
+    "rooms": [
+      {
+        "id": "annex-marble-council",
+        "title": "Marble council chamber",
+        "props": 15,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-celestial-archive",
+        "title": "Celestial archive & reading room",
+        "props": 15,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-oracle-atrium",
+        "title": "Oracle’s winter garden atrium",
+        "props": 14,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      }
+    ],
+    "cameraCount": 4
+  },
+  {
+    "world": "blackthorn",
+    "rooms": [
+      {
+        "id": "annex-manor-library",
+        "title": "Blackthorn manor library",
+        "props": 16,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-manor-drawing",
+        "title": "Grand manor drawing room",
+        "props": 14,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-chapel-sacristy",
+        "title": "Chapel sacristy & vestry",
+        "props": 13,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      }
+    ],
+    "cameraCount": 4
+  },
+  {
+    "world": "velocity-ridge",
+    "rooms": [
+      {
+        "id": "annex-engineering-garage",
+        "title": "Race engineering garage",
+        "props": 12,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-driver-briefing",
+        "title": "Driver briefing lounge",
+        "props": 15,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-strategy-operations",
+        "title": "Race strategy operations suite",
+        "props": 18,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      }
+    ],
+    "cameraCount": 4
+  },
+  {
+    "world": "rosewater",
+    "rooms": [
+      {
+        "id": "annex-bridal-suite",
+        "title": "Rosewater bridal preparation suite",
+        "props": 13,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-grand-reception",
+        "title": "Grand reception banquet room",
+        "props": 26,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-villa-breakfast",
+        "title": "Villa breakfast and salon",
+        "props": 18,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      }
+    ],
+    "cameraCount": 4
+  },
+  {
+    "world": "parallax",
+    "rooms": [
+      {
+        "id": "annex-clockmaker-workshop",
+        "title": "Chronolith clockmaker’s atelier",
+        "props": 12,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-mirror-gallery-room",
+        "title": "Hall of impossible reflections",
+        "props": 14,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-dream-inn",
+        "title": "Dreamland sleeping chamber",
+        "props": 13,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      }
+    ],
+    "cameraCount": 4
+  },
+  {
+    "world": "verdant-kingdom",
+    "rooms": [
+      {
+        "id": "annex-academy-library",
+        "title": "Academy grand library",
+        "props": 15,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-advanced-alchemy",
+        "title": "Advanced alchemy laboratory",
+        "props": 15,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      },
+      {
+        "id": "annex-academy-common",
+        "title": "Academy dormitory common room",
+        "props": 16,
+        "dimensions": [
+          21,
+          18,
+          5.9
+        ]
+      }
+    ],
+    "cameraCount": 4
+  }
+]

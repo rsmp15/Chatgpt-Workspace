@@ -1,0 +1,79 @@
+{
+  "voice": "am_adam",
+  "duration": 35.0,
+  "words": 100,
+  "lines": [
+    {
+      "key": "hook",
+      "text": "Today, my bicycle flew onto a roof!",
+      "start": 0.18,
+      "end": 2.228
+    },
+    {
+      "key": "rule",
+      "text": "In this town, umbrellas can do anything.",
+      "start": 2.408,
+      "end": 4.4347
+    },
+    {
+      "key": "friend",
+      "text": "My friend's umbrella kept him dry. Mine had a golden button.",
+      "start": 4.6147,
+      "end": 7.9427
+    },
+    {
+      "key": "first",
+      "text": "I pressed it. One apple floated.",
+      "start": 8.1027,
+      "end": 9.8947
+    },
+    {
+      "key": "higher",
+      "text": "Then the whole crate went up. Then my bike!",
+      "start": 10.0947,
+      "end": 12.1213
+    },
+    {
+      "key": "together",
+      "text": "My friend grabbed my hand. We both flew!",
+      "start": 12.3613,
+      "end": 14.644
+    },
+    {
+      "key": "lost",
+      "text": "I tried to turn it off, but the umbrella slipped away.",
+      "start": 14.874,
+      "end": 17.562
+    },
+    {
+      "key": "bird",
+      "text": "Just then, the same little robin from the fruit stand swooped in.",
+      "start": 17.822,
+      "end": 20.9367
+    },
+    {
+      "key": "rescue",
+      "text": "It caught the handle and flew back to me.",
+      "start": 21.1367,
+      "end": 22.9713
+    },
+    {
+      "key": "land",
+      "text": "I pressed the button. Everything landed safely.",
+      "start": 23.1813,
+      "end": 25.72
+    },
+    {
+      "key": "twist",
+      "text": "But the robin pecked the button again.",
+      "start": 25.96,
+      "end": 27.624
+    },
+    {
+      "key": "loop",
+      "text": "Wait! My bike's going up again!",
+      "start": 27.824,
+      "end": 29.4027
+    }
+  ]
+}

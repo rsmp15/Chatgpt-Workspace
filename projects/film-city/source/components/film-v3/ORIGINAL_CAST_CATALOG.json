@@ -1,0 +1,1145 @@
+{
+  "version": 2,
+  "kind": "original procedural character, creature and botanical factories",
+  "characters": [
+    {
+      "id": "ocean-marea",
+      "name": "Ocean Â· Marea",
+      "actions": [
+        "Idle",
+        "Swim",
+        "Talk",
+        "Gesture",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-ocean.mjs",
+      "world": "ocean",
+      "group": "The Pearl Kingdom Â· Oceans Below",
+      "preview": "./previews-living/ocean-marea.jpg"
+    },
+    {
+      "id": "ocean-neris",
+      "name": "Ocean Â· Neris",
+      "actions": [
+        "Idle",
+        "Swim",
+        "Talk",
+        "Gesture",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-ocean.mjs",
+      "world": "ocean",
+      "group": "The Pearl Kingdom Â· Oceans Below",
+      "preview": "./previews-living/ocean-neris.jpg"
+    },
+    {
+      "id": "ocean-orin",
+      "name": "Ocean Â· Orin",
+      "actions": [
+        "Idle",
+        "Swim",
+        "Talk",
+        "Gesture",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-ocean.mjs",
+      "world": "ocean",
+      "group": "The Pearl Kingdom Â· Oceans Below",
+      "preview": "./previews-living/ocean-orin.jpg"
+    },
+    {
+      "id": "ocean-pearl",
+      "name": "Ocean Â· Pearl",
+      "actions": [
+        "Idle",
+        "Swim",
+        "Talk",
+        "Gesture",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-ocean.mjs",
+      "world": "ocean",
+      "group": "The Pearl Kingdom Â· Oceans Below",
+      "preview": "./previews-living/ocean-pearl.jpg"
+    },
+    {
+      "id": "ocean-vesper",
+      "name": "Ocean Â· Vesper",
+      "actions": [
+        "Idle",
+        "Swim",
+        "Talk",
+        "Gesture",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-ocean.mjs",
+      "world": "ocean",
+      "group": "The Pearl Kingdom Â· Oceans Below",
+      "preview": "./previews-living/ocean-vesper.jpg"
+    },
+    {
+      "id": "pantheon-solaryn",
+      "name": "Solaryn the Dawn Herald",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Greet",
+        "Hover",
+        "Walk"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-pantheon.mjs",
+      "world": "pantheon-first-light",
+      "group": "Pantheon of the First Light",
+      "preview": "./previews-living/pantheon-solaryn.jpg"
+    },
+    {
+      "id": "pantheon-vaelor",
+      "name": "Vaelor the Tempest Artisan",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Greet",
+        "Hover",
+        "Walk"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-pantheon.mjs",
+      "world": "pantheon-first-light",
+      "group": "Pantheon of the First Light",
+      "preview": "./previews-living/pantheon-vaelor.jpg"
+    },
+    {
+      "id": "pantheon-nymira",
+      "name": "Nymira the Moon Archivist",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Greet",
+        "Hover",
+        "Walk"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-pantheon.mjs",
+      "world": "pantheon-first-light",
+      "group": "Pantheon of the First Light",
+      "preview": "./previews-living/pantheon-nymira.jpg"
+    },
+    {
+      "id": "pantheon-florielle",
+      "name": "Florielle the Garden Weaver",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Greet",
+        "Hover",
+        "Walk"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-pantheon.mjs",
+      "world": "pantheon-first-light",
+      "group": "Pantheon of the First Light",
+      "preview": "./previews-living/pantheon-florielle.jpg"
+    },
+    {
+      "id": "pantheon-elyon",
+      "name": "Elyon the Star Tender",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Greet",
+        "Hover",
+        "Walk"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-pantheon.mjs",
+      "world": "pantheon-first-light",
+      "group": "Pantheon of the First Light",
+      "preview": "./previews-living/pantheon-elyon.jpg"
+    },
+    {
+      "id": "pantheon-cairn",
+      "name": "Cairn the Sky Cartographer",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Greet",
+        "Hover",
+        "Walk"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-pantheon.mjs",
+      "world": "pantheon-first-light",
+      "group": "Pantheon of the First Light",
+      "preview": "./previews-living/pantheon-cairn.jpg"
+    },
+    {
+      "id": "lithic-moss-traveller",
+      "name": "Moss Traveller",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-moss-traveller.jpg"
+    },
+    {
+      "id": "lithic-canyon-merchant",
+      "name": "Canyon Merchant",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-canyon-merchant.jpg"
+    },
+    {
+      "id": "lithic-granite-colossus",
+      "name": "Awakened Granite Colossus",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-granite-colossus.jpg"
+    },
+    {
+      "id": "lithic-little-visitor",
+      "name": "Little Visitor",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-little-visitor.jpg"
+    },
+    {
+      "id": "lithic-basalt-vendor",
+      "name": "Basalt Vendor",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-basalt-vendor.jpg"
+    },
+    {
+      "id": "lithic-limestone-courier",
+      "name": "Limestone Courier",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-limestone-courier.jpg"
+    },
+    {
+      "id": "lithic-amethyst-miner",
+      "name": "Amethyst Miner",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-amethyst-miner.jpg"
+    },
+    {
+      "id": "lithic-crystal-sculptor",
+      "name": "Crystal Sculptor",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-crystal-sculptor.jpg"
+    },
+    {
+      "id": "lithic-jade-gardener",
+      "name": "Jade Gardener",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-jade-gardener.jpg"
+    },
+    {
+      "id": "lithic-ember-blacksmith",
+      "name": "Ember Blacksmith",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-ember-blacksmith.jpg"
+    },
+    {
+      "id": "lithic-marble-regent",
+      "name": "Marble Regent",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-marble-regent.jpg"
+    },
+    {
+      "id": "lithic-obsidian-guardian",
+      "name": "Obsidian Guardian",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-obsidian-guardian.jpg"
+    },
+    {
+      "id": "lithic-quartz-envoy",
+      "name": "Quartz Envoy",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-quartz-envoy.jpg"
+    },
+    {
+      "id": "lithic-skyspan-explorer",
+      "name": "Skyspan Explorer",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Talk",
+        "Work",
+        "Wave"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-lithic.mjs",
+      "world": "lithic",
+      "group": "Lithic â€“ Rockfolk Kingdom",
+      "preview": "./previews-living/lithic-skyspan-explorer.jpg"
+    },
+    {
+      "id": "helix-captain",
+      "name": "Solstice",
+      "role": "captain",
+      "defaultAction": "Idle",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Wave",
+        "Run"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-hero.mjs",
+      "world": "helix-metropolis",
+      "group": "Helix Metropolis",
+      "preview": "./previews-living/helix-captain.jpg"
+    },
+    {
+      "id": "helix-flyer",
+      "name": "Aerofoil",
+      "role": "flyer",
+      "defaultAction": "Hover",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Wave",
+        "Run",
+        "Hover"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-hero.mjs",
+      "world": "helix-metropolis",
+      "group": "Helix Metropolis",
+      "preview": "./previews-living/helix-flyer.jpg"
+    },
+    {
+      "id": "helix-guardian",
+      "name": "Prism Ward",
+      "role": "guardian",
+      "defaultAction": "Guard",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Wave",
+        "Run",
+        "Guard"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-hero.mjs",
+      "world": "helix-metropolis",
+      "group": "Helix Metropolis",
+      "preview": "./previews-living/helix-guardian.jpg"
+    },
+    {
+      "id": "helix-runner",
+      "name": "Silver Surge",
+      "role": "runner",
+      "defaultAction": "Run",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Wave",
+        "Run"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-hero.mjs",
+      "world": "helix-metropolis",
+      "group": "Helix Metropolis",
+      "preview": "./previews-living/helix-runner.jpg"
+    },
+    {
+      "id": "helix-stone",
+      "name": "Basalt",
+      "role": "stone",
+      "defaultAction": "Lift",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Wave",
+        "Run",
+        "Lift"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-hero.mjs",
+      "world": "helix-metropolis",
+      "group": "Helix Metropolis",
+      "preview": "./previews-living/helix-stone.jpg"
+    },
+    {
+      "id": "helix-scout",
+      "name": "Circuit Finch",
+      "role": "scout",
+      "defaultAction": "Scan",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Wave",
+        "Run",
+        "Scan"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-hero.mjs",
+      "world": "helix-metropolis",
+      "group": "Helix Metropolis",
+      "preview": "./previews-living/helix-scout.jpg"
+    },
+    {
+      "id": "helix-mystic",
+      "name": "Lumen Weaver",
+      "role": "mystic",
+      "defaultAction": "Mystic",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Wave",
+        "Run",
+        "Mystic"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-hero.mjs",
+      "world": "helix-metropolis",
+      "group": "Helix Metropolis",
+      "preview": "./previews-living/helix-mystic.jpg"
+    },
+    {
+      "id": "helix-mediator",
+      "name": "Harbor Keeper",
+      "role": "mediator",
+      "defaultAction": "Wave",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Wave",
+        "Run"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-hero.mjs",
+      "world": "helix-metropolis",
+      "group": "Helix Metropolis",
+      "preview": "./previews-living/helix-mediator.jpg"
+    },
+    {
+      "id": "altair-thale",
+      "name": "Thale - Xeno-Botanist",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Wave",
+        "Walk",
+        "Run",
+        "Inspect",
+        "Point",
+        "Celebrate",
+        "Think"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-orbit.mjs",
+      "world": "altair-orbit",
+      "group": "Altair Orbit - The Helios Expedition",
+      "preview": "./previews-living/altair-thale.jpg"
+    },
+    {
+      "id": "altair-yarrow",
+      "name": "Yarrow - Greenhouse Ecologist",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Wave",
+        "Walk",
+        "Run",
+        "Inspect",
+        "Point",
+        "Celebrate",
+        "Think"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-orbit.mjs",
+      "world": "altair-orbit",
+      "group": "Altair Orbit - The Helios Expedition",
+      "preview": "./previews-living/altair-yarrow.jpg"
+    },
+    {
+      "id": "altair-sere",
+      "name": "Sere - Crater Geologist",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Wave",
+        "Walk",
+        "Run",
+        "Inspect",
+        "Point",
+        "Celebrate",
+        "Think"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-orbit.mjs",
+      "world": "altair-orbit",
+      "group": "Altair Orbit - The Helios Expedition",
+      "preview": "./previews-living/altair-sere.jpg"
+    },
+    {
+      "id": "altair-cress",
+      "name": "Cress - Orbital Observer",
+      "actions": [
+        "Idle",
+        "Talk",
+        "Wave",
+        "Walk",
+        "Run",
+        "Inspect",
+        "Point",
+        "Celebrate",
+        "Think"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-orbit.mjs",
+      "world": "altair-orbit",
+      "group": "Altair Orbit - The Helios Expedition",
+      "preview": "./previews-living/altair-cress.jpg"
+    },
+    {
+      "id": "epoch-mossback",
+      "name": "Epoch Â· Mossback",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Look",
+        "Roar"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-epoch.mjs",
+      "world": "epoch",
+      "group": "Epoch Â· Before the First Horizon",
+      "preview": "./previews-living/epoch-mossback.jpg"
+    },
+    {
+      "id": "epoch-fern-scout",
+      "name": "Epoch Â· Fern Scout",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Look",
+        "Roar"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-epoch.mjs",
+      "world": "epoch",
+      "group": "Epoch Â· Before the First Horizon",
+      "preview": "./previews-living/epoch-fern-scout.jpg"
+    },
+    {
+      "id": "epoch-longreach",
+      "name": "Epoch Â· Longreach",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Look",
+        "Roar"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-epoch.mjs",
+      "world": "epoch",
+      "group": "Epoch Â· Before the First Horizon",
+      "preview": "./previews-living/epoch-longreach.jpg"
+    },
+    {
+      "id": "epoch-pip",
+      "name": "Epoch Â· Pip",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Look",
+        "Roar"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-epoch.mjs",
+      "world": "epoch",
+      "group": "Epoch Â· Before the First Horizon",
+      "preview": "./previews-living/epoch-pip.jpg"
+    },
+    {
+      "id": "epoch-truffle",
+      "name": "Epoch Â· Truffle",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Look",
+        "Roar"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-epoch.mjs",
+      "world": "epoch",
+      "group": "Epoch Â· Before the First Horizon",
+      "preview": "./previews-living/epoch-truffle.jpg"
+    },
+    {
+      "id": "epoch-spindle",
+      "name": "Epoch Â· Spindle",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Look",
+        "Roar"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-epoch.mjs",
+      "world": "epoch",
+      "group": "Epoch Â· Before the First Horizon",
+      "preview": "./previews-living/epoch-spindle.jpg"
+    },
+    {
+      "id": "epoch-copper",
+      "name": "Epoch Â· Copper",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Look",
+        "Roar"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-epoch.mjs",
+      "world": "epoch",
+      "group": "Epoch Â· Before the First Horizon",
+      "preview": "./previews-living/epoch-copper.jpg"
+    },
+    {
+      "id": "epoch-cloudwing",
+      "name": "Epoch Â· Cloudwing",
+      "actions": [
+        "Idle",
+        "Fly",
+        "Look",
+        "Roar"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-epoch.mjs",
+      "world": "epoch",
+      "group": "Epoch Â· Before the First Horizon",
+      "preview": "./previews-living/epoch-cloudwing.jpg"
+    },
+    {
+      "id": "epoch-boulder",
+      "name": "Epoch Â· Boulder",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Look",
+        "Roar"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-epoch.mjs",
+      "world": "epoch",
+      "group": "Epoch Â· Before the First Horizon",
+      "preview": "./previews-living/epoch-boulder.jpg"
+    },
+    {
+      "id": "epoch-ridgebell",
+      "name": "Epoch Â· Ridgebell",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Look",
+        "Roar"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-epoch.mjs",
+      "world": "epoch",
+      "group": "Epoch Â· Before the First Horizon",
+      "preview": "./previews-living/epoch-ridgebell.jpg"
+    },
+    {
+      "id": "epoch-mist-sailor",
+      "name": "Epoch Â· Mist Sailor",
+      "actions": [
+        "Idle",
+        "Fly",
+        "Look",
+        "Roar"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-epoch.mjs",
+      "world": "epoch",
+      "group": "Epoch Â· Before the First Horizon",
+      "preview": "./previews-living/epoch-mist-sailor.jpg"
+    },
+    {
+      "id": "epoch-mudstep",
+      "name": "Epoch Â· Mudstep",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Look",
+        "Roar"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-epoch.mjs",
+      "world": "epoch",
+      "group": "Epoch Â· Before the First Horizon",
+      "preview": "./previews-living/epoch-mudstep.jpg"
+    },
+    {
+      "id": "epoch-ember",
+      "name": "Epoch Â· Ember",
+      "actions": [
+        "Idle",
+        "Walk",
+        "Look",
+        "Roar"
+      ],
+      "factory": "createOriginalCharacter",
+      "module": "./world-epoch.mjs",
+      "world": "epoch",
+      "group": "Epoch Â· Before the First Horizon",
+      "preview": "./previews-living/epoch-ember.jpg"
+    },
+    {
+      "id": "saffron-pack-camel",
+      "name": "Saffron Pack Camel",
+      "actions": [
+        "Idle",
+        "Walk"
+      ],
+      "factory": "createOriginalAnimal",
+      "module": "./world-saffron.mjs",
+      "world": "saffron-expanse",
+      "group": "Saffron Expanse",
+      "preview": "./previews-living/saffron-pack-camel.jpg"
+    },
+    {
+      "id": "nature-deer",
+      "name": "Woodland Deer",
+      "actions": [
+        "Idle",
+        "Look",
+        "Feed",
+        "Walk",
+        "Run"
+      ],
+      "factory": "createOriginalAnimal",
+      "module": "./nature-animals.mjs",
+      "world": "nature-library",
+      "group": "Original Wildlife Library",
+      "preview": "./previews-living/nature-deer.jpg"
+    },
+    {
+      "id": "nature-fox",
+      "name": "Red Fox",
+      "actions": [
+        "Idle",
+        "Look",
+        "Feed",
+        "Walk",
+        "Run"
+      ],
+      "factory": "createOriginalAnimal",
+      "module": "./nature-animals.mjs",
+      "world": "nature-library",
+      "group": "Original Wildlife Library",
+      "preview": "./previews-living/nature-fox.jpg"
+    },
+    {
+      "id": "nature-wolf",
+      "name": "Grey Wolf",
+      "actions": [
+        "Idle",
+        "Look",
+        "Feed",
+        "Walk",
+        "Run"
+      ],
+      "factory": "createOriginalAnimal",
+      "module": "./nature-animals.mjs",
+      "world": "nature-library",
+      "group": "Original Wildlife Library",
+      "preview": "./previews-living/nature-wolf.jpg"
+    },
+    {
+      "id": "nature-rabbit",
+      "name": "Meadow Rabbit",
+      "actions": [
+        "Idle",
+        "Look",
+        "Feed",
+        "Walk",
+        "Hop"
+      ],
+      "factory": "createOriginalAnimal",
+      "module": "./nature-animals.mjs",
+      "world": "nature-library",
+      "group": "Original Wildlife Library",
+      "preview": "./previews-living/nature-rabbit.jpg"
+    },
+    {
+      "id": "nature-squirrel",
+      "name": "Red Squirrel",
+      "actions": [
+        "Idle",
+        "Look",
+        "Feed",
+        "Walk",
+        "Hop"
+      ],
+      "factory": "createOriginalAnimal",
+      "module": "./nature-animals.mjs",
+      "world": "nature-library",
+      "group": "Original Wildlife Library",
+      "preview": "./previews-living/nature-squirrel.jpg"
+    },
+    {
+      "id": "nature-kingfisher",
+      "name": "Azure Kingfisher",
+      "actions": [
+        "Idle",
+        "Look",
+        "Feed",
+        "Walk",
+        "Fly"
+      ],
+      "factory": "createOriginalAnimal",
+      "module": "./nature-animals.mjs",
+      "world": "nature-library",
+      "group": "Original Wildlife Library",
+      "preview": "./previews-living/nature-kingfisher.jpg"
+    },
+    {
+      "id": "nature-koi",
+      "name": "Golden Koi",
+      "actions": [
+        "Idle",
+        "Look",
+        "Feed",
+        "Swim"
+      ],
+      "factory": "createOriginalAnimal",
+      "module": "./nature-animals.mjs",
+      "world": "nature-library",
+      "group": "Original Wildlife Library",
+      "preview": "./previews-living/nature-koi.jpg"
+    },
+    {
+      "id": "nature-tortoise",
+      "name": "Mossback Tortoise",
+      "actions": [
+        "Idle",
+        "Look",
+        "Feed",
+        "Walk"
+      ],
+      "factory": "createOriginalAnimal",
+      "module": "./nature-animals.mjs",
+      "world": "nature-library",
+      "group": "Original Wildlife Library",
+      "preview": "./previews-living/nature-tortoise.jpg"
+    },
+    {
+      "id": "nature-butterfly",
+      "name": "Painted Meadow Butterfly",
+      "actions": [
+        "Idle",
+        "Look",
+        "Feed",
+        "Fly"
+      ],
+      "factory": "createOriginalAnimal",
+      "module": "./nature-animals.mjs",
+      "world": "nature-library",
+      "group": "Original Wildlife Library",
+      "preview": "./previews-living/nature-butterfly.jpg"
+    },
+    {
+      "id": "botany-white-oak",
+      "name": "White Oak",
+      "actions": [
+        "Still",
+        "Breeze"
+      ],
+      "factory": "createOriginalPlant",
+      "module": "./nature-botany.mjs",
+      "world": "nature-library",
+      "group": "Detailed Botanical Library",
+      "preview": "./previews-living/botany-white-oak.jpg"
+    },
+    {
+      "id": "botany-red-maple",
+      "name": "Red Maple",
+      "actions": [
+        "Still",
+        "Breeze"
+      ],
+      "factory": "createOriginalPlant",
+      "module": "./nature-botany.mjs",
+      "world": "nature-library",
+      "group": "Detailed Botanical Library",
+      "preview": "./previews-living/botany-red-maple.jpg"
+    },
+    {
+      "id": "botany-weeping-willow",
+      "name": "Weeping Willow",
+      "actions": [
+        "Still",
+        "Breeze"
+      ],
+      "factory": "createOriginalPlant",
+      "module": "./nature-botany.mjs",
+      "world": "nature-library",
+      "group": "Detailed Botanical Library",
+      "preview": "./previews-living/botany-weeping-willow.jpg"
+    },
+    {
+      "id": "botany-blue-cedar",
+      "name": "Blue Cedar",
+      "actions": [
+        "Still",
+        "Breeze"
+      ],
+      "factory": "createOriginalPlant",
+      "module": "./nature-botany.mjs",
+      "world": "nature-library",
+      "group": "Detailed Botanical Library",
+      "preview": "./previews-living/botany-blue-cedar.jpg"
+    },
+    {
+      "id": "botany-date-palm",
+      "name": "Date Palm",
+      "actions": [
+        "Still",
+        "Breeze"
+      ],
+      "factory": "createOriginalPlant",
+      "module": "./nature-botany.mjs",
+      "world": "nature-library",
+      "group": "Detailed Botanical Library",
+      "preview": "./previews-living/botany-date-palm.jpg"
+    },
+    {
+      "id": "botany-plum-blossom",
+      "name": "Plum Blossom Tree",
+      "actions": [
+        "Still",
+        "Breeze"
+      ],
+      "factory": "createOriginalPlant",
+      "module": "./nature-botany.mjs",
+      "world": "nature-library",
+      "group": "Detailed Botanical Library",
+      "preview": "./previews-living/botany-plum-blossom.jpg"
+    },
+    {
+      "id": "botany-golden-bamboo",
+      "name": "Golden Bamboo",
+      "actions": [
+        "Still",
+        "Breeze"
+      ],
+      "factory": "createOriginalPlant",
+      "module": "./nature-botany.mjs",
+      "world": "nature-library",
+      "group": "Detailed Botanical Library",
+      "preview": "./previews-living/botany-golden-bamboo.jpg"
+    },
+    {
+      "id": "botany-sword-fern",
+      "name": "Sword Fern",
+      "actions": [
+        "Still",
+        "Breeze"
+      ],
+      "factory": "createOriginalPlant",
+      "module": "./nature-botany.mjs",
+      "world": "nature-library",
+      "group": "Detailed Botanical Library",
+      "preview": "./previews-living/botany-sword-fern.jpg"
+    },
+    {
+      "id": "botany-split-leaf-philodendron",
+      "name": "Split-leaf Philodendron",
+      "actions": [
+        "Still",
+        "Breeze"
+      ],
+      "factory": "createOriginalPlant",
+      "module": "./nature-botany.mjs",
+      "world": "nature-library",
+      "group": "Detailed Botanical Library",
+      "preview": "./previews-living/botany-split-leaf-philodendron.jpg"
+    },
+    {
+      "id": "botany-feather-grass",
+      "name": "Feather Grass",
+      "actions": [
+        "Still",
+        "Breeze"
+      ],
+      "factory": "createOriginalPlant",
+      "module": "./nature-botany.mjs",
+      "world": "nature-library",
+      "group": "Detailed Botanical Library",
+      "preview": "./previews-living/botany-feather-grass.jpg"
+    },
+    {
+      "id": "botany-climbing-ivy",
+      "name": "Climbing Ivy",
+      "actions": [
+        "Still",
+        "Breeze"
+      ],
+      "factory": "createOriginalPlant",
+      "module": "./nature-botany.mjs",
+      "world": "nature-library",
+      "group": "Detailed Botanical Library",
+      "preview": "./previews-living/botany-climbing-ivy.jpg"
+    },
+    {
+      "id": "botany-wild-rose",
+      "name": "Wild Rose Shrub",
+      "actions": [
+        "Still",
+        "Breeze"
+      ],
+      "factory": "createOriginalPlant",
+      "module": "./nature-botany.mjs",
+      "world": "nature-library",
+      "group": "Detailed Botanical Library",
+      "preview": "./previews-living/botany-wild-rose.jpg"
+    },
+    {
+      "id": "botany-water-reed",
+      "name": "Water Reed & Cattail",
+      "actions": [
+        "Still",
+        "Breeze"
+      ],
+      "factory": "createOriginalPlant",
+      "module": "./nature-botany.mjs",
+      "world": "nature-library",
+      "group": "Detailed Botanical Library",
+      "preview": "./previews-living/botany-water-reed.jpg"
+    }
+  ]
+}

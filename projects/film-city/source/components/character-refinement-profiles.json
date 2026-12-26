@@ -1,0 +1,1466 @@
+{
+  "source": "Independent local-region reference fitting. Face, torso, hands, legs and visible detail scores; not pixel-perfect or hidden geometry.",
+  "characters": {
+    "rstyle-varsity-npc": {
+      "shape": {
+        "headW": 0.8669,
+        "headH": 0.8899999999999999,
+        "headD": 1.0378,
+        "hairW": 0.9077,
+        "hairH": 0.9895999999999999,
+        "torsoW": 1,
+        "torsoH": 1.0348,
+        "torsoD": 1.0261,
+        "armW": 1,
+        "armL": 1.0869,
+        "legW": 0.9622999999999999,
+        "legL": 1.0675999999999999,
+        "wingW": 1,
+        "wingH": 1,
+        "wingLeftW": 1,
+        "wingLeftH": 1,
+        "wingRightW": 1,
+        "wingRightH": 1,
+        "propL": 1,
+        "propAngle": 1,
+        "handSize": 1.1420000000000003,
+        "shoeSize": 1.008,
+        "faceW": 1.0864,
+        "faceH": 1,
+        "faceX": -0.03792,
+        "faceY": 0.01704,
+        "mouthW": 1,
+        "mouthH": 1,
+        "mouthY": -0.028439999999999997,
+        "hairX": 0.02414,
+        "hairY": -0.03672,
+        "legSpacing": 0.9853
+      },
+      "pose": {
+        "yaw": 0.355,
+        "elev": 0.445,
+        "dist": 1.4575,
+        "x": 0,
+        "y": -0.14,
+        "roll": 0,
+        "lz": 0.2677,
+        "rz": 0.1325,
+        "lx": 0.13055,
+        "rx": -0.03075,
+        "hy": 0.08784,
+        "hx": -0.14200000000000002
+      },
+      "camera": {
+        "position": [
+          2.3975368401792867,
+          4.456241377948209,
+          6.781019329593522
+        ],
+        "target": [
+          0.0058239781735864304,
+          1.4581787762790919,
+          0.04380000000000003
+        ],
+        "roll": 0
+      },
+      "lights": {
+        "exposure": 0.6143,
+        "hemi": 3.593000000000001,
+        "key": 2.2935,
+        "fill": 2.5100000000000002,
+        "kx": -7.86,
+        "ky": -4.76,
+        "kz": 6.8
+      },
+      "tints": {
+        "skin": [
+          0.72,
+          0.7675,
+          1.135
+        ],
+        "hair": [
+          1,
+          1,
+          1
+        ],
+        "top": [
+          1.3,
+          1.3,
+          1.0675
+        ],
+        "pants": [
+          1,
+          1.3,
+          1.3
+        ]
+      },
+      "previousVerified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.7344089673913043,
+        "afterSilhouetteIoU": 0.8669076690398023,
+        "beforeColorMAE": 44.82031115088149,
+        "afterColorMAE": 32.37835112436435,
+        "previousSilhouetteIoU": 0.8697008418520745,
+        "previousGridIoU": 0.8321471645557321,
+        "afterGridIoU": 0.8289495686961645,
+        "previousGridColorMAE": 36.28922426045129,
+        "afterGridColorMAE": 31.515740133751155
+      },
+      "sampledMetrics": {
+        "fitIoU": 0.894109396914446,
+        "fitGridIoU": 0.8694634035891426,
+        "fitColorMAE": 26.157287949492176,
+        "fitGridColorMAE": 25.72129017085724,
+        "fitRegionIoU": 0.8701345819651594,
+        "fitRegionColor": 27.15063755629209,
+        "resolution": 168
+      },
+      "verified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.7344089673913043,
+        "afterSilhouetteIoU": 0.8794788273615635,
+        "beforeColorMAE": 44.82031115088149,
+        "afterColorMAE": 27.869673219409826,
+        "previousSilhouetteIoU": 0.8669076690398023,
+        "previousGridIoU": 0.8289495686961645,
+        "afterGridIoU": 0.8426607037277974,
+        "previousGridColorMAE": 31.515938017690125,
+        "afterGridColorMAE": 27.879720668924325
+      },
+      "pixelAdjustment": {
+        "faceX": -0.018600000000000002,
+        "faceY": 0.005399999999999999,
+        "faceW": 1.08525,
+        "faceH": 0.9774999999999999,
+        "mouthY": -0.01395,
+        "mouthW": 1.0775000000000001,
+        "headW": 0.975,
+        "headH": 1.01125,
+        "hairH": 0.94575,
+        "armL": 1.025,
+        "armW": 0.965,
+        "legSpacing": 1.0387499999999998,
+        "shoeSize": 1.062,
+        "legL": 1.015,
+        "torsoW": 1.01265,
+        "legW": 0.9835
+      }
+    },
+    "rstyle-plaid-npc": {
+      "shape": {
+        "headW": 0.89,
+        "headH": 1,
+        "headD": 1,
+        "hairW": 0.935,
+        "hairH": 0.9623,
+        "torsoW": 1.0319,
+        "torsoH": 1.0348,
+        "torsoD": 1.0783,
+        "armW": 1,
+        "armL": 1.0638,
+        "legW": 0.979,
+        "legL": 1,
+        "wingW": 1,
+        "wingH": 1,
+        "wingLeftW": 1,
+        "wingLeftH": 1,
+        "wingRightW": 1,
+        "wingRightH": 1,
+        "propL": 1,
+        "propAngle": 1,
+        "handSize": 1,
+        "shoeSize": 1,
+        "faceW": 1,
+        "faceH": 1,
+        "faceX": 0,
+        "faceY": -0.01896,
+        "mouthW": 1,
+        "mouthH": 1,
+        "mouthY": -0.005219999999999999,
+        "hairX": 0,
+        "hairY": 0,
+        "legSpacing": 1
+      },
+      "pose": {
+        "yaw": 0.2362,
+        "elev": 0.7293999999999999,
+        "dist": 1.3977,
+        "x": -0.023100000000000002,
+        "y": -0.14,
+        "roll": 0,
+        "lz": 0.1027,
+        "rz": -0.027039999999999995,
+        "lx": -0.022350000000000002,
+        "rx": -0.019150000000000007,
+        "hy": 0.13784,
+        "hx": -0.028100000000000014
+      },
+      "camera": {
+        "position": [
+          1.4656652897589695,
+          5.18137932058004,
+          5.795697000450581
+        ],
+        "target": [
+          -0.030660000000000003,
+          1.3523202873229982,
+          0.004700000052154069
+        ],
+        "roll": 0
+      },
+      "lights": {
+        "exposure": 0.6631999999999999,
+        "hemi": 1.6,
+        "key": 2.4,
+        "fill": 1.745,
+        "kx": 5.1,
+        "ky": 3.44,
+        "kz": 5
+      },
+      "tints": {
+        "skin": [
+          0.9325,
+          0.9175,
+          1.0825
+        ],
+        "hair": [
+          0.6174999999999999,
+          0.85,
+          1
+        ],
+        "top": [
+          1,
+          1,
+          1
+        ],
+        "pants": [
+          0.9325,
+          1.0825,
+          1.0825
+        ]
+      },
+      "previousVerified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.6853086741338891,
+        "afterSilhouetteIoU": 0.9279737255461945,
+        "beforeColorMAE": 46.10706062931696,
+        "afterColorMAE": 21.381318692680708,
+        "previousSilhouetteIoU": 0.9266268166237004,
+        "previousGridIoU": 0.8891990351798512,
+        "afterGridIoU": 0.8970018527108721,
+        "previousGridColorMAE": 23.90033535295686,
+        "afterGridColorMAE": 21.445807732935116
+      },
+      "sampledMetrics": {
+        "fitIoU": 0.9349478522184904,
+        "fitGridIoU": 0.9060882868556286,
+        "fitColorMAE": 19.26506490990118,
+        "fitGridColorMAE": 19.453153674851528,
+        "fitRegionIoU": 0.9365378903220426,
+        "fitRegionColor": 25.533831159486873,
+        "resolution": 168
+      },
+      "verified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.6853086741338891,
+        "afterSilhouetteIoU": 0.9292980815551588,
+        "beforeColorMAE": 46.10706062931696,
+        "afterColorMAE": 18.391290977304877,
+        "previousSilhouetteIoU": 0.9279737255461945,
+        "previousGridIoU": 0.8970018527108721,
+        "afterGridIoU": 0.8888870815632873,
+        "previousGridColorMAE": 21.445807732935116,
+        "afterGridColorMAE": 19.02495754538237
+      },
+      "pixelAdjustment": {
+        "faceY": -0.018600000000000002,
+        "faceW": 0.91475,
+        "faceH": 1.05,
+        "mouthY": -0.01395,
+        "mouthW": 0.9225,
+        "hairH": 0.94575,
+        "hairY": 0.012,
+        "torsoH": 1.018,
+        "legSpacing": 0.975,
+        "headW": 1.01375,
+        "headH": 0.98625,
+        "armL": 1.01375,
+        "legL": 1.00825
+      }
+    },
+    "rstyle-bacon-npc": {
+      "shape": {
+        "headW": 1,
+        "headH": 1,
+        "headD": 1,
+        "hairW": 1,
+        "hairH": 1,
+        "torsoW": 1,
+        "torsoH": 1,
+        "torsoD": 1.1422,
+        "armW": 1,
+        "armL": 1,
+        "legW": 1.0203,
+        "legL": 1,
+        "wingW": 1,
+        "wingH": 1,
+        "wingLeftW": 1,
+        "wingLeftH": 1,
+        "wingRightW": 1,
+        "wingRightH": 1,
+        "propL": 1,
+        "propAngle": 1,
+        "handSize": 1,
+        "shoeSize": 0.971,
+        "faceW": 1,
+        "faceH": 1,
+        "faceX": -0.012,
+        "faceY": 0,
+        "mouthW": 1,
+        "mouthH": 1,
+        "mouthY": 0,
+        "hairX": 0,
+        "hairY": -0.017,
+        "legSpacing": 1
+      },
+      "pose": {
+        "yaw": 0.38,
+        "elev": 0.439,
+        "dist": 1.445,
+        "x": -0.008,
+        "y": -0.19,
+        "roll": 0,
+        "lz": 0.19230000000000003,
+        "rz": 0.3277,
+        "lx": 0,
+        "rx": 0.1,
+        "hy": 0.15976,
+        "hx": 0.04100000000000001
+      },
+      "camera": {
+        "position": [
+          2.384913703840735,
+          4.101692825016127,
+          6.4140865292060045
+        ],
+        "target": [
+          -0.040563300938138196,
+          1.2996286010742188,
+          0.03125230610370636
+        ],
+        "roll": 0
+      },
+      "lights": {
+        "exposure": 0.5968,
+        "hemi": 1.8490000000000002,
+        "key": 2.677,
+        "fill": 1.8762500000000002,
+        "kx": 9.795,
+        "ky": 3.505000000000001,
+        "kz": 5
+      },
+      "tints": {
+        "skin": [
+          0.9175,
+          0.9175,
+          1
+        ],
+        "hair": [
+          1.3,
+          1.3,
+          1.3
+        ],
+        "top": [
+          0.9175,
+          0.9175,
+          0.9175
+        ],
+        "pants": [
+          1,
+          0.9175,
+          1
+        ]
+      },
+      "previousVerified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.903609554518987,
+        "afterSilhouetteIoU": 0.902555409053808,
+        "beforeColorMAE": 25.149652229820564,
+        "afterColorMAE": 24.665352621637158,
+        "previousSilhouetteIoU": 0.9030261131885743,
+        "previousGridIoU": 0.8714594148638001,
+        "afterGridIoU": 0.8718008622062946,
+        "previousGridColorMAE": 25.04071564537487,
+        "afterGridColorMAE": 24.878021093339758
+      },
+      "sampledMetrics": {
+        "fitIoU": 0.9142185663924794,
+        "fitGridIoU": 0.8843752823765424,
+        "fitColorMAE": 22.057749186631174,
+        "fitGridColorMAE": 22.293361612689957,
+        "fitRegionIoU": 0.9035296395460175,
+        "fitRegionColor": 27.207759359851284,
+        "resolution": 168
+      },
+      "verified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.903609554518987,
+        "afterSilhouetteIoU": 0.902836413672327,
+        "beforeColorMAE": 25.149652229820564,
+        "afterColorMAE": 22.42588958201911,
+        "previousSilhouetteIoU": 0.902555409053808,
+        "previousGridIoU": 0.8718008622062946,
+        "afterGridIoU": 0.8694967937294306,
+        "previousGridColorMAE": 24.878021093339758,
+        "afterGridColorMAE": 22.945983154069324
+      },
+      "pixelAdjustment": {
+        "faceX": -0.012,
+        "faceY": -0.012,
+        "faceW": 0.91475,
+        "hairH": 1.05425,
+        "torsoW": 1.023,
+        "armW": 0.94575,
+        "handSize": 1.08525,
+        "legW": 1.0465,
+        "legSpacing": 0.9612499999999999,
+        "shoeSize": 0.982,
+        "headW": 0.98625,
+        "armL": 0.98625
+      }
+    },
+    "rstyle-crown-npc": {
+      "shape": {
+        "headW": 0.9130999999999999,
+        "headH": 0.945,
+        "headD": 0.955,
+        "hairW": 1,
+        "hairH": 0.935,
+        "torsoW": 1,
+        "torsoH": 1,
+        "torsoD": 1,
+        "armW": 1.055,
+        "armL": 1.1969,
+        "legW": 1,
+        "legL": 1,
+        "wingW": 1,
+        "wingH": 1,
+        "wingLeftW": 1,
+        "wingLeftH": 1,
+        "wingRightW": 1,
+        "wingRightH": 1,
+        "propL": 1,
+        "propAngle": 1,
+        "handSize": 1,
+        "shoeSize": 1,
+        "faceW": 0.9768,
+        "faceH": 1,
+        "faceX": -0.012,
+        "faceY": 0,
+        "mouthW": 1,
+        "mouthH": 1,
+        "mouthY": 0,
+        "hairX": 0,
+        "hairY": 0,
+        "legSpacing": 1
+      },
+      "pose": {
+        "yaw": -0.0049999999999999975,
+        "elev": 0.7744,
+        "dist": 1.285,
+        "x": 0,
+        "y": -0.14,
+        "roll": 0,
+        "lz": 0,
+        "rz": -0.15574000000000002,
+        "lx": -0.0766,
+        "rx": 0.35235,
+        "hy": 0.13876,
+        "hx": 0.0615
+      },
+      "camera": {
+        "position": [
+          0.13481025635903524,
+          5.794931922026477,
+          5.52631403215029
+        ],
+        "target": [
+          0,
+          1.5160000000000002,
+          0.0024094624063705217
+        ],
+        "roll": 0
+      },
+      "lights": {
+        "exposure": 0.7802,
+        "hemi": 1.488,
+        "key": 1.8809999999999998,
+        "fill": 0.21500000000000005,
+        "kx": 16.06,
+        "ky": -3.1,
+        "kz": 4.1
+      },
+      "tints": {
+        "skin": [
+          0.9175,
+          0.7825,
+          0.7825
+        ],
+        "hair": [
+          1,
+          1,
+          1
+        ],
+        "top": [
+          0.9325,
+          0.57,
+          0.57
+        ],
+        "pants": [
+          1,
+          1,
+          1
+        ]
+      },
+      "previousVerified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.6895696978136749,
+        "afterSilhouetteIoU": 0.906497263265364,
+        "beforeColorMAE": 58.42217411431528,
+        "afterColorMAE": 40.20807600950119,
+        "previousSilhouetteIoU": 0.9211527085270007,
+        "previousGridIoU": 0.8821819303213811,
+        "afterGridIoU": 0.8715760412048027,
+        "previousGridColorMAE": 37.95348061658184,
+        "afterGridColorMAE": 39.760054983179444
+      },
+      "sampledMetrics": {
+        "fitIoU": 0.92236958443855,
+        "fitGridIoU": 0.8900718825265959,
+        "fitColorMAE": 35.815253783313246,
+        "fitGridColorMAE": 35.07602776198827,
+        "fitRegionIoU": 0.9231507627331799,
+        "fitRegionColor": 41.72747932375805,
+        "resolution": 168
+      },
+      "verified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.6895696978136749,
+        "afterSilhouetteIoU": 0.9164840793330108,
+        "beforeColorMAE": 58.42217411431528,
+        "afterColorMAE": 39.60328808541463,
+        "previousSilhouetteIoU": 0.906497263265364,
+        "previousGridIoU": 0.8715760412048027,
+        "afterGridIoU": 0.8784523627844887,
+        "previousGridColorMAE": 39.760054983179444,
+        "afterGridColorMAE": 38.72474973334678
+      },
+      "pixelAdjustment": {
+        "faceW": 0.91475,
+        "faceH": 0.9774999999999999,
+        "hairH": 0.94575,
+        "armL": 1.025,
+        "legW": 1.0465,
+        "legSpacing": 0.975,
+        "faceY": 0.006600000000000001,
+        "headW": 0.98625,
+        "hairY": 0.006600000000000001,
+        "torsoW": 0.98735,
+        "armW": 1.01925,
+        "legL": 1.00825
+      }
+    },
+    "rstyle-silver-dancer": {
+      "shape": {
+        "headW": 1,
+        "headH": 1,
+        "headD": 0.9739,
+        "hairW": 1,
+        "hairH": 1,
+        "torsoW": 1,
+        "torsoH": 1,
+        "torsoD": 1,
+        "armW": 0.8812,
+        "armL": 1.2057000000000002,
+        "legW": 1.25,
+        "legL": 1,
+        "wingW": 1,
+        "wingH": 1,
+        "wingLeftW": 1,
+        "wingLeftH": 1,
+        "wingRightW": 1,
+        "wingRightH": 1,
+        "propL": 1,
+        "propAngle": 1,
+        "handSize": 1.071,
+        "shoeSize": 1,
+        "faceW": 1,
+        "faceH": 1,
+        "faceX": -0.03096,
+        "faceY": -0.03792,
+        "mouthW": 1,
+        "mouthH": 1,
+        "mouthY": 0,
+        "hairX": 0,
+        "hairY": 0,
+        "legSpacing": 1.07
+      },
+      "pose": {
+        "yaw": 0.18139999999999998,
+        "elev": -0.13999999999999999,
+        "dist": 1.025,
+        "x": -0.11,
+        "y": 0.6106,
+        "roll": -0.015660000000000007,
+        "lz": 0.222,
+        "rz": 0.315,
+        "lx": -0.014600000000000002,
+        "rx": -0.07744999999999999,
+        "hy": -0.08299999999999999,
+        "hx": 0.1
+      },
+      "camera": {
+        "position": [
+          0.8062509787946588,
+          1.4213869266926416,
+          5.0051985626354325
+        ],
+        "target": [
+          -0.10417602182641357,
+          2.124031800380349,
+          -0.013693392276763916
+        ],
+        "roll": -0.015660000000000007
+      },
+      "lights": {
+        "exposure": 0.6305,
+        "hemi": 1.1705,
+        "key": 2.65,
+        "fill": 1.85,
+        "kx": 4.8,
+        "ky": 3.2,
+        "kz": 5
+      },
+      "tints": {
+        "skin": [
+          0.7675,
+          0.7675,
+          0.835
+        ],
+        "hair": [
+          0.8049999999999999,
+          0.82,
+          0.8350000000000001
+        ],
+        "top": [
+          1,
+          1,
+          1
+        ],
+        "pants": [
+          1,
+          1,
+          1
+        ]
+      },
+      "previousVerified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.4513453271772011,
+        "afterSilhouetteIoU": 0.8711896964353193,
+        "beforeColorMAE": 61.902674229182274,
+        "afterColorMAE": 39.0081271116793,
+        "previousSilhouetteIoU": 0.873349463130762,
+        "previousGridIoU": 0.8456314904598811,
+        "afterGridIoU": 0.8420482393944473,
+        "previousGridColorMAE": 43.8566450967213,
+        "afterGridColorMAE": 40.39878495152478
+      },
+      "sampledMetrics": {
+        "fitIoU": 0.8876382689695324,
+        "fitGridIoU": 0.8633562214528607,
+        "fitColorMAE": 32.908617264515165,
+        "fitGridColorMAE": 35.01299537803906,
+        "fitRegionIoU": 0.8758298262552183,
+        "fitRegionColor": 35.842287749273304,
+        "resolution": 168
+      },
+      "verified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.4513453271772011,
+        "afterSilhouetteIoU": 0.9047997382810674,
+        "beforeColorMAE": 61.902674229182274,
+        "afterColorMAE": 31.653225619239965,
+        "previousSilhouetteIoU": 0.8711896964353193,
+        "previousGridIoU": 0.8420482393944473,
+        "afterGridIoU": 0.8838387130056188,
+        "previousGridColorMAE": 40.39878495152478,
+        "afterGridColorMAE": 33.365095436467726
+      },
+      "pixelAdjustment": {
+        "faceY": -0.012,
+        "faceH": 0.95,
+        "mouthY": 0.01395,
+        "mouthW": 0.9225,
+        "torsoW": 0.98965,
+        "armL": 1.0387499999999998,
+        "handSize": 1.08525,
+        "legSpacing": 0.98875,
+        "faceW": 1.03025,
+        "headW": 1.01375,
+        "hairX": -0.006600000000000001,
+        "armW": 1.01925,
+        "legL": 0.99175
+      }
+    },
+    "rstyle-battle-dummy": {
+      "shape": {
+        "headW": 0.89,
+        "headH": 0.89,
+        "headD": 0.9811,
+        "hairW": 0.87,
+        "hairH": 0.935,
+        "torsoW": 1,
+        "torsoH": 1,
+        "torsoD": 0.9739,
+        "armW": 1.055,
+        "armL": 1.11,
+        "legW": 1.0297,
+        "legL": 1,
+        "wingW": 1,
+        "wingH": 1,
+        "wingLeftW": 1,
+        "wingLeftH": 1,
+        "wingRightW": 1,
+        "wingRightH": 1,
+        "propL": 1,
+        "propAngle": 1,
+        "handSize": 1,
+        "shoeSize": 1,
+        "faceW": 1,
+        "faceH": 1,
+        "faceX": 0.00504,
+        "faceY": -0.00696,
+        "mouthW": 1,
+        "mouthH": 1,
+        "mouthY": 0,
+        "hairX": -0.017,
+        "hairY": 0,
+        "legSpacing": 1
+      },
+      "pose": {
+        "yaw": 0.05,
+        "elev": 0.7222,
+        "dist": 1.285,
+        "x": 0,
+        "y": -0.14,
+        "roll": -0.027,
+        "lz": 0.01456,
+        "rz": -0.02600000000000001,
+        "lx": -0.04064999999999999,
+        "rx": 0.1966,
+        "hy": -0.17776000000000003,
+        "hx": -0.0821
+      },
+      "camera": {
+        "position": [
+          0.6900967597595915,
+          4.821944785464288,
+          5.2866452885526
+        ],
+        "target": [
+          -0.01485,
+          1.3590830111503602,
+          -0.0004426687955856323
+        ],
+        "roll": -0.027
+      },
+      "lights": {
+        "exposure": 0.6302,
+        "hemi": 1.7650000000000001,
+        "key": 4.836,
+        "fill": 1.745,
+        "kx": 2.9,
+        "ky": 6,
+        "kz": 5
+      },
+      "tints": {
+        "skin": [
+          0.57,
+          0.72,
+          1.3
+        ],
+        "hair": [
+          0.57,
+          0.57,
+          0.57
+        ],
+        "top": [
+          1,
+          0.85,
+          0.85
+        ],
+        "pants": [
+          1,
+          1,
+          1
+        ]
+      },
+      "previousVerified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.6644801344600588,
+        "afterSilhouetteIoU": 0.9198531661058428,
+        "beforeColorMAE": 39.66164088737524,
+        "afterColorMAE": 29.873033910999766,
+        "previousSilhouetteIoU": 0.9230462426389509,
+        "previousGridIoU": 0.8823714957567185,
+        "afterGridIoU": 0.8848363159033659,
+        "previousGridColorMAE": 32.50930918201479,
+        "afterGridColorMAE": 29.772496078782172
+      },
+      "sampledMetrics": {
+        "fitIoU": 0.9318483552146334,
+        "fitGridIoU": 0.8969785387642034,
+        "fitColorMAE": 27.599577647823264,
+        "fitGridColorMAE": 27.219510231479052,
+        "fitRegionIoU": 0.941674118836257,
+        "fitRegionColor": 32.35232987568891,
+        "resolution": 168
+      },
+      "verified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.6644801344600588,
+        "afterSilhouetteIoU": 0.9255296832389344,
+        "beforeColorMAE": 39.66164088737524,
+        "afterColorMAE": 25.194298122842287,
+        "previousSilhouetteIoU": 0.9198531661058428,
+        "previousGridIoU": 0.8848363159033659,
+        "afterGridIoU": 0.895954319471655,
+        "previousGridColorMAE": 29.772496078782172,
+        "afterGridColorMAE": 25.00117459474179
+      },
+      "pixelAdjustment": {
+        "faceY": -0.018600000000000002,
+        "faceW": 0.91475,
+        "faceH": 1.0775000000000001,
+        "mouthY": -0.01395,
+        "mouthW": 0.95,
+        "headW": 0.9612499999999999,
+        "headH": 1.0387499999999998,
+        "hairH": 0.94575,
+        "hairX": -0.018600000000000002,
+        "faceX": 0.006600000000000001,
+        "torsoH": 0.9901,
+        "legSpacing": 0.98625
+      }
+    },
+    "rstyle-street-avatar": {
+      "shape": {
+        "headW": 0.8581,
+        "headH": 1,
+        "headD": 0.9360999999999999,
+        "hairW": 0.9453999999999999,
+        "hairH": 0.8973000000000001,
+        "torsoW": 1,
+        "torsoH": 1,
+        "torsoD": 1.2322000000000002,
+        "armW": 1,
+        "armL": 1.11,
+        "legW": 0.9857,
+        "legL": 1,
+        "wingW": 1,
+        "wingH": 1,
+        "wingLeftW": 1,
+        "wingLeftH": 1,
+        "wingRightW": 1,
+        "wingRightH": 1,
+        "propL": 1,
+        "propAngle": 1,
+        "handSize": 1,
+        "shoeSize": 0.8919999999999999,
+        "faceW": 1,
+        "faceH": 1,
+        "faceX": -0.012,
+        "faceY": 0,
+        "mouthW": 1,
+        "mouthH": 1,
+        "mouthY": 0,
+        "hairX": 0,
+        "hairY": 0,
+        "legSpacing": 1
+      },
+      "pose": {
+        "yaw": 0.3176,
+        "elev": 0.5422,
+        "dist": 1.49,
+        "x": 0,
+        "y": -0.040600000000000004,
+        "roll": 0.01566,
+        "lz": 0.29109999999999997,
+        "rz": 0.26016,
+        "lx": 0.0252,
+        "rx": 0.035750000000000004,
+        "hy": 0.23976000000000003,
+        "hx": -0.19250000000000003
+      },
+      "camera": {
+        "position": [
+          2.645598662043059,
+          3.949363955432241,
+          6.538874857549764
+        ],
+        "target": [
+          -0.0017360218264136258,
+          1.411399999538064,
+          0.07399999821186065
+        ],
+        "roll": 0.01566
+      },
+      "lights": {
+        "exposure": 0.5872999999999999,
+        "hemi": 1.6105,
+        "key": 5.001,
+        "fill": 2.5100000000000002,
+        "kx": 4,
+        "ky": -4.2,
+        "kz": 6.1
+      },
+      "tints": {
+        "skin": [
+          0.57,
+          0.57,
+          0.6525
+        ],
+        "hair": [
+          1,
+          1,
+          1
+        ],
+        "top": [
+          1,
+          1,
+          1
+        ],
+        "pants": [
+          1.0675000000000001,
+          0.7,
+          0.7
+        ]
+      },
+      "previousVerified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.7910058027079304,
+        "afterSilhouetteIoU": 0.8917755236079691,
+        "beforeColorMAE": 32.53667437889054,
+        "afterColorMAE": 28.402061570773228,
+        "previousSilhouetteIoU": 0.8764993658271426,
+        "previousGridIoU": 0.8413791995898954,
+        "afterGridIoU": 0.8691234321508413,
+        "previousGridColorMAE": 34.188840830867115,
+        "afterGridColorMAE": 29.821858405024305
+      },
+      "sampledMetrics": {
+        "fitIoU": 0.9021517553793884,
+        "fitGridIoU": 0.8790699208833124,
+        "fitColorMAE": 25.393369877316626,
+        "fitGridColorMAE": 26.635910338390612,
+        "fitRegionIoU": 0.8913996043677382,
+        "fitRegionColor": 30.7555695269215,
+        "resolution": 168
+      },
+      "verified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.7910058027079304,
+        "afterSilhouetteIoU": 0.9057145975046379,
+        "beforeColorMAE": 32.53667437889054,
+        "afterColorMAE": 21.88424851765919,
+        "previousSilhouetteIoU": 0.8917755236079691,
+        "previousGridIoU": 0.8691234321508413,
+        "afterGridIoU": 0.8722142998929234,
+        "previousGridColorMAE": 29.821858405024305,
+        "afterGridColorMAE": 23.550314514356817
+      },
+      "pixelAdjustment": {
+        "faceX": -0.018600000000000002,
+        "faceY": 0.005399999999999999,
+        "faceW": 0.97525,
+        "faceH": 1.0775000000000001,
+        "mouthW": 0.9225,
+        "hairH": 0.94575,
+        "hairX": -0.005399999999999999,
+        "torsoH": 1.0279,
+        "handSize": 1.08525,
+        "legSpacing": 0.9612499999999999,
+        "shoeSize": 0.96,
+        "mouthY": -0.00495,
+        "headH": 0.98625,
+        "hairW": 1.01925,
+        "hairY": 0.006600000000000001,
+        "armL": 0.98625,
+        "legW": 1.0165
+      }
+    },
+    "rstyle-frost-boss": {
+      "shape": {
+        "headW": 1.25,
+        "headH": 1,
+        "headD": 1,
+        "hairW": 0.8595999999999999,
+        "hairH": 0.9896,
+        "torsoW": 1.0869,
+        "torsoH": 1,
+        "torsoD": 0.8766999999999999,
+        "armW": 1.1738000000000002,
+        "armL": 1.0319,
+        "legW": 1.199,
+        "legL": 1.0319,
+        "wingW": 1,
+        "wingH": 1,
+        "wingLeftW": 0.9594,
+        "wingLeftH": 1,
+        "wingRightW": 1.1512,
+        "wingRightH": 1,
+        "propL": 1,
+        "propAngle": 0.9652000000000001,
+        "handSize": 1,
+        "shoeSize": 1,
+        "faceW": 1,
+        "faceH": 1,
+        "faceX": 0,
+        "faceY": 0,
+        "mouthW": 1,
+        "mouthH": 1,
+        "mouthY": 0,
+        "hairX": 0,
+        "hairY": -0.017,
+        "legSpacing": 1
+      },
+      "pose": {
+        "yaw": -0.23,
+        "elev": 0.5349999999999999,
+        "dist": 1.2472999999999999,
+        "x": 0.25630000000000003,
+        "y": -0.07,
+        "roll": -0.01566,
+        "lz": -0.33383999999999997,
+        "rz": 0.059800000000000006,
+        "lx": 0.192,
+        "rx": -0.10819999999999999,
+        "hy": 0.09423999999999999,
+        "hx": -0.1419
+      },
+      "camera": {
+        "position": [
+          -2.438447279923807,
+          5.162283173704534,
+          9.250372942216915
+        ],
+        "target": [
+          -0.39454536044239563,
+          1.2259399053261606,
+          -0.02749999344348908
+        ],
+        "roll": -0.01566
+      },
+      "lights": {
+        "exposure": 0.7474999999999999,
+        "hemi": 3.0025000000000004,
+        "key": 2.95,
+        "fill": 2.21,
+        "kx": 6,
+        "ky": -2.54,
+        "kz": 5
+      },
+      "tints": {
+        "skin": [
+          1.3,
+          1.3,
+          1.15
+        ],
+        "hair": [
+          1,
+          1,
+          1
+        ],
+        "top": [
+          1,
+          1,
+          0.85
+        ],
+        "pants": [
+          0.7875,
+          0.57,
+          0.57
+        ]
+      },
+      "previousVerified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.5055622671901742,
+        "afterSilhouetteIoU": 0.7232255601562271,
+        "beforeColorMAE": 34.00753773178094,
+        "afterColorMAE": 27.55077603471295,
+        "previousSilhouetteIoU": 0.7418328571007747,
+        "previousGridIoU": 0.6874869065336572,
+        "afterGridIoU": 0.6668293502263465,
+        "previousGridColorMAE": 27.226126087826746,
+        "afterGridColorMAE": 27.31608091014041
+      },
+      "sampledMetrics": {
+        "fitIoU": 0.7560887605989536,
+        "fitGridIoU": 0.7057128118669274,
+        "fitColorMAE": 24.79475982532751,
+        "fitGridColorMAE": 24.885997298736633,
+        "fitRegionIoU": 0.8022288026393671,
+        "fitRegionColor": 24.890660468694655,
+        "resolution": 168
+      },
+      "verified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.5055622671901742,
+        "afterSilhouetteIoU": 0.701434293836413,
+        "beforeColorMAE": 34.00753773178094,
+        "afterColorMAE": 33.56995269631031,
+        "previousSilhouetteIoU": 0.7232255601562271,
+        "previousGridIoU": 0.6668293502263465,
+        "afterGridIoU": 0.6457106710823517,
+        "previousGridColorMAE": 27.31608091014041,
+        "afterGridColorMAE": 32.07217648250038
+      },
+      "pixelAdjustment": {
+        "faceX": -0.012,
+        "faceY": 0.012,
+        "faceW": 0.91475,
+        "faceH": 0.9225,
+        "headW": 1.0387499999999998,
+        "headH": 1.025,
+        "hairW": 0.965,
+        "hairH": 0.94575,
+        "armL": 1.0387499999999998,
+        "armW": 1.035,
+        "legW": 1.0465,
+        "legSpacing": 1.0387499999999998,
+        "legL": 1.02325,
+        "torsoW": 0.98735,
+        "wingW": 1.01375,
+        "wingH": 0.98625,
+        "propAngle": 0.9835
+      }
+    },
+    "rstyle-classic-builder": {
+      "shape": {
+        "headW": 0.8262,
+        "headH": 0.9681,
+        "headD": 0.9999999999999999,
+        "hairW": 1.0377,
+        "hairH": 0.9623,
+        "torsoW": 1,
+        "torsoH": 1,
+        "torsoD": 1.2322000000000002,
+        "armW": 1.0319,
+        "armL": 1.0319,
+        "legW": 1,
+        "legL": 1,
+        "wingW": 1,
+        "wingH": 1,
+        "wingLeftW": 1,
+        "wingLeftH": 1,
+        "wingRightW": 1,
+        "wingRightH": 1,
+        "propL": 1,
+        "propAngle": 1,
+        "handSize": 1,
+        "shoeSize": 1,
+        "faceW": 0.9832,
+        "faceH": 1,
+        "faceX": 0,
+        "faceY": 0,
+        "mouthW": 1,
+        "mouthH": 1,
+        "mouthY": 0.005219999999999999,
+        "hairX": 0,
+        "hairY": 0,
+        "legSpacing": 0.9853
+      },
+      "pose": {
+        "yaw": 0.3,
+        "elev": 0.6843999999999999,
+        "dist": 1.3977,
+        "x": 0,
+        "y": -0.10500000000000001,
+        "roll": -0.004320000000000001,
+        "lz": 0.015,
+        "rz": 0.032,
+        "lx": 0.014,
+        "rx": 0.02,
+        "hy": 0.13956,
+        "hx": -0.1375
+      },
+      "camera": {
+        "position": [
+          1.6657463806528516,
+          5.193781329689951,
+          5.5707879355095065
+        ],
+        "target": [
+          0,
+          1.393658586627245,
+          0.01830000000000001
+        ],
+        "roll": -0.004320000000000001
+      },
+      "lights": {
+        "exposure": 0.6302,
+        "hemi": 2.7,
+        "key": 2.4,
+        "fill": 2.18,
+        "kx": 3.9999999999999996,
+        "ky": 1.2400000000000002,
+        "kz": 5
+      },
+      "tints": {
+        "skin": [
+          0.85,
+          0.85,
+          0.57
+        ],
+        "hair": [
+          0.7,
+          1,
+          1
+        ],
+        "top": [
+          0.9175,
+          1,
+          1
+        ],
+        "pants": [
+          1,
+          1,
+          0.7
+        ]
+      },
+      "previousVerified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.748134425716224,
+        "afterSilhouetteIoU": 0.9368964554842311,
+        "beforeColorMAE": 48.11719794525368,
+        "afterColorMAE": 31.930906144010564,
+        "previousSilhouetteIoU": 0.9320508928325008,
+        "previousGridIoU": 0.891932609118357,
+        "afterGridIoU": 0.8960485207303712,
+        "previousGridColorMAE": 36.09656275670396,
+        "afterGridColorMAE": 31.50487867801425
+      },
+      "sampledMetrics": {
+        "fitIoU": 0.941339332064371,
+        "fitGridIoU": 0.9034009761022407,
+        "fitColorMAE": 28.55081987733133,
+        "fitGridColorMAE": 28.304180689873533,
+        "fitRegionIoU": 0.9491604534285981,
+        "fitRegionColor": 32.91782162236859,
+        "resolution": 168
+      },
+      "verified": {
+        "resolution": 420,
+        "beforeSilhouetteIoU": 0.748134425716224,
+        "afterSilhouetteIoU": 0.9412538720907919,
+        "beforeColorMAE": 48.11719794525368,
+        "afterColorMAE": 22.961333528865424,
+        "previousSilhouetteIoU": 0.9368964554842311,
+        "previousGridIoU": 0.8960485207303712,
+        "afterGridIoU": 0.9106887751065111,
+        "previousGridColorMAE": 31.50487867801425,
+        "afterGridColorMAE": 22.446795806677994
+      },
+      "pixelAdjustment": {
+        "faceX": -0.018600000000000002,
+        "faceW": 0.91475,
+        "faceH": 0.9225,
+        "mouthY": 0.01395,
+        "mouthW": 0.9225,
+        "headW": 0.9612499999999999,
+        "hairW": 1.05425,
+        "hairH": 0.94575,
+        "hairX": 0.012,
+        "hairY": 0.005399999999999999,
+        "armL": 1.025,
+        "legL": 1.015,
+        "armW": 1.01925,
+        "legW": 1.0165
+      }
+    },
+    "rstyle-milo": {
+      "camera": {
+        "position": [
+          2.1188307528630546,
+          2.7516685999030432,
+          5.167879885031842
+        ],
+        "target": [
+          0,
+          1.4080198297947644,
+          0
+        ],
+        "roll": 0
+      },
+      "expression": "hopeful",
+      "lights": {
+        "exposure": 0.79,
+        "hemi": 2.1,
+        "key": 2.7,
+        "fill": 1.1,
+        "kx": 4,
+        "ky": 6,
+        "kz": 5
+      },
+      "pose": {
+        "lz": 0.113,
+        "rz": 0.113
+      }
+    },
+    "rstyle-ivy": {
+      "camera": {
+        "position": [
+          1.748787234724443,
+          2.2711030200030047,
+          4.265334718840106
+        ],
+        "target": [
+          0,
+          1.162115993104577,
+          0
+        ],
+        "roll": 0
+      },
+      "expression": "delighted",
+      "lights": {
+        "exposure": 0.79,
+        "hemi": 2.1,
+        "key": 2.7,
+        "fill": 1.1,
+        "kx": 4,
+        "ky": 6,
+        "kz": 5
+      },
+      "pose": {
+        "lz": 0.113,
+        "rz": 0.113
+      }
+    },
+    "rstyle-nico": {
+      "camera": {
+        "position": [
+          2.141548475169996,
+          2.7811714958039353,
+          5.223288963829259
+        ],
+        "target": [
+          0,
+          1.4231163652083278,
+          0
+        ],
+        "roll": 0
+      },
+      "expression": "confident",
+      "lights": {
+        "exposure": 0.79,
+        "hemi": 2.1,
+        "key": 2.7,
+        "fill": 1.1,
+        "kx": 4,
+        "ky": 6,
+        "kz": 5
+      },
+      "pose": {
+        "lz": 0.113,
+        "rz": 0.113
+      }
+    },
+    "rstyle-grandma": {
+      "camera": {
+        "position": [
+          2.168951336214869,
+          2.8167588555695957,
+          5.290125210280169
+        ],
+        "target": [
+          0,
+          1.441326300896752,
+          0
+        ],
+        "roll": 0
+      },
+      "expression": "warm",
+      "lights": {
+        "exposure": 0.79,
+        "hemi": 2.1,
+        "key": 2.7,
+        "fill": 1.1,
+        "kx": 4,
+        "ky": 6,
+        "kz": 5
+      },
+      "pose": {
+        "lz": 0.113,
+        "rz": 0.113
+      }
+    },
+    "rstyle-lila": {
+      "camera": {
+        "position": [
+          2.040086027113603,
+          2.649404939174145,
+          4.975819578325861
+        ],
+        "target": [
+          0,
+          1.3556918488094212,
+          0
+        ],
+        "roll": 0
+      },
+      "expression": "resolute",
+      "lights": {
+        "exposure": 0.79,
+        "hemi": 2.1,
+        "key": 2.7,
+        "fill": 1.1,
+        "kx": 4,
+        "ky": 6,
+        "kz": 5
+      },
+      "pose": {
+        "lz": 0.113,
+        "rz": 0.113
+      }
+    },
+    "rstyle-joss": {
+      "camera": {
+        "position": [
+          2.0397114027250995,
+          2.6489184245409167,
+          4.974905860305122
+        ],
+        "target": [
+          0,
+          1.3554429008615851,
+          0
+        ],
+        "roll": 0
+      },
+      "expression": "curious",
+      "lights": {
+        "exposure": 0.79,
+        "hemi": 2.1,
+        "key": 2.7,
+        "fill": 1.1,
+        "kx": 4,
+        "ky": 6,
+        "kz": 5
+      },
+      "pose": {
+        "lz": 0.113,
+        "rz": 0.113
+      }
+    }
+  }
+}

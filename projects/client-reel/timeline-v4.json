@@ -1,0 +1,346 @@
+{
+  "fps": 30,
+  "bpm": 91,
+  "grid": "91 BPM with half-beat subdivisions",
+  "video_frames": 752,
+  "duration": 25.066666666666666,
+  "reference_track": "FUNK MANDALA (SUPER SLOWED) - Dj Samir, Zericxxn & Nulteex; tempo metadata only; not embedded",
+  "shots": [
+    {
+      "shot": 1,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.52 PM.mp4",
+      "source_in": 5.3,
+      "source_window": 2.05,
+      "beat_half_index": 0,
+      "start_frame": 0,
+      "end_frame": 59,
+      "transition_in": "cut",
+      "motion": "fastin",
+      "purpose": "Hero floral arch; immediate hook",
+      "zoom": [
+        1.02,
+        1.15
+      ]
+    },
+    {
+      "shot": 2,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "source_in": 0.25,
+      "source_window": 1.45,
+      "beat_half_index": 6,
+      "start_frame": 59,
+      "end_frame": 99,
+      "transition_in": "zoom",
+      "motion": "slowout",
+      "purpose": "Bouquet detail",
+      "zoom": [
+        1.08,
+        1.17
+      ]
+    },
+    {
+      "shot": 3,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.53 PM.mp4",
+      "source_in": 16.16,
+      "source_window": 1.28,
+      "beat_half_index": 10,
+      "start_frame": 99,
+      "end_frame": 138,
+      "transition_in": "cut",
+      "motion": "slowout",
+      "purpose": "Craftsmanship: petal placement",
+      "zoom": [
+        1.0,
+        1.12
+      ]
+    },
+    {
+      "shot": 4,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.53 PM.mp4",
+      "source_in": 7.25,
+      "source_window": 1.22,
+      "beat_half_index": 14,
+      "start_frame": 138,
+      "end_frame": 178,
+      "transition_in": "cut",
+      "motion": "fastin",
+      "purpose": "Finished flower heart",
+      "zoom": [
+        1.15,
+        1.0
+      ]
+    },
+    {
+      "shot": 5,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.53 PM.mp4",
+      "source_in": 22.3,
+      "source_window": 1.1,
+      "beat_half_index": 18,
+      "start_frame": 178,
+      "end_frame": 208,
+      "transition_in": "cut",
+      "motion": "steady",
+      "purpose": "Petals along staircase",
+      "zoom": [
+        1.01,
+        1.17
+      ]
+    },
+    {
+      "shot": 6,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.50 PM.mp4",
+      "source_in": 5.66,
+      "source_window": 1.02,
+      "beat_half_index": 21,
+      "start_frame": 208,
+      "end_frame": 237,
+      "transition_in": "zoom",
+      "motion": "fastin",
+      "purpose": "Circular floral stage shape match",
+      "zoom": [
+        1.13,
+        1.0
+      ]
+    },
+    {
+      "shot": 7,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.52 PM.mp4",
+      "source_in": 3.1,
+      "source_window": 1.18,
+      "beat_half_index": 24,
+      "start_frame": 237,
+      "end_frame": 277,
+      "transition_in": "whip",
+      "motion": "fastin",
+      "purpose": "Canopy through corridor",
+      "zoom": [
+        1.15,
+        1.01
+      ]
+    },
+    {
+      "shot": 8,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "source_in": 6.1,
+      "source_window": 0.72,
+      "beat_half_index": 28,
+      "start_frame": 277,
+      "end_frame": 297,
+      "transition_in": "cut",
+      "motion": "fastin",
+      "purpose": "Crystal chandelier macro",
+      "zoom": [
+        1.03,
+        1.14
+      ]
+    },
+    {
+      "shot": 9,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "source_in": 12.1,
+      "source_window": 0.76,
+      "beat_half_index": 30,
+      "start_frame": 297,
+      "end_frame": 316,
+      "transition_in": "cut",
+      "motion": "fastin",
+      "purpose": "Suspended floral strings",
+      "zoom": [
+        1.12,
+        1.01
+      ]
+    },
+    {
+      "shot": 10,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.52 PM.mp4",
+      "source_in": 12.1,
+      "source_window": 0.65,
+      "beat_half_index": 32,
+      "start_frame": 316,
+      "end_frame": 336,
+      "transition_in": "cut",
+      "motion": "slowout",
+      "purpose": "White floral macro",
+      "zoom": [
+        1.03,
+        1.16
+      ]
+    },
+    {
+      "shot": 11,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "source_in": 2.57,
+      "source_window": 1.48,
+      "beat_half_index": 34,
+      "start_frame": 336,
+      "end_frame": 376,
+      "transition_in": "zoom",
+      "motion": "fastin",
+      "purpose": "Diagonal grand entry reveal",
+      "zoom": [
+        1.14,
+        1.01
+      ]
+    },
+    {
+      "shot": 12,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "source_in": 9.25,
+      "source_window": 1.37,
+      "beat_half_index": 38,
+      "start_frame": 376,
+      "end_frame": 415,
+      "transition_in": "cut",
+      "motion": "slowout",
+      "purpose": "Ornament and red fabric",
+      "zoom": [
+        1.0,
+        1.14
+      ]
+    },
+    {
+      "shot": 13,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.52 PM.mp4",
+      "source_in": 15.65,
+      "source_window": 1.16,
+      "beat_half_index": 42,
+      "start_frame": 415,
+      "end_frame": 445,
+      "transition_in": "whip",
+      "motion": "fastin",
+      "purpose": "Geometric drapes",
+      "zoom": [
+        1.16,
+        1.01
+      ]
+    },
+    {
+      "shot": 14,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.50 PM.mp4",
+      "source_in": 0.24,
+      "source_window": 1.18,
+      "beat_half_index": 45,
+      "start_frame": 445,
+      "end_frame": 475,
+      "transition_in": "cut",
+      "motion": "fastin",
+      "purpose": "Pastel fabric detail",
+      "zoom": [
+        1.02,
+        1.13
+      ]
+    },
+    {
+      "shot": 15,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "source_in": 15.1,
+      "source_window": 1.51,
+      "beat_half_index": 48,
+      "start_frame": 475,
+      "end_frame": 514,
+      "transition_in": "light",
+      "motion": "slowout",
+      "purpose": "Evening entrance wide",
+      "zoom": [
+        1.13,
+        1.01
+      ]
+    },
+    {
+      "shot": 16,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "source_in": 18.64,
+      "source_window": 1.0,
+      "beat_half_index": 52,
+      "start_frame": 514,
+      "end_frame": 544,
+      "transition_in": "cut",
+      "motion": "fastin",
+      "purpose": "Crystal light detail",
+      "zoom": [
+        1.0,
+        1.15
+      ]
+    },
+    {
+      "shot": 17,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.52 PM.mp4",
+      "source_in": 8.0,
+      "source_window": 1.0,
+      "beat_half_index": 55,
+      "start_frame": 544,
+      "end_frame": 574,
+      "transition_in": "cut",
+      "motion": "fastin",
+      "purpose": "Flower ring, alternate angle",
+      "zoom": [
+        1.14,
+        1.02
+      ]
+    },
+    {
+      "shot": 18,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "source_in": 21.65,
+      "source_window": 1.29,
+      "beat_half_index": 58,
+      "start_frame": 574,
+      "end_frame": 613,
+      "transition_in": "whip",
+      "motion": "slowout",
+      "purpose": "Overhead floral canopy",
+      "zoom": [
+        1.02,
+        1.14
+      ]
+    },
+    {
+      "shot": 19,
+      "source": "hatsApp Video 2026-12-25 at 11.02.53 PM.mp4",
+      "source_in": 2.1,
+      "source_window": 1.4,
+      "beat_half_index": 62,
+      "start_frame": 613,
+      "end_frame": 653,
+      "transition_in": "zoom",
+      "motion": "slowout",
+      "purpose": "Ceremony statue close detail",
+      "zoom": [
+        1.24,
+        1.38
+      ]
+    },
+    {
+      "shot": 20,
+      "source": "WhatsApp Video 2026-12-25 at 11.02.51 PM.mp4",
+      "source_in": 20.3,
+      "source_window": 1.27,
+      "beat_half_index": 66,
+      "start_frame": 653,
+      "end_frame": 692,
+      "transition_in": "cut",
+      "motion": "fastin",
+      "purpose": "Floral chandelier bridge",
+      "zoom": [
+        1.07,
+        1.17
+      ]
+    },
+    {
+      "shot": 21,
+      "source": "hatsApp Video 2026-12-25 at 11.02.53 PM.mp4",
+      "source_in": 5.4,
+      "source_window": 2.05,
+      "beat_half_index": 70,
+      "start_frame": 692,
+      "end_frame": 752,
+      "transition_in": "light",
+      "motion": "steady",
+      "purpose": "Final hero pullback and brand",
+      "zoom": [
+        1.18,
+        1.0
+      ]
+    }
+  ]
+}

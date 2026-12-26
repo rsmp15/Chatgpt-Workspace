@@ -1,0 +1,3580 @@
+{
+  "assets": [
+    {
+      "id": "rstyle-varsity-npc",
+      "name": "Varsity NPC",
+      "path": "models/roblox-style/varsity-npc.glb",
+      "motionCapture": {
+        "id": "varsity-npc",
+        "rig": "R15 articulated",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6712502962407065,
+        "rootSpeed": 1.5403228536780713,
+        "supportForeAftResidualMean": 0.0031394629771669055,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftElbow",
+          "LeftHand",
+          "LeftLeg",
+          "LeftKnee",
+          "LeftFoot",
+          "RightArm",
+          "RightElbow",
+          "RightHand",
+          "RightLeg",
+          "RightKnee",
+          "RightFoot"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "varsity-npc",
+          "rig": "R15 articulated",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6712502962407065,
+          "rootSpeed": 1.5403228536780713,
+          "supportForeAftResidualMean": 0.0031394629771669055,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "varsity-npc",
+          "rig": "R15 articulated",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.377507982698329,
+          "rootSpeed": 2.947323945493799,
+          "maxAirborne": 0.07906258772915686,
+          "supportForeAftResidualMean": 0.0031606379001355802,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "varsity-npc",
+          "rig": "R15 articulated",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.22533768257293532,
+          "supportForeAftResidualMean": 0.01125784784378647,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "varsity-npc",
+          "rig": "R15 articulated",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.011327109835698833,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "varsity-npc",
+          "rig": "R15 articulated",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.008676487328040437,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-plaid-npc",
+      "name": "Plaid Human NPC",
+      "path": "models/roblox-style/plaid-npc.glb",
+      "motionCapture": {
+        "id": "plaid-npc",
+        "rig": "R6 rigid limbs",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6471809444036616,
+        "rootSpeed": 1.5181391192660483,
+        "supportForeAftResidualMean": 0.014736942590047977,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftLeg",
+          "RightArm",
+          "RightLeg"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "plaid-npc",
+          "rig": "R6 rigid limbs",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6471809444036616,
+          "rootSpeed": 1.5181391192660483,
+          "supportForeAftResidualMean": 0.014736942590047977,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "plaid-npc",
+          "rig": "R6 rigid limbs",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.286521658528084,
+          "rootSpeed": 2.834530981646388,
+          "maxAirborne": 0.08712514901941339,
+          "supportForeAftResidualMean": 0.06711342429048801,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "plaid-npc",
+          "rig": "R6 rigid limbs",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.24831693140516975,
+          "supportForeAftResidualMean": 0.0003713161958281682,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "plaid-npc",
+          "rig": "R6 rigid limbs",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.0003386311580158646,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "plaid-npc",
+          "rig": "R6 rigid limbs",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.00034727737282184973,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-bacon-npc",
+      "name": "Brown Fringe NPC",
+      "path": "models/roblox-style/bacon-npc.glb",
+      "motionCapture": {
+        "id": "bacon-npc",
+        "rig": "R15 articulated",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.606402025518059,
+        "rootSpeed": 1.4805548622286266,
+        "supportForeAftResidualMean": 0.0036527804350642433,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftElbow",
+          "LeftHand",
+          "LeftLeg",
+          "LeftKnee",
+          "LeftFoot",
+          "RightArm",
+          "RightElbow",
+          "RightHand",
+          "RightLeg",
+          "RightKnee",
+          "RightFoot"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "bacon-npc",
+          "rig": "R15 articulated",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.606402025518059,
+          "rootSpeed": 1.4805548622286266,
+          "supportForeAftResidualMean": 0.0036527804350642433,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "bacon-npc",
+          "rig": "R15 articulated",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.1847636304313154,
+          "rootSpeed": 2.708384665823947,
+          "maxAirborne": 0.07405637666650138,
+          "supportForeAftResidualMean": 0.003842012888508476,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "bacon-npc",
+          "rig": "R15 articulated",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.2110693916943943,
+          "supportForeAftResidualMean": 0.00776125831508548,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "bacon-npc",
+          "rig": "R15 articulated",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.011849478829579128,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "bacon-npc",
+          "rig": "R15 articulated",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.008940774087938974,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-crown-npc",
+      "name": "Crowned Winter NPC",
+      "path": "models/roblox-style/crown-npc.glb",
+      "motionCapture": {
+        "id": "crown-npc",
+        "rig": "R6 rigid limbs",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6471809444036616,
+        "rootSpeed": 1.5181391192660483,
+        "supportForeAftResidualMean": 0.014736942590047977,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftLeg",
+          "RightArm",
+          "RightLeg"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "crown-npc",
+          "rig": "R6 rigid limbs",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6471809444036616,
+          "rootSpeed": 1.5181391192660483,
+          "supportForeAftResidualMean": 0.014736942590047977,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "crown-npc",
+          "rig": "R6 rigid limbs",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.286521658528084,
+          "rootSpeed": 2.834530981646388,
+          "maxAirborne": 0.08712514901941339,
+          "supportForeAftResidualMean": 0.06711342429048801,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "crown-npc",
+          "rig": "R6 rigid limbs",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.24831693140516975,
+          "supportForeAftResidualMean": 0.0003713161958281682,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "crown-npc",
+          "rig": "R6 rigid limbs",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.0003386311580158646,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "crown-npc",
+          "rig": "R6 rigid limbs",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.00034727737282184973,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-silver-dancer",
+      "name": "Silver-haired Dancer",
+      "path": "models/roblox-style/silver-dancer.glb",
+      "motionCapture": {
+        "id": "silver-dancer",
+        "rig": "R15 articulated",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6159377522195473,
+        "rootSpeed": 1.4893435504327632,
+        "supportForeAftResidualMean": 0.0027629945256936505,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftElbow",
+          "LeftHand",
+          "LeftLeg",
+          "LeftKnee",
+          "LeftFoot",
+          "RightArm",
+          "RightElbow",
+          "RightHand",
+          "RightLeg",
+          "RightKnee",
+          "RightFoot"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "silver-dancer",
+          "rig": "R15 articulated",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6159377522195473,
+          "rootSpeed": 1.4893435504327632,
+          "supportForeAftResidualMean": 0.0027629945256936505,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "silver-dancer",
+          "rig": "R15 articulated",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.2183527980809816,
+          "rootSpeed": 2.7500241298524593,
+          "maxAirborne": 0.07405637666650138,
+          "supportForeAftResidualMean": 0.0038431550279454476,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "silver-dancer",
+          "rig": "R15 articulated",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.2110693916943943,
+          "supportForeAftResidualMean": 0.009597591709829392,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "silver-dancer",
+          "rig": "R15 articulated",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.012442263787571288,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "silver-dancer",
+          "rig": "R15 articulated",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.009704616698133845,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-battle-dummy",
+      "name": "Silver-haired Fighter NPC",
+      "path": "models/roblox-style/battle-dummy.glb",
+      "motionCapture": {
+        "id": "battle-dummy",
+        "rig": "R6 rigid limbs",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6471809444036616,
+        "rootSpeed": 1.5181391192660483,
+        "supportForeAftResidualMean": 0.014736942590047977,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftLeg",
+          "RightArm",
+          "RightLeg"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "battle-dummy",
+          "rig": "R6 rigid limbs",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6471809444036616,
+          "rootSpeed": 1.5181391192660483,
+          "supportForeAftResidualMean": 0.014736942590047977,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "battle-dummy",
+          "rig": "R6 rigid limbs",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.286521658528084,
+          "rootSpeed": 2.834530981646388,
+          "maxAirborne": 0.08712514901941339,
+          "supportForeAftResidualMean": 0.06711342429048801,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "battle-dummy",
+          "rig": "R6 rigid limbs",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.24831693140516975,
+          "supportForeAftResidualMean": 0.0003713161958281682,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "battle-dummy",
+          "rig": "R6 rigid limbs",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.0003386311580158646,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "battle-dummy",
+          "rig": "R6 rigid limbs",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.00034727737282184973,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-street-avatar",
+      "name": "Black Cap Street NPC",
+      "path": "models/roblox-style/street-avatar.glb",
+      "motionCapture": {
+        "id": "street-avatar",
+        "rig": "R15 articulated",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6017357306679223,
+        "rootSpeed": 1.4762541296478553,
+        "supportForeAftResidualMean": 0.0026571762311978085,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftElbow",
+          "LeftHand",
+          "LeftLeg",
+          "LeftKnee",
+          "LeftFoot",
+          "RightArm",
+          "RightElbow",
+          "RightHand",
+          "RightLeg",
+          "RightKnee",
+          "RightFoot"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "street-avatar",
+          "rig": "R15 articulated",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6017357306679223,
+          "rootSpeed": 1.4762541296478553,
+          "supportForeAftResidualMean": 0.0026571762311978085,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "street-avatar",
+          "rig": "R15 articulated",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.1640391336758613,
+          "rootSpeed": 2.6826931409204917,
+          "maxAirborne": 0.07405637666650138,
+          "supportForeAftResidualMean": 0.0044086965689812034,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "street-avatar",
+          "rig": "R15 articulated",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.2110693916943943,
+          "supportForeAftResidualMean": 0.008476024678767034,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "street-avatar",
+          "rig": "R15 articulated",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.011810703551968463,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "street-avatar",
+          "rig": "R15 articulated",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.0070771824829468635,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-frost-boss",
+      "name": "Frost Guardian",
+      "path": "models/roblox-style/frost-boss.glb",
+      "motionCapture": {
+        "id": "frost-boss",
+        "rig": "R6 rigid limbs",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.699009600250233,
+        "rootSpeed": 1.5659074656684182,
+        "supportForeAftResidualMean": 0.014743282104099455,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftLeg",
+          "RightArm",
+          "RightLeg"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "frost-boss",
+          "rig": "R6 rigid limbs",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.699009600250233,
+          "rootSpeed": 1.5659074656684182,
+          "supportForeAftResidualMean": 0.014743282104099455,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "frost-boss",
+          "rig": "R6 rigid limbs",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.3594113665968917,
+          "rootSpeed": 2.9248901238804472,
+          "maxAirborne": 0.08990444127313267,
+          "supportForeAftResidualMean": 0.0668970320796813,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "frost-boss",
+          "rig": "R6 rigid limbs",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.25623824151699465,
+          "supportForeAftResidualMean": 0.0003828558156783956,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "frost-boss",
+          "rig": "R6 rigid limbs",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.00034917847517353866,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "frost-boss",
+          "rig": "R6 rigid limbs",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.00035784410238284744,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-classic-builder",
+      "name": "Classic Yellow Builder",
+      "path": "models/roblox-style/classic-builder.glb",
+      "motionCapture": {
+        "id": "classic-builder",
+        "rig": "R6 rigid limbs",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6471809444036616,
+        "rootSpeed": 1.5181391192660483,
+        "supportForeAftResidualMean": 0.014736942590047977,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftLeg",
+          "RightArm",
+          "RightLeg"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "classic-builder",
+          "rig": "R6 rigid limbs",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6471809444036616,
+          "rootSpeed": 1.5181391192660483,
+          "supportForeAftResidualMean": 0.014736942590047977,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "classic-builder",
+          "rig": "R6 rigid limbs",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.286521658528084,
+          "rootSpeed": 2.834530981646388,
+          "maxAirborne": 0.08712514901941339,
+          "supportForeAftResidualMean": 0.06711342429048801,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "classic-builder",
+          "rig": "R6 rigid limbs",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.24831693140516975,
+          "supportForeAftResidualMean": 0.0003713161958281682,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "classic-builder",
+          "rig": "R6 rigid limbs",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.0003386311580158646,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "classic-builder",
+          "rig": "R6 rigid limbs",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.00034727737282184973,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-classic-green",
+      "name": "Classic Green NPC",
+      "path": "models/roblox-style/classic-green.glb",
+      "motionCapture": {
+        "id": "classic-green",
+        "rig": "R6 rigid limbs",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6471809444036616,
+        "rootSpeed": 1.5181391192660483,
+        "supportForeAftResidualMean": 0.014736942590047977,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftLeg",
+          "RightArm",
+          "RightLeg"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "classic-green",
+          "rig": "R6 rigid limbs",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6471809444036616,
+          "rootSpeed": 1.5181391192660483,
+          "supportForeAftResidualMean": 0.014736942590047977,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "classic-green",
+          "rig": "R6 rigid limbs",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.286521658528084,
+          "rootSpeed": 2.834530981646388,
+          "maxAirborne": 0.08712514901941339,
+          "supportForeAftResidualMean": 0.06711342429048801,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "classic-green",
+          "rig": "R6 rigid limbs",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.24831693140516975,
+          "supportForeAftResidualMean": 0.0003713161958281682,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "classic-green",
+          "rig": "R6 rigid limbs",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.0003386311580158646,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "classic-green",
+          "rig": "R6 rigid limbs",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.00034727737282184973,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-classic-red",
+      "name": "Classic Red NPC",
+      "path": "models/roblox-style/classic-red.glb",
+      "motionCapture": {
+        "id": "classic-red",
+        "rig": "R6 rigid limbs",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6471809444036616,
+        "rootSpeed": 1.5181391192660483,
+        "supportForeAftResidualMean": 0.014736942590047977,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftLeg",
+          "RightArm",
+          "RightLeg"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "classic-red",
+          "rig": "R6 rigid limbs",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6471809444036616,
+          "rootSpeed": 1.5181391192660483,
+          "supportForeAftResidualMean": 0.014736942590047977,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "classic-red",
+          "rig": "R6 rigid limbs",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.286521658528084,
+          "rootSpeed": 2.834530981646388,
+          "maxAirborne": 0.08712514901941339,
+          "supportForeAftResidualMean": 0.06711342429048801,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "classic-red",
+          "rig": "R6 rigid limbs",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.24831693140516975,
+          "supportForeAftResidualMean": 0.0003713161958281682,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "classic-red",
+          "rig": "R6 rigid limbs",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.0003386311580158646,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "classic-red",
+          "rig": "R6 rigid limbs",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.00034727737282184973,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-classic-blue",
+      "name": "Classic Blue NPC",
+      "path": "models/roblox-style/classic-blue.glb",
+      "motionCapture": {
+        "id": "classic-blue",
+        "rig": "R6 rigid limbs",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6471809444036616,
+        "rootSpeed": 1.5181391192660483,
+        "supportForeAftResidualMean": 0.014736942590047977,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftLeg",
+          "RightArm",
+          "RightLeg"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "classic-blue",
+          "rig": "R6 rigid limbs",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6471809444036616,
+          "rootSpeed": 1.5181391192660483,
+          "supportForeAftResidualMean": 0.014736942590047977,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "classic-blue",
+          "rig": "R6 rigid limbs",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.286521658528084,
+          "rootSpeed": 2.834530981646388,
+          "maxAirborne": 0.08712514901941339,
+          "supportForeAftResidualMean": 0.06711342429048801,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "classic-blue",
+          "rig": "R6 rigid limbs",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.24831693140516975,
+          "supportForeAftResidualMean": 0.0003713161958281682,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "classic-blue",
+          "rig": "R6 rigid limbs",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.0003386311580158646,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        },
+        {
+          "id": "classic-blue",
+          "rig": "R6 rigid limbs",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.00034727737282184973,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftLeg",
+            "RightArm",
+            "RightLeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-milo",
+      "name": "Milo · Hero — Block style",
+      "path": "models/roblox-style/milo.glb",
+      "motionCapture": {
+        "id": "milo",
+        "rig": "R15 articulated",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6712502962407065,
+        "rootSpeed": 1.5403228536780713,
+        "supportForeAftResidualMean": 0.0031394629771669055,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftElbow",
+          "LeftHand",
+          "LeftLeg",
+          "LeftKnee",
+          "LeftFoot",
+          "RightArm",
+          "RightElbow",
+          "RightHand",
+          "RightLeg",
+          "RightKnee",
+          "RightFoot"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "milo",
+          "rig": "R15 articulated",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6712502962407065,
+          "rootSpeed": 1.5403228536780713,
+          "supportForeAftResidualMean": 0.0031394629771669055,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "milo",
+          "rig": "R15 articulated",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.377507982698329,
+          "rootSpeed": 2.947323945493799,
+          "maxAirborne": 0.07906258772915686,
+          "supportForeAftResidualMean": 0.0031606379001355802,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "milo",
+          "rig": "R15 articulated",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.22533768257293532,
+          "supportForeAftResidualMean": 0.01125784784378647,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "milo",
+          "rig": "R15 articulated",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.011327109835698833,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "milo",
+          "rig": "R15 articulated",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.008676487328040437,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-ivy",
+      "name": "Ivy · Cousin — Block style",
+      "path": "models/roblox-style/ivy.glb",
+      "motionCapture": {
+        "id": "ivy",
+        "rig": "R15 articulated",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6712502962407065,
+        "rootSpeed": 1.5403228536780713,
+        "supportForeAftResidualMean": 0.0031394629771669055,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftElbow",
+          "LeftHand",
+          "LeftLeg",
+          "LeftKnee",
+          "LeftFoot",
+          "RightArm",
+          "RightElbow",
+          "RightHand",
+          "RightLeg",
+          "RightKnee",
+          "RightFoot"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "ivy",
+          "rig": "R15 articulated",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6712502962407065,
+          "rootSpeed": 1.5403228536780713,
+          "supportForeAftResidualMean": 0.0031394629771669055,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "ivy",
+          "rig": "R15 articulated",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.377507982698329,
+          "rootSpeed": 2.947323945493799,
+          "maxAirborne": 0.07906258772915686,
+          "supportForeAftResidualMean": 0.0031606379001355802,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "ivy",
+          "rig": "R15 articulated",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.22533768257293532,
+          "supportForeAftResidualMean": 0.01125784784378647,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "ivy",
+          "rig": "R15 articulated",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.011327109835698833,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "ivy",
+          "rig": "R15 articulated",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.008676487328040437,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-nico",
+      "name": "Nico · Racer — Block style",
+      "path": "models/roblox-style/nico.glb",
+      "motionCapture": {
+        "id": "nico",
+        "rig": "R15 articulated",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6712502962407065,
+        "rootSpeed": 1.5403228536780713,
+        "supportForeAftResidualMean": 0.0031394629771669055,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftElbow",
+          "LeftHand",
+          "LeftLeg",
+          "LeftKnee",
+          "LeftFoot",
+          "RightArm",
+          "RightElbow",
+          "RightHand",
+          "RightLeg",
+          "RightKnee",
+          "RightFoot"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "nico",
+          "rig": "R15 articulated",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6712502962407065,
+          "rootSpeed": 1.5403228536780713,
+          "supportForeAftResidualMean": 0.0031394629771669055,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "nico",
+          "rig": "R15 articulated",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.377507982698329,
+          "rootSpeed": 2.947323945493799,
+          "maxAirborne": 0.07906258772915686,
+          "supportForeAftResidualMean": 0.0031606379001355802,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "nico",
+          "rig": "R15 articulated",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.22533768257293532,
+          "supportForeAftResidualMean": 0.01125784784378647,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "nico",
+          "rig": "R15 articulated",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.011327109835698833,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "nico",
+          "rig": "R15 articulated",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.008676487328040437,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-grandma",
+      "name": "Grandma · Guide — Block style",
+      "path": "models/roblox-style/grandma.glb",
+      "motionCapture": {
+        "id": "grandma",
+        "rig": "R15 articulated",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6712502962407065,
+        "rootSpeed": 1.5403228536780713,
+        "supportForeAftResidualMean": 0.0031394629771669055,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftElbow",
+          "LeftHand",
+          "LeftLeg",
+          "LeftKnee",
+          "LeftFoot",
+          "RightArm",
+          "RightElbow",
+          "RightHand",
+          "RightLeg",
+          "RightKnee",
+          "RightFoot"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "grandma",
+          "rig": "R15 articulated",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6712502962407065,
+          "rootSpeed": 1.5403228536780713,
+          "supportForeAftResidualMean": 0.0031394629771669055,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "grandma",
+          "rig": "R15 articulated",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.377507982698329,
+          "rootSpeed": 2.947323945493799,
+          "maxAirborne": 0.07906258772915686,
+          "supportForeAftResidualMean": 0.0031606379001355802,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "grandma",
+          "rig": "R15 articulated",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.22533768257293532,
+          "supportForeAftResidualMean": 0.01125784784378647,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "grandma",
+          "rig": "R15 articulated",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.011327109835698833,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "grandma",
+          "rig": "R15 articulated",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.008676487328040437,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-lila",
+      "name": "Lila · Wall walker — Block style",
+      "path": "models/roblox-style/lila.glb",
+      "motionCapture": {
+        "id": "lila",
+        "rig": "R15 articulated",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6712502962407065,
+        "rootSpeed": 1.5403228536780713,
+        "supportForeAftResidualMean": 0.0031394629771669055,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftElbow",
+          "LeftHand",
+          "LeftLeg",
+          "LeftKnee",
+          "LeftFoot",
+          "RightArm",
+          "RightElbow",
+          "RightHand",
+          "RightLeg",
+          "RightKnee",
+          "RightFoot"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "lila",
+          "rig": "R15 articulated",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6712502962407065,
+          "rootSpeed": 1.5403228536780713,
+          "supportForeAftResidualMean": 0.0031394629771669055,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "lila",
+          "rig": "R15 articulated",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.377507982698329,
+          "rootSpeed": 2.947323945493799,
+          "maxAirborne": 0.07906258772915686,
+          "supportForeAftResidualMean": 0.0031606379001355802,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "lila",
+          "rig": "R15 articulated",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.22533768257293532,
+          "supportForeAftResidualMean": 0.01125784784378647,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "lila",
+          "rig": "R15 articulated",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.011327109835698833,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "lila",
+          "rig": "R15 articulated",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.008676487328040437,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rstyle-joss",
+      "name": "Joss · Leaf walker — Block style",
+      "path": "models/roblox-style/joss.glb",
+      "motionCapture": {
+        "id": "joss",
+        "rig": "R15 articulated",
+        "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+        "sourceTrial": "07_01",
+        "sourceRange": [
+          0.42,
+          1.5049999999999994
+        ],
+        "duration": 1.0849999999999995,
+        "frames": 66,
+        "sourceFPS": 120,
+        "bakedFPS": 60,
+        "rootTravel": 1.6712502962407065,
+        "rootSpeed": 1.5403228536780713,
+        "supportForeAftResidualMean": 0.0031394629771669055,
+        "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+        "animatedJoints": [
+          "Torso",
+          "Head",
+          "LeftArm",
+          "LeftElbow",
+          "LeftHand",
+          "LeftLeg",
+          "LeftKnee",
+          "LeftFoot",
+          "RightArm",
+          "RightElbow",
+          "RightHand",
+          "RightLeg",
+          "RightKnee",
+          "RightFoot"
+        ]
+      },
+      "motionLibrary": [
+        {
+          "id": "joss",
+          "rig": "R15 articulated",
+          "source": "CMU Graphics Lab 07_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "07_01",
+          "sourceRange": [
+            0.42,
+            1.5049999999999994
+          ],
+          "duration": 1.0849999999999995,
+          "frames": 66,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 1.6712502962407065,
+          "rootSpeed": 1.5403228536780713,
+          "supportForeAftResidualMean": 0.0031394629771669055,
+          "groundCorrection": "Lowest modeled shoe corner rests on floor; support-based forward translation",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ],
+          "motion": "Walk"
+        },
+        {
+          "id": "joss",
+          "rig": "R15 articulated",
+          "motion": "Run",
+          "source": "CMU Graphics Lab 16_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_35",
+          "sourceRange": [
+            0.18833333333333332,
+            0.9949999999999992
+          ],
+          "duration": 0.8066666666666659,
+          "frames": 49,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 2.377507982698329,
+          "rootSpeed": 2.947323945493799,
+          "maxAirborne": 0.07906258772915686,
+          "supportForeAftResidualMean": 0.0031606379001355802,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "joss",
+          "rig": "R15 articulated",
+          "motion": "Jump",
+          "source": "CMU Graphics Lab 16_01; Bruce Hahne BVH conversion",
+          "sourceTrial": "16_01",
+          "sourceRange": [
+            0.35,
+            2.15
+          ],
+          "duration": 1.7999999999999998,
+          "frames": 109,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0.22533768257293532,
+          "supportForeAftResidualMean": 0.01125784784378647,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "joss",
+          "rig": "R15 articulated",
+          "motion": "Dance",
+          "source": "CMU Graphics Lab 143_35; Bruce Hahne BVH conversion",
+          "sourceTrial": "143_35",
+          "sourceRange": [
+            0.3,
+            4.7
+          ],
+          "duration": 4.4,
+          "frames": 265,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.011327109835698833,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        },
+        {
+          "id": "joss",
+          "rig": "R15 articulated",
+          "motion": "Talk",
+          "source": "CMU Graphics Lab 18_08; Bruce Hahne BVH conversion",
+          "sourceTrial": "18_08",
+          "sourceRange": [
+            9.7,
+            13.85
+          ],
+          "duration": 4.15,
+          "frames": 250,
+          "sourceFPS": 120,
+          "bakedFPS": 60,
+          "rootTravel": 0,
+          "rootSpeed": 0,
+          "maxAirborne": 0,
+          "supportForeAftResidualMean": 0.008676487328040437,
+          "groundCorrection": "Shoe floor alignment with source-captured airborne intervals; support-based travel for run",
+          "animatedJoints": [
+            "Torso",
+            "Head",
+            "LeftArm",
+            "LeftElbow",
+            "LeftHand",
+            "LeftLeg",
+            "LeftKnee",
+            "LeftFoot",
+            "RightArm",
+            "RightElbow",
+            "RightHand",
+            "RightLeg",
+            "RightKnee",
+            "RightFoot"
+          ]
+        }
+      ]
+    }
+  ]
+}
