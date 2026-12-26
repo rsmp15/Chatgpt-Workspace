@@ -1,0 +1,3 @@
+# GenOffice — contributor context
+
+Ritesh has open-source contributions, not verified core-maintainer status. Premium dark UI/icon proposal was not merged; earlier closed PRs #2591/#2658 do not establish inclusion in upstream. Prior merged contributions were verified, including Trash/recycle bin (#2597), Settings redesign (#2650), sign-out confirmation (#2690), skill detail (#2736) and responsive Home tiles (#2638). Verify current source and upstream issue requirements before changes. Do not claim eligibility for OpenAI or Claude open-source maintainer programs from contributions alone. No new PR authorized by this continuity backup.
