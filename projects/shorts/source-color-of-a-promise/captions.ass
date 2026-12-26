@@ -1,0 +1,150 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Arial,48,&H00FFFFFF,&H0000CCFF,&H0010161B,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,55,55,220,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.18,0:00:00.85,Main,,0,0,0,,TODAY, A FLOCK
+Dialogue: 0,0:00:00.85,0:00:01.57,Main,,0,0,0,,OF {\c&H43D8FF&}PAPER{\c&HFFFFFF&} BIRDS
+Dialogue: 0,0:00:01.57,0:00:02.44,Main,,0,0,0,,BLOCKED OUR ENTIRE
+Dialogue: 0,0:00:02.44,0:00:03.59,Main,,0,0,0,,BRIDGE EVERY SINGLE
+Dialogue: 0,0:00:03.59,0:00:04.42,Main,,0,0,0,,ONE WAS MINE
+Dialogue: 0,0:00:04.61,0:00:05.17,Main,,0,0,0,,IN THIS TOWN,
+Dialogue: 0,0:00:05.17,0:00:06.22,Main,,0,0,0,,WHENEVER YOU MAKE
+Dialogue: 0,0:00:06.22,0:00:06.87,Main,,0,0,0,,A {\c&H43D8FF&}PROMISE{\c&HFFFFFF&}, A
+Dialogue: 0,0:00:06.87,0:00:07.86,Main,,0,0,0,,TINY {\c&H43D8FF&}PAPER{\c&HFFFFFF&} {\c&H43D8FF&}BIRD{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.86,0:00:08.56,Main,,0,0,0,,APPEARS IT FLIES
+Dialogue: 0,0:00:08.56,0:00:09.42,Main,,0,0,0,,AWAY ONLY WHEN
+Dialogue: 0,0:00:09.42,0:00:09.83,Main,,0,0,0,,YOU KEEP YOUR
+Dialogue: 0,0:00:09.83,0:00:10.09,Main,,0,0,0,,WORD
+Dialogue: 0,0:00:10.27,0:00:11.19,Main,,0,0,0,,I PROMISED MY
+Dialogue: 0,0:00:11.19,0:00:11.85,Main,,0,0,0,,FRIEND I WOULD
+Dialogue: 0,0:00:11.85,0:00:12.84,Main,,0,0,0,,RETURN HIS LIBRARY
+Dialogue: 0,0:00:12.84,0:00:13.54,Main,,0,0,0,,{\c&H43D8FF&}BOOK{\c&HFFFFFF&} A GREEN
+Dialogue: 0,0:00:13.54,0:00:14.43,Main,,0,0,0,,{\c&H43D8FF&}BIRD{\c&HFFFFFF&} LANDED ON
+Dialogue: 0,0:00:14.43,0:00:15.32,Main,,0,0,0,,MY SHOULDER EASY
+Dialogue: 0,0:00:15.50,0:00:16.24,Main,,0,0,0,,THEN A GARDENER
+Dialogue: 0,0:00:16.24,0:00:16.89,Main,,0,0,0,,ASKED ME TO
+Dialogue: 0,0:00:16.89,0:00:17.82,Main,,0,0,0,,WATER HER FLOWERS
+Dialogue: 0,0:00:17.82,0:00:18.32,Main,,0,0,0,,I SAID YES
+Dialogue: 0,0:00:18.32,0:00:19.12,Main,,0,0,0,,A LITTLE BLUE
+Dialogue: 0,0:00:19.12,0:00:19.76,Main,,0,0,0,,{\c&H43D8FF&}BIRD{\c&HFFFFFF&} JOINED THE
+Dialogue: 0,0:00:19.76,0:00:20.32,Main,,0,0,0,,GREEN ONE
+Dialogue: 0,0:00:20.50,0:00:21.02,Main,,0,0,0,,THEN THE KITE
+Dialogue: 0,0:00:21.02,0:00:22.32,Main,,0,0,0,,FESTIVAL NEEDED HELPERS
+Dialogue: 0,0:00:22.32,0:00:23.05,Main,,0,0,0,,I PROMISED TO
+Dialogue: 0,0:00:23.05,0:00:23.90,Main,,0,0,0,,BRING EVERY KITE
+Dialogue: 0,0:00:23.90,0:00:24.35,Main,,0,0,0,,TO THE HILL
+Dialogue: 0,0:00:24.35,0:00:25.07,Main,,0,0,0,,BEFORE SUNSET
+Dialogue: 0,0:00:25.25,0:00:25.83,Main,,0,0,0,,A RED {\c&H43D8FF&}BIRD{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.83,0:00:26.87,Main,,0,0,0,,APPEARED, THEN ANOTHER
+Dialogue: 0,0:00:26.87,0:00:28.39,Main,,0,0,0,,EVERYONE NEEDED SOMETHING
+Dialogue: 0,0:00:28.39,0:00:29.14,Main,,0,0,0,,SOON MY {\c&H43D8FF&}PAPER{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.14,0:00:29.91,Main,,0,0,0,,BIRDS COVERED BOTH
+Dialogue: 0,0:00:29.91,0:00:30.50,Main,,0,0,0,,OF MY ARMS
+Dialogue: 0,0:00:30.68,0:00:31.31,Main,,0,0,0,,I TUCKED THE
+Dialogue: 0,0:00:31.31,0:00:32.34,Main,,0,0,0,,LIBRARY {\c&H43D8FF&}BOOK{\c&HFFFFFF&} UNDER
+Dialogue: 0,0:00:32.34,0:00:32.83,Main,,0,0,0,,MY ARM, PICKED
+Dialogue: 0,0:00:32.83,0:00:33.78,Main,,0,0,0,,UP THE WATERING
+Dialogue: 0,0:00:33.78,0:00:34.59,Main,,0,0,0,,CAN, AND SOMEHOW
+Dialogue: 0,0:00:34.59,0:00:35.26,Main,,0,0,0,,CARRIED THREE {\c&H43D8FF&}KITES{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.26,0:00:35.52,Main,,0,0,0,,TOO
+Dialogue: 0,0:00:35.70,0:00:36.26,Main,,0,0,0,,BUT RIGHT IN
+Dialogue: 0,0:00:36.26,0:00:37.07,Main,,0,0,0,,THE MIDDLE OF
+Dialogue: 0,0:00:37.07,0:00:37.63,Main,,0,0,0,,THE BRIDGE, I
+Dialogue: 0,0:00:37.63,0:00:38.52,Main,,0,0,0,,STUMBLED THE {\c&H43D8FF&}BOOK{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.52,0:00:39.03,Main,,0,0,0,,SLID OUT THE
+Dialogue: 0,0:00:39.03,0:00:39.79,Main,,0,0,0,,{\c&H43D8FF&}KITES{\c&HFFFFFF&} FLEW OFF
+Dialogue: 0,0:00:39.79,0:00:40.78,Main,,0,0,0,,THE BIRDS MULTIPLIED
+Dialogue: 0,0:00:40.96,0:00:41.42,Main,,0,0,0,,THE FLOCK WAS
+Dialogue: 0,0:00:41.42,0:00:42.14,Main,,0,0,0,,SO BIG THAT
+Dialogue: 0,0:00:42.14,0:00:42.85,Main,,0,0,0,,NOBODY COULD CROSS
+Dialogue: 0,0:00:42.85,0:00:43.62,Main,,0,0,0,,THE BRIDGE A
+Dialogue: 0,0:00:43.62,0:00:44.45,Main,,0,0,0,,LITTLE GIRL WAS
+Dialogue: 0,0:00:44.45,0:00:44.95,Main,,0,0,0,,TRYING TO GET
+Dialogue: 0,0:00:44.95,0:00:45.78,Main,,0,0,0,,TO THE FESTIVAL
+Dialogue: 0,0:00:45.96,0:00:46.48,Main,,0,0,0,,I WAVED AT
+Dialogue: 0,0:00:46.48,0:00:47.41,Main,,0,0,0,,THE BIRDS, CHASED
+Dialogue: 0,0:00:47.41,0:00:47.96,Main,,0,0,0,,THEM ACROSS THE
+Dialogue: 0,0:00:47.96,0:00:48.72,Main,,0,0,0,,BRIDGE, AND TRIED
+Dialogue: 0,0:00:48.72,0:00:49.30,Main,,0,0,0,,TO STUFF THEM
+Dialogue: 0,0:00:49.30,0:00:50.32,Main,,0,0,0,,INTO MY DELIVERY
+Dialogue: 0,0:00:50.32,0:00:50.57,Main,,0,0,0,,BAG
+Dialogue: 0,0:00:50.75,0:00:51.33,Main,,0,0,0,,THEY KEPT COMING
+Dialogue: 0,0:00:51.33,0:00:51.83,Main,,0,0,0,,BACK I HAD
+Dialogue: 0,0:00:51.83,0:00:52.84,Main,,0,0,0,,PROMISED TOO MANY
+Dialogue: 0,0:00:52.84,0:00:53.14,Main,,0,0,0,,THINGS, AND I
+Dialogue: 0,0:00:53.14,0:00:53.95,Main,,0,0,0,,HADN'T FINISHED A
+Dialogue: 0,0:00:53.95,0:00:54.61,Main,,0,0,0,,SINGLE ONE
+Dialogue: 0,0:00:54.79,0:00:55.45,Main,,0,0,0,,MY FRIEND PICKED
+Dialogue: 0,0:00:55.45,0:00:56.21,Main,,0,0,0,,UP THE FALLEN
+Dialogue: 0,0:00:56.21,0:00:56.80,Main,,0,0,0,,{\c&H43D8FF&}BOOK{\c&HFFFFFF&} INSTEAD OF
+Dialogue: 0,0:00:56.80,0:00:58.13,Main,,0,0,0,,PROMISING SOMETHING ELSE,
+Dialogue: 0,0:00:58.13,0:00:58.58,Main,,0,0,0,,I WENT WITH
+Dialogue: 0,0:00:58.58,0:00:58.97,Main,,0,0,0,,HIM TO THE
+Dialogue: 0,0:00:58.97,0:00:59.55,Main,,0,0,0,,LIBRARY
+Dialogue: 0,0:00:59.73,0:01:00.33,Main,,0,0,0,,I PLACED THE
+Dialogue: 0,0:01:00.33,0:01:00.95,Main,,0,0,0,,{\c&H43D8FF&}BOOK{\c&HFFFFFF&} ON THE
+Dialogue: 0,0:01:00.95,0:01:01.76,Main,,0,0,0,,RETURN COUNTER THE
+Dialogue: 0,0:01:01.76,0:01:02.89,Main,,0,0,0,,GREEN {\c&H43D8FF&}BIRD{\c&HFFFFFF&} UNFOLDED,
+Dialogue: 0,0:01:02.89,0:01:03.64,Main,,0,0,0,,TURNED INTO A
+Dialogue: 0,0:01:03.64,0:01:04.28,Main,,0,0,0,,LEAF, AND FLOATED
+Dialogue: 0,0:01:04.28,0:01:04.86,Main,,0,0,0,,OUT OF THE
+Dialogue: 0,0:01:04.86,0:01:05.27,Main,,0,0,0,,WINDOW
+Dialogue: 0,0:01:05.45,0:01:06.00,Main,,0,0,0,,WE TOOK THE
+Dialogue: 0,0:01:06.00,0:01:06.92,Main,,0,0,0,,WATERING CAN TO
+Dialogue: 0,0:01:06.92,0:01:07.49,Main,,0,0,0,,THE GARDEN AS
+Dialogue: 0,0:01:07.49,0:01:08.28,Main,,0,0,0,,THE FLOWERS STOOD
+Dialogue: 0,0:01:08.28,0:01:08.96,Main,,0,0,0,,UP AGAIN, THE
+Dialogue: 0,0:01:08.96,0:01:09.62,Main,,0,0,0,,BLUE {\c&H43D8FF&}BIRD{\c&HFFFFFF&} FOLDED
+Dialogue: 0,0:01:09.62,0:01:10.51,Main,,0,0,0,,ITSELF INTO A
+Dialogue: 0,0:01:10.51,0:01:11.28,Main,,0,0,0,,LITTLE RAINDROP
+Dialogue: 0,0:01:11.46,0:01:12.12,Main,,0,0,0,,THEN MY FRIEND
+Dialogue: 0,0:01:12.12,0:01:12.99,Main,,0,0,0,,HELPED ME UNTANGLE
+Dialogue: 0,0:01:12.99,0:01:13.64,Main,,0,0,0,,THE {\c&H43D8FF&}KITES{\c&HFFFFFF&} WE
+Dialogue: 0,0:01:13.64,0:01:14.44,Main,,0,0,0,,CARRIED THE LAST
+Dialogue: 0,0:01:14.44,0:01:15.14,Main,,0,0,0,,ONE ONTO THE
+Dialogue: 0,0:01:15.14,0:01:15.68,Main,,0,0,0,,HILL JUST AS
+Dialogue: 0,0:01:15.68,0:01:16.24,Main,,0,0,0,,THE SUN WENT
+Dialogue: 0,0:01:16.24,0:01:16.49,Main,,0,0,0,,DOWN
+Dialogue: 0,0:01:16.67,0:01:17.24,Main,,0,0,0,,THE RED BIRDS
+Dialogue: 0,0:01:17.24,0:01:18.23,Main,,0,0,0,,OPENED THEIR WINGS,
+Dialogue: 0,0:01:18.23,0:01:19.17,Main,,0,0,0,,TURNED INTO RIBBONS,
+Dialogue: 0,0:01:19.17,0:01:19.96,Main,,0,0,0,,AND FLEW BETWEEN
+Dialogue: 0,0:01:19.96,0:01:20.64,Main,,0,0,0,,THE REAL {\c&H43D8FF&}KITES{\c&HFFFFFF&}
+Dialogue: 0,0:01:20.82,0:01:21.53,Main,,0,0,0,,BUT ONE YELLOW
+Dialogue: 0,0:01:21.53,0:01:22.13,Main,,0,0,0,,{\c&H43D8FF&}BIRD{\c&HFFFFFF&} WAS STILL
+Dialogue: 0,0:01:22.13,0:01:22.81,Main,,0,0,0,,SITTING ON MY
+Dialogue: 0,0:01:22.81,0:01:23.80,Main,,0,0,0,,SHOULDER THE LITTLE
+Dialogue: 0,0:01:23.80,0:01:24.53,Main,,0,0,0,,GIRL WANTED ME
+Dialogue: 0,0:01:24.53,0:01:24.95,Main,,0,0,0,,TO BUILD HER
+Dialogue: 0,0:01:24.95,0:01:25.60,Main,,0,0,0,,A KITE TOO
+Dialogue: 0,0:01:25.78,0:01:26.35,Main,,0,0,0,,I TOLD HER
+Dialogue: 0,0:01:26.35,0:01:26.89,Main,,0,0,0,,THAT I COULDN'T
+Dialogue: 0,0:01:26.89,0:01:27.75,Main,,0,0,0,,FINISH ONE TONIGHT
+Dialogue: 0,0:01:27.75,0:01:28.30,Main,,0,0,0,,I COULD HELP
+Dialogue: 0,0:01:28.30,0:01:29.36,Main,,0,0,0,,{\c&H43D8FF&}TOMORROW{\c&HFFFFFF&}, AFTER MY
+Dialogue: 0,0:01:29.36,0:01:30.32,Main,,0,0,0,,DELIVERY SHE SMILED
+Dialogue: 0,0:01:30.32,0:01:31.09,Main,,0,0,0,,AND GAVE ME
+Dialogue: 0,0:01:31.09,0:01:31.73,Main,,0,0,0,,A LITTLE FOLDED
+Dialogue: 0,0:01:31.73,0:01:31.99,Main,,0,0,0,,STAR
+Dialogue: 0,0:01:32.17,0:01:32.83,Main,,0,0,0,,THE YELLOW {\c&H43D8FF&}BIRD{\c&HFFFFFF&}
+Dialogue: 0,0:01:32.83,0:01:34.02,Main,,0,0,0,,FOLDED ITSELF INTO
+Dialogue: 0,0:01:34.02,0:01:34.84,Main,,0,0,0,,A TINY CALENDAR,
+Dialogue: 0,0:01:34.84,0:01:35.58,Main,,0,0,0,,AND LANDED RIGHT
+Dialogue: 0,0:01:35.58,0:01:36.59,Main,,0,0,0,,BESIDE THE STAR,
+Dialogue: 0,0:01:36.59,0:01:37.07,Main,,0,0,0,,ON MY BAG
+Dialogue: 0,0:01:37.25,0:01:37.89,Main,,0,0,0,,THAT WAS THE
+Dialogue: 0,0:01:37.89,0:01:38.60,Main,,0,0,0,,FIRST {\c&H43D8FF&}PROMISE{\c&HFFFFFF&} THAT
+Dialogue: 0,0:01:38.60,0:01:39.39,Main,,0,0,0,,DIDN'T FLY AWAY
+Dialogue: 0,0:01:39.39,0:01:40.20,Main,,0,0,0,,IT STAYED THERE
+Dialogue: 0,0:01:40.20,0:01:40.92,Main,,0,0,0,,TO REMIND ME,
+Dialogue: 0,0:01:40.92,0:01:41.84,Main,,0,0,0,,AND {\c&H43D8FF&}TOMORROW{\c&HFFFFFF&}, THE
+Dialogue: 0,0:01:41.84,0:01:42.26,Main,,0,0,0,,TWO OF US
+Dialogue: 0,0:01:42.26,0:01:43.12,Main,,0,0,0,,FINALLY BUILT THAT
+Dialogue: 0,0:01:43.12,0:01:43.48,Main,,0,0,0,,KITE

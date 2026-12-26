@@ -1,0 +1,826 @@
+{
+  "voice": "am_adam",
+  "duration": 104.1,
+  "words": 397,
+  "lines": [
+    {
+      "key": "hook",
+      "text": "Today, a flock of paper birds blocked our entire bridge. Every single one was mine.",
+      "start": 0.18,
+      "end": 4.4253
+    },
+    {
+      "key": "rule",
+      "text": "In this town, whenever you make a promise, a tiny paper bird appears. It flies away only when you keep your word.",
+      "start": 4.6053,
+      "end": 10.088
+    },
+    {
+      "key": "first",
+      "text": "I promised my friend I would return his library book. A green bird landed on my shoulder. Easy.",
+      "start": 10.268,
+      "end": 15.324
+    },
+    {
+      "key": "second",
+      "text": "Then a gardener asked me to water her flowers. I said yes. A little blue bird joined the green one.",
+      "start": 15.504,
+      "end": 20.3253
+    },
+    {
+      "key": "third",
+      "text": "Then the kite festival needed helpers. I promised to bring every kite to the hill before sunset.",
+      "start": 20.5053,
+      "end": 25.0707
+    },
+    {
+      "key": "stack",
+      "text": "A red bird appeared, then another. Everyone needed something. Soon my paper birds covered both of my arms.",
+      "start": 25.2507,
+      "end": 30.4987
+    },
+    {
+      "key": "trouble",
+      "text": "I tucked the library book under my arm, picked up the watering can, and somehow carried three kites too.",
+      "start": 30.6787,
+      "end": 35.5213
+    },
+    {
+      "key": "fall",
+      "text": "But right in the middle of the bridge, I stumbled. The book slid out. The kites flew off. The birds multiplied.",
+      "start": 35.7013,
+      "end": 40.7787
+    },
+    {
+      "key": "block",
+      "text": "The flock was so big that nobody could cross the bridge. A little girl was trying to get to the festival.",
+      "start": 40.9587,
+      "end": 45.78
+    },
+    {
+      "key": "run",
+      "text": "I waved at the birds, chased them across the bridge, and tried to stuff them into my delivery bag.",
+      "start": 45.96,
+      "end": 50.568
+    },
+    {
+      "key": "fail",
+      "text": "They kept coming back. I had promised too many things, and I hadn't finished a single one.",
+      "start": 50.748,
+      "end": 54.6093
+    },
+    {
+      "key": "choice",
+      "text": "My friend picked up the fallen book. Instead of promising something else, I went with him to the library.",
+      "start": 54.7893,
+      "end": 59.5467
+    },
+    {
+      "key": "book",
+      "text": "I placed the book on the return counter. The green bird unfolded, turned into a leaf, and floated out of the window.",
+      "start": 59.7267,
+      "end": 65.2733
+    },
+    {
+      "key": "flower",
+      "text": "We took the watering can to the garden. As the flowers stood up again, the blue bird folded itself into a little raindrop.",
+      "start": 65.4533,
+      "end": 71.2773
+    },
+    {
+      "key": "kites",
+      "text": "Then my friend helped me untangle the kites. We carried the last one onto the hill just as the sun went down.",
+      "start": 71.4573,
+      "end": 76.492
+    },
+    {
+      "key": "fly",
+      "text": "The red birds opened their wings, turned into ribbons, and flew between the real kites.",
+      "start": 76.672,
+      "end": 80.64
+    },
+    {
+      "key": "last",
+      "text": "But one yellow bird was still sitting on my shoulder. The little girl wanted me to build her a kite too.",
+      "start": 80.82,
+      "end": 85.5987
+    },
+    {
+      "key": "honest",
+      "text": "I told her that I couldn't finish one tonight. I could help tomorrow, after my delivery. She smiled and gave me a little folded star.",
+      "start": 85.7787,
+      "end": 91.9867
+    },
+    {
+      "key": "calendar",
+      "text": "The yellow bird folded itself into a tiny calendar, and landed right beside the star, on my bag.",
+      "start": 92.1667,
+      "end": 97.0733
+    },
+    {
+      "key": "end",
+      "text": "That was the first promise that didn't fly away. It stayed there to remind me, and tomorrow, the two of us finally built that kite.",
+      "start": 97.2533,
+      "end": 103.4827
+    }
+  ],
+  "phrase_captions": [
+    {
+      "start": 0.18,
+      "end": 0.851,
+      "text": "Today, a flock"
+    },
+    {
+      "start": 0.851,
+      "end": 1.574,
+      "text": "of paper birds"
+    },
+    {
+      "start": 1.574,
+      "end": 2.435,
+      "text": "blocked our entire"
+    },
+    {
+      "start": 2.435,
+      "end": 3.593,
+      "text": "bridge. Every single"
+    },
+    {
+      "start": 3.593,
+      "end": 4.425,
+      "text": "one was mine."
+    },
+    {
+      "start": 4.605,
+      "end": 5.166,
+      "text": "In this town,"
+    },
+    {
+      "start": 5.166,
+      "end": 6.217,
+      "text": "whenever you make"
+    },
+    {
+      "start": 6.217,
+      "end": 6.871,
+      "text": "a promise, a"
+    },
+    {
+      "start": 6.871,
+      "end": 7.861,
+      "text": "tiny paper bird"
+    },
+    {
+      "start": 7.861,
+      "end": 8.556,
+      "text": "appears. It flies"
+    },
+    {
+      "start": 8.556,
+      "end": 9.422,
+      "text": "away only when"
+    },
+    {
+      "start": 9.422,
+      "end": 9.83,
+      "text": "you keep your"
+    },
+    {
+      "start": 9.83,
+      "end": 10.088,
+      "text": "word."
+    },
+    {
+      "start": 10.268,
+      "end": 11.188,
+      "text": "I promised my"
+    },
+    {
+      "start": 11.188,
+      "end": 11.85,
+      "text": "friend I would"
+    },
+    {
+      "start": 11.85,
+      "end": 12.836,
+      "text": "return his library"
+    },
+    {
+      "start": 12.836,
+      "end": 13.54,
+      "text": "book. A green"
+    },
+    {
+      "start": 13.54,
+      "end": 14.426,
+      "text": "bird landed on"
+    },
+    {
+      "start": 14.426,
+      "end": 15.324,
+      "text": "my shoulder. Easy."
+    },
+    {
+      "start": 15.504,
+      "end": 16.244,
+      "text": "Then a gardener"
+    },
+    {
+      "start": 16.244,
+      "end": 16.893,
+      "text": "asked me to"
+    },
+    {
+      "start": 16.893,
+      "end": 17.818,
+      "text": "water her flowers."
+    },
+    {
+      "start": 17.818,
+      "end": 18.318,
+      "text": "I said yes."
+    },
+    {
+      "start": 18.318,
+      "end": 19.119,
+      "text": "A little blue"
+    },
+    {
+      "start": 19.119,
+      "end": 19.762,
+      "text": "bird joined the"
+    },
+    {
+      "start": 19.762,
+      "end": 20.325,
+      "text": "green one."
+    },
+    {
+      "start": 20.505,
+      "end": 21.019,
+      "text": "Then the kite"
+    },
+    {
+      "start": 21.019,
+      "end": 22.325,
+      "text": "festival needed helpers."
+    },
+    {
+      "start": 22.325,
+      "end": 23.052,
+      "text": "I promised to"
+    },
+    {
+      "start": 23.052,
+      "end": 23.899,
+      "text": "bring every kite"
+    },
+    {
+      "start": 23.899,
+      "end": 24.347,
+      "text": "to the hill"
+    },
+    {
+      "start": 24.347,
+      "end": 25.071,
+      "text": "before sunset."
+    },
+    {
+      "start": 25.251,
+      "end": 25.829,
+      "text": "A red bird"
+    },
+    {
+      "start": 25.829,
+      "end": 26.872,
+      "text": "appeared, then another."
+    },
+    {
+      "start": 26.872,
+      "end": 28.39,
+      "text": "Everyone needed something."
+    },
+    {
+      "start": 28.39,
+      "end": 29.144,
+      "text": "Soon my paper"
+    },
+    {
+      "start": 29.144,
+      "end": 29.909,
+      "text": "birds covered both"
+    },
+    {
+      "start": 29.909,
+      "end": 30.499,
+      "text": "of my arms."
+    },
+    {
+      "start": 30.679,
+      "end": 31.31,
+      "text": "I tucked the"
+    },
+    {
+      "start": 31.31,
+      "end": 32.344,
+      "text": "library book under"
+    },
+    {
+      "start": 32.344,
+      "end": 32.83,
+      "text": "my arm, picked"
+    },
+    {
+      "start": 32.83,
+      "end": 33.785,
+      "text": "up the watering"
+    },
+    {
+      "start": 33.785,
+      "end": 34.587,
+      "text": "can, and somehow"
+    },
+    {
+      "start": 34.587,
+      "end": 35.255,
+      "text": "carried three kites"
+    },
+    {
+      "start": 35.255,
+      "end": 35.521,
+      "text": "too."
+    },
+    {
+      "start": 35.701,
+      "end": 36.26,
+      "text": "But right in"
+    },
+    {
+      "start": 36.26,
+      "end": 37.066,
+      "text": "the middle of"
+    },
+    {
+      "start": 37.066,
+      "end": 37.632,
+      "text": "the bridge, I"
+    },
+    {
+      "start": 37.632,
+      "end": 38.523,
+      "text": "stumbled. The book"
+    },
+    {
+      "start": 38.523,
+      "end": 39.03,
+      "text": "slid out. The"
+    },
+    {
+      "start": 39.03,
+      "end": 39.786,
+      "text": "kites flew off."
+    },
+    {
+      "start": 39.786,
+      "end": 40.779,
+      "text": "The birds multiplied."
+    },
+    {
+      "start": 40.959,
+      "end": 41.42,
+      "text": "The flock was"
+    },
+    {
+      "start": 41.42,
+      "end": 42.14,
+      "text": "so big that"
+    },
+    {
+      "start": 42.14,
+      "end": 42.846,
+      "text": "nobody could cross"
+    },
+    {
+      "start": 42.846,
+      "end": 43.618,
+      "text": "the bridge. A"
+    },
+    {
+      "start": 43.618,
+      "end": 44.447,
+      "text": "little girl was"
+    },
+    {
+      "start": 44.447,
+      "end": 44.948,
+      "text": "trying to get"
+    },
+    {
+      "start": 44.948,
+      "end": 45.78,
+      "text": "to the festival."
+    },
+    {
+      "start": 45.96,
+      "end": 46.481,
+      "text": "I waved at"
+    },
+    {
+      "start": 46.481,
+      "end": 47.406,
+      "text": "the birds, chased"
+    },
+    {
+      "start": 47.406,
+      "end": 47.963,
+      "text": "them across the"
+    },
+    {
+      "start": 47.963,
+      "end": 48.72,
+      "text": "bridge, and tried"
+    },
+    {
+      "start": 48.72,
+      "end": 49.302,
+      "text": "to stuff them"
+    },
+    {
+      "start": 49.302,
+      "end": 50.317,
+      "text": "into my delivery"
+    },
+    {
+      "start": 50.317,
+      "end": 50.568,
+      "text": "bag."
+    },
+    {
+      "start": 50.748,
+      "end": 51.333,
+      "text": "They kept coming"
+    },
+    {
+      "start": 51.333,
+      "end": 51.834,
+      "text": "back. I had"
+    },
+    {
+      "start": 51.834,
+      "end": 52.841,
+      "text": "promised too many"
+    },
+    {
+      "start": 52.841,
+      "end": 53.143,
+      "text": "things, and I"
+    },
+    {
+      "start": 53.143,
+      "end": 53.954,
+      "text": "hadn't finished a"
+    },
+    {
+      "start": 53.954,
+      "end": 54.609,
+      "text": "single one."
+    },
+    {
+      "start": 54.789,
+      "end": 55.448,
+      "text": "My friend picked"
+    },
+    {
+      "start": 55.448,
+      "end": 56.209,
+      "text": "up the fallen"
+    },
+    {
+      "start": 56.209,
+      "end": 56.8,
+      "text": "book. Instead of"
+    },
+    {
+      "start": 56.8,
+      "end": 58.133,
+      "text": "promising something else,"
+    },
+    {
+      "start": 58.133,
+      "end": 58.577,
+      "text": "I went with"
+    },
+    {
+      "start": 58.577,
+      "end": 58.97,
+      "text": "him to the"
+    },
+    {
+      "start": 58.97,
+      "end": 59.547,
+      "text": "library."
+    },
+    {
+      "start": 59.727,
+      "end": 60.329,
+      "text": "I placed the"
+    },
+    {
+      "start": 60.329,
+      "end": 60.946,
+      "text": "book on the"
+    },
+    {
+      "start": 60.946,
+      "end": 61.761,
+      "text": "return counter. The"
+    },
+    {
+      "start": 61.761,
+      "end": 62.892,
+      "text": "green bird unfolded,"
+    },
+    {
+      "start": 62.892,
+      "end": 63.643,
+      "text": "turned into a"
+    },
+    {
+      "start": 63.643,
+      "end": 64.284,
+      "text": "leaf, and floated"
+    },
+    {
+      "start": 64.284,
+      "end": 64.861,
+      "text": "out of the"
+    },
+    {
+      "start": 64.861,
+      "end": 65.273,
+      "text": "window."
+    },
+    {
+      "start": 65.453,
+      "end": 66.001,
+      "text": "We took the"
+    },
+    {
+      "start": 66.001,
+      "end": 66.92,
+      "text": "watering can to"
+    },
+    {
+      "start": 66.92,
+      "end": 67.492,
+      "text": "the garden. As"
+    },
+    {
+      "start": 67.492,
+      "end": 68.282,
+      "text": "the flowers stood"
+    },
+    {
+      "start": 68.282,
+      "end": 68.957,
+      "text": "up again, the"
+    },
+    {
+      "start": 68.957,
+      "end": 69.622,
+      "text": "blue bird folded"
+    },
+    {
+      "start": 69.622,
+      "end": 70.508,
+      "text": "itself into a"
+    },
+    {
+      "start": 70.508,
+      "end": 71.277,
+      "text": "little raindrop."
+    },
+    {
+      "start": 71.457,
+      "end": 72.117,
+      "text": "Then my friend"
+    },
+    {
+      "start": 72.117,
+      "end": 72.991,
+      "text": "helped me untangle"
+    },
+    {
+      "start": 72.991,
+      "end": 73.643,
+      "text": "the kites. We"
+    },
+    {
+      "start": 73.643,
+      "end": 74.44,
+      "text": "carried the last"
+    },
+    {
+      "start": 74.44,
+      "end": 75.14,
+      "text": "one onto the"
+    },
+    {
+      "start": 75.14,
+      "end": 75.675,
+      "text": "hill just as"
+    },
+    {
+      "start": 75.675,
+      "end": 76.235,
+      "text": "the sun went"
+    },
+    {
+      "start": 76.235,
+      "end": 76.492,
+      "text": "down."
+    },
+    {
+      "start": 76.672,
+      "end": 77.238,
+      "text": "The red birds"
+    },
+    {
+      "start": 77.238,
+      "end": 78.231,
+      "text": "opened their wings,"
+    },
+    {
+      "start": 78.231,
+      "end": 79.174,
+      "text": "turned into ribbons,"
+    },
+    {
+      "start": 79.174,
+      "end": 79.955,
+      "text": "and flew between"
+    },
+    {
+      "start": 79.955,
+      "end": 80.64,
+      "text": "the real kites."
+    },
+    {
+      "start": 80.82,
+      "end": 81.525,
+      "text": "But one yellow"
+    },
+    {
+      "start": 81.525,
+      "end": 82.133,
+      "text": "bird was still"
+    },
+    {
+      "start": 82.133,
+      "end": 82.812,
+      "text": "sitting on my"
+    },
+    {
+      "start": 82.812,
+      "end": 83.797,
+      "text": "shoulder. The little"
+    },
+    {
+      "start": 83.797,
+      "end": 84.528,
+      "text": "girl wanted me"
+    },
+    {
+      "start": 84.528,
+      "end": 84.948,
+      "text": "to build her"
+    },
+    {
+      "start": 84.948,
+      "end": 85.599,
+      "text": "a kite too."
+    },
+    {
+      "start": 85.779,
+      "end": 86.351,
+      "text": "I told her"
+    },
+    {
+      "start": 86.351,
+      "end": 86.886,
+      "text": "that I couldn't"
+    },
+    {
+      "start": 86.886,
+      "end": 87.754,
+      "text": "finish one tonight."
+    },
+    {
+      "start": 87.754,
+      "end": 88.302,
+      "text": "I could help"
+    },
+    {
+      "start": 88.302,
+      "end": 89.36,
+      "text": "tomorrow, after my"
+    },
+    {
+      "start": 89.36,
+      "end": 90.315,
+      "text": "delivery. She smiled"
+    },
+    {
+      "start": 90.315,
+      "end": 91.086,
+      "text": "and gave me"
+    },
+    {
+      "start": 91.086,
+      "end": 91.726,
+      "text": "a little folded"
+    },
+    {
+      "start": 91.726,
+      "end": 91.987,
+      "text": "star."
+    },
+    {
+      "start": 92.167,
+      "end": 92.832,
+      "text": "The yellow bird"
+    },
+    {
+      "start": 92.832,
+      "end": 94.024,
+      "text": "folded itself into"
+    },
+    {
+      "start": 94.024,
+      "end": 94.835,
+      "text": "a tiny calendar,"
+    },
+    {
+      "start": 94.835,
+      "end": 95.581,
+      "text": "and landed right"
+    },
+    {
+      "start": 95.581,
+      "end": 96.587,
+      "text": "beside the star,"
+    },
+    {
+      "start": 96.587,
+      "end": 97.073,
+      "text": "on my bag."
+    },
+    {
+      "start": 97.253,
+      "end": 97.893,
+      "text": "That was the"
+    },
+    {
+      "start": 97.893,
+      "end": 98.603,
+      "text": "first promise that"
+    },
+    {
+      "start": 98.603,
+      "end": 99.392,
+      "text": "didn't fly away."
+    },
+    {
+      "start": 99.392,
+      "end": 100.201,
+      "text": "It stayed there"
+    },
+    {
+      "start": 100.201,
+      "end": 100.916,
+      "text": "to remind me,"
+    },
+    {
+      "start": 100.916,
+      "end": 101.837,
+      "text": "and tomorrow, the"
+    },
+    {
+      "start": 101.837,
+      "end": 102.263,
+      "text": "two of us"
+    },
+    {
+      "start": 102.263,
+      "end": 103.117,
+      "text": "finally built that"
+    },
+    {
+      "start": 103.117,
+      "end": 103.483,
+      "text": "kite."
+    }
+  ],
+  "caption_precision": "estimated phrase alignment snapped to speech energy; line boundaries measured directly",
+  "narration_is_voiceover": true
+}

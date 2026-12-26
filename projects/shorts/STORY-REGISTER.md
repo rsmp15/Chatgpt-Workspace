@@ -6,3 +6,5 @@ The current candidate V5 is the production baseline; older code and quality repo
 Episode 02 Pocket-Sized Weather — complete and delivered (110.37s, 60 angles, upgraded navy uniform). Episode 03 The Borrowed Minute — in production; premise and next steps in source-pocket-sized-weather/NEXT-EPISODE-PITCH.md. Preserve all completed work and continue separate folders.
 
 Episode 03 The Borrowed Minute — complete and delivered (111.67s, 60 shots, original bakery and clock sets). Episode 04 The Color of a Promise — in progress, pitch and production resume guide in source-borrowed-minute/. No finished claim yet.
+
+Episode 04 The Color of a Promise — complete and delivered (104.10s, 60 angles, new canal/library/kite festival, articulated paper birds). Episode 05 The Door for Two — planned, not rendered. Next [pitch](source-color-of-a-promise/NEXT-EPISODE-PITCH.md) and [resume guide](source-color-of-a-promise/PRODUCTION-RESUME.md). Previous original project sessions saved/closed; only user's idle V3 remains. Continue sequentially without approval requests.

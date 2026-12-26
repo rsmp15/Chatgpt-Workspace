@@ -1,0 +1,2 @@
+local e=workspace.GravityUmbrella.PromiseProduction;e.Leaf:ScaleTo(2.0);e.PaperRaindrop:ScaleTo(1.65);local m=e.PaperStar;local cf=m:GetPivot();for i=0,3 do local p=Instance.new("WedgePart",m);p.Name="FoldedPoint";p.Anchored=true;p.CanCollide=false;p.Color=Color3.fromRGB(244,196,73);p.Size=Vector3.new(.26,.26,.07);p.CFrame=cf*CFrame.Angles(0,0,i*math.pi/2)*CFrame.new(0,.22,0) end
+return "paper token shapes and pickups clarified"

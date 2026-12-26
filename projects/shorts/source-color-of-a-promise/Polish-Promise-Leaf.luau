@@ -1,0 +1,1 @@
+local e=workspace.GravityUmbrella.PromiseProduction;local m=e.Leaf;m:ScaleTo(3.0);local p=Instance.new("Part",m);p.Name="Vein";p.Anchored=true;p.CanCollide=false;p.Color=Color3.fromRGB(212,233,164);p.Size=Vector3.new(.76,.018,.035);p.CFrame=m:GetPivot()*CFrame.new(0,.10,0);return "leaf transformation visible"

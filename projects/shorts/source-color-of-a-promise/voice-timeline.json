@@ -1,0 +1,127 @@
+{
+  "voice": "am_adam",
+  "duration": 104.1,
+  "words": 397,
+  "lines": [
+    {
+      "key": "hook",
+      "text": "Today, a flock of paper birds blocked our entire bridge. Every single one was mine.",
+      "start": 0.18,
+      "end": 4.4253
+    },
+    {
+      "key": "rule",
+      "text": "In this town, whenever you make a promise, a tiny paper bird appears. It flies away only when you keep your word.",
+      "start": 4.6053,
+      "end": 10.088
+    },
+    {
+      "key": "first",
+      "text": "I promised my friend I would return his library book. A green bird landed on my shoulder. Easy.",
+      "start": 10.268,
+      "end": 15.324
+    },
+    {
+      "key": "second",
+      "text": "Then a gardener asked me to water her flowers. I said yes. A little blue bird joined the green one.",
+      "start": 15.504,
+      "end": 20.3253
+    },
+    {
+      "key": "third",
+      "text": "Then the kite festival needed helpers. I promised to bring every kite to the hill before sunset.",
+      "start": 20.5053,
+      "end": 25.0707
+    },
+    {
+      "key": "stack",
+      "text": "A red bird appeared, then another. Everyone needed something. Soon my paper birds covered both of my arms.",
+      "start": 25.2507,
+      "end": 30.4987
+    },
+    {
+      "key": "trouble",
+      "text": "I tucked the library book under my arm, picked up the watering can, and somehow carried three kites too.",
+      "start": 30.6787,
+      "end": 35.5213
+    },
+    {
+      "key": "fall",
+      "text": "But right in the middle of the bridge, I stumbled. The book slid out. The kites flew off. The birds multiplied.",
+      "start": 35.7013,
+      "end": 40.7787
+    },
+    {
+      "key": "block",
+      "text": "The flock was so big that nobody could cross the bridge. A little girl was trying to get to the festival.",
+      "start": 40.9587,
+      "end": 45.78
+    },
+    {
+      "key": "run",
+      "text": "I waved at the birds, chased them across the bridge, and tried to stuff them into my delivery bag.",
+      "start": 45.96,
+      "end": 50.568
+    },
+    {
+      "key": "fail",
+      "text": "They kept coming back. I had promised too many things, and I hadn't finished a single one.",
+      "start": 50.748,
+      "end": 54.6093
+    },
+    {
+      "key": "choice",
+      "text": "My friend picked up the fallen book. Instead of promising something else, I went with him to the library.",
+      "start": 54.7893,
+      "end": 59.5467
+    },
+    {
+      "key": "book",
+      "text": "I placed the book on the return counter. The green bird unfolded, turned into a leaf, and floated out of the window.",
+      "start": 59.7267,
+      "end": 65.2733
+    },
+    {
+      "key": "flower",
+      "text": "We took the watering can to the garden. As the flowers stood up again, the blue bird folded itself into a little raindrop.",
+      "start": 65.4533,
+      "end": 71.2773
+    },
+    {
+      "key": "kites",
+      "text": "Then my friend helped me untangle the kites. We carried the last one onto the hill just as the sun went down.",
+      "start": 71.4573,
+      "end": 76.492
+    },
+    {
+      "key": "fly",
+      "text": "The red birds opened their wings, turned into ribbons, and flew between the real kites.",
+      "start": 76.672,
+      "end": 80.64
+    },
+    {
+      "key": "last",
+      "text": "But one yellow bird was still sitting on my shoulder. The little girl wanted me to build her a kite too.",
+      "start": 80.82,
+      "end": 85.5987
+    },
+    {
+      "key": "honest",
+      "text": "I told her that I couldn't finish one tonight. I could help tomorrow, after my delivery. She smiled and gave me a little folded star.",
+      "start": 85.7787,
+      "end": 91.9867
+    },
+    {
+      "key": "calendar",
+      "text": "The yellow bird folded itself into a tiny calendar, and landed right beside the star, on my bag.",
+      "start": 92.1667,
+      "end": 97.0733
+    },
+    {
+      "key": "end",
+      "text": "That was the first promise that didn't fly away. It stayed there to remind me, and tomorrow, the two of us finally built that kite.",
+      "start": 97.2533,
+      "end": 103.4827
+    }
+  ]
+}
