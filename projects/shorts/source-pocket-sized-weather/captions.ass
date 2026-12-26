@@ -1,0 +1,147 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Arial,48,&H00FFFFFF,&H0000CCFF,&H0010161B,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,55,55,220,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.18,0:00:01.07,Main,,0,0,0,,TODAY, A TINY
+Dialogue: 0,0:00:01.07,0:00:02.11,Main,,0,0,0,,{\c&H43D8FF&}THUNDERSTORM{\c&HFFFFFF&} CHASED ME
+Dialogue: 0,0:00:02.11,0:00:02.66,Main,,0,0,0,,ALL THE WAY
+Dialogue: 0,0:00:02.66,0:00:03.34,Main,,0,0,0,,ACROSS TOWN
+Dialogue: 0,0:00:03.57,0:00:04.14,Main,,0,0,0,,IN THIS TOWN,
+Dialogue: 0,0:00:04.14,0:00:05.34,Main,,0,0,0,,THE {\c&H43D8FF&}WEATHER{\c&HFFFFFF&} ARRIVES
+Dialogue: 0,0:00:05.34,0:00:06.17,Main,,0,0,0,,IN LITTLE GLASS
+Dialogue: 0,0:00:06.17,0:00:06.79,Main,,0,0,0,,JARS YOU OPEN
+Dialogue: 0,0:00:06.79,0:00:07.41,Main,,0,0,0,,THE LID, AND
+Dialogue: 0,0:00:07.41,0:00:08.41,Main,,0,0,0,,OUT COMES EXACTLY
+Dialogue: 0,0:00:08.41,0:00:09.48,Main,,0,0,0,,ONE DAY'S {\c&H43D8FF&}WEATHER{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.71,0:00:10.24,Main,,0,0,0,,MY FRIEND WAS
+Dialogue: 0,0:00:10.24,0:00:11.22,Main,,0,0,0,,BUYING {\c&H43D8FF&}SUNSHINE{\c&HFFFFFF&} FOR
+Dialogue: 0,0:00:11.22,0:00:12.07,Main,,0,0,0,,THE SOCCER MATCH
+Dialogue: 0,0:00:12.07,0:00:13.01,Main,,0,0,0,,I WAS DELIVERING
+Dialogue: 0,0:00:13.01,0:00:13.55,Main,,0,0,0,,RAIN TO THE
+Dialogue: 0,0:00:13.55,0:00:14.62,Main,,0,0,0,,GARDENER, JUST LIKE
+Dialogue: 0,0:00:14.62,0:00:15.42,Main,,0,0,0,,EVERY FRIDAY
+Dialogue: 0,0:00:15.65,0:00:16.42,Main,,0,0,0,,BUT A LABEL
+Dialogue: 0,0:00:16.42,0:00:16.80,Main,,0,0,0,,ON MY LAST
+Dialogue: 0,0:00:16.80,0:00:18.11,Main,,0,0,0,,JAR SAID, {\c&H43D8FF&}UNLIMITED{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.11,0:00:19.18,Main,,0,0,0,,OBVIOUSLY, I WANTED
+Dialogue: 0,0:00:19.18,0:00:19.78,Main,,0,0,0,,TO SEE WHAT
+Dialogue: 0,0:00:19.78,0:00:20.30,Main,,0,0,0,,WOULD HAPPEN
+Dialogue: 0,0:00:20.54,0:00:21.56,Main,,0,0,0,,I UNSCREWED THE
+Dialogue: 0,0:00:21.56,0:00:22.17,Main,,0,0,0,,LID A TINY
+Dialogue: 0,0:00:22.17,0:00:23.10,Main,,0,0,0,,{\c&H43D8FF&}CLOUD{\c&HFFFFFF&} POPPED OUT,
+Dialogue: 0,0:00:23.10,0:00:23.92,Main,,0,0,0,,LANDED ON MY
+Dialogue: 0,0:00:23.92,0:00:24.77,Main,,0,0,0,,HEAD, AND STARTED
+Dialogue: 0,0:00:24.77,0:00:25.60,Main,,0,0,0,,RAINING ONLY ON
+Dialogue: 0,0:00:25.60,0:00:25.85,Main,,0,0,0,,ME
+Dialogue: 0,0:00:26.08,0:00:26.72,Main,,0,0,0,,I TRIED TO
+Dialogue: 0,0:00:26.72,0:00:27.16,Main,,0,0,0,,PUT IT BACK
+Dialogue: 0,0:00:27.16,0:00:28.05,Main,,0,0,0,,THE {\c&H43D8FF&}CLOUD{\c&HFFFFFF&} SLIPPED
+Dialogue: 0,0:00:28.05,0:00:28.90,Main,,0,0,0,,THROUGH MY FINGERS,
+Dialogue: 0,0:00:28.90,0:00:29.89,Main,,0,0,0,,SNEEZED, AND TURNED
+Dialogue: 0,0:00:29.89,0:00:30.37,Main,,0,0,0,,THE FRUIT STAND
+Dialogue: 0,0:00:30.37,0:00:31.30,Main,,0,0,0,,INTO A SWIMMING
+Dialogue: 0,0:00:31.30,0:00:31.60,Main,,0,0,0,,POOL
+Dialogue: 0,0:00:31.83,0:00:32.54,Main,,0,0,0,,MY FRIEND WAVED
+Dialogue: 0,0:00:32.54,0:00:33.48,Main,,0,0,0,,ME TOWARD THE
+Dialogue: 0,0:00:33.48,0:00:34.21,Main,,0,0,0,,PARK I GRABBED
+Dialogue: 0,0:00:34.21,0:00:35.03,Main,,0,0,0,,THE JAR, SPRINTED
+Dialogue: 0,0:00:35.03,0:00:35.77,Main,,0,0,0,,DOWN THE STREET,
+Dialogue: 0,0:00:35.77,0:00:36.40,Main,,0,0,0,,AND THE {\c&H43D8FF&}CLOUD{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.40,0:00:36.89,Main,,0,0,0,,FOLLOWED
+Dialogue: 0,0:00:37.12,0:00:37.93,Main,,0,0,0,,THEN IT SNEEZED
+Dialogue: 0,0:00:37.93,0:00:38.72,Main,,0,0,0,,AGAIN A HUGE
+Dialogue: 0,0:00:38.72,0:00:39.32,Main,,0,0,0,,GUST PICKED UP
+Dialogue: 0,0:00:39.32,0:00:40.28,Main,,0,0,0,,EVERY APPLE AND
+Dialogue: 0,0:00:40.28,0:00:41.07,Main,,0,0,0,,ROLLED THEM STRAIGHT
+Dialogue: 0,0:00:41.07,0:00:41.90,Main,,0,0,0,,TOWARD MY FRIEND
+Dialogue: 0,0:00:42.13,0:00:42.53,Main,,0,0,0,,HE CAUGHT A
+Dialogue: 0,0:00:42.53,0:00:43.46,Main,,0,0,0,,CRATE BEFORE IT
+Dialogue: 0,0:00:43.46,0:00:44.07,Main,,0,0,0,,HIT THE GROUND
+Dialogue: 0,0:00:44.07,0:00:44.76,Main,,0,0,0,,I JUMPED OVER
+Dialogue: 0,0:00:44.76,0:00:45.62,Main,,0,0,0,,A ROLLING BARREL,
+Dialogue: 0,0:00:45.62,0:00:46.37,Main,,0,0,0,,AND SOMEHOW CAUGHT
+Dialogue: 0,0:00:46.37,0:00:47.14,Main,,0,0,0,,THE LAST APPLE
+Dialogue: 0,0:00:47.37,0:00:48.10,Main,,0,0,0,,THEN THE {\c&H43D8FF&}CLOUD{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.10,0:00:48.59,Main,,0,0,0,,GOT COLD IN
+Dialogue: 0,0:00:48.59,0:00:49.66,Main,,0,0,0,,SECONDS, A SNOWDRIFT
+Dialogue: 0,0:00:49.66,0:00:50.42,Main,,0,0,0,,BLOCKED THE ROAD
+Dialogue: 0,0:00:50.42,0:00:51.67,Main,,0,0,0,,EVEN THE GARDENER'S
+Dialogue: 0,0:00:51.67,0:00:53.19,Main,,0,0,0,,FLOWERS DISAPPEARED UNDER
+Dialogue: 0,0:00:53.19,0:00:53.56,Main,,0,0,0,,THE SNOW
+Dialogue: 0,0:00:53.79,0:00:54.76,Main,,0,0,0,,I CLIMBED ONTO
+Dialogue: 0,0:00:54.76,0:00:55.15,Main,,0,0,0,,A BENCH MY
+Dialogue: 0,0:00:55.15,0:00:56.22,Main,,0,0,0,,FRIEND PULLED HIMSELF
+Dialogue: 0,0:00:56.22,0:00:57.00,Main,,0,0,0,,UP BESIDE ME,
+Dialogue: 0,0:00:57.00,0:00:57.78,Main,,0,0,0,,BUT THE GLASS
+Dialogue: 0,0:00:57.78,0:00:58.34,Main,,0,0,0,,JAR WAS FROZEN
+Dialogue: 0,0:00:58.34,0:00:58.65,Main,,0,0,0,,SHUT
+Dialogue: 0,0:00:58.88,0:00:59.73,Main,,0,0,0,,I REMEMBERED THE
+Dialogue: 0,0:00:59.73,0:01:00.66,Main,,0,0,0,,{\c&H43D8FF&}SUNSHINE{\c&HFFFFFF&} MY FRIEND
+Dialogue: 0,0:01:00.66,0:01:01.42,Main,,0,0,0,,BOUGHT WE HEATED
+Dialogue: 0,0:01:01.42,0:01:01.89,Main,,0,0,0,,THE LID WITH
+Dialogue: 0,0:01:01.89,0:01:02.56,Main,,0,0,0,,IT THE ICE
+Dialogue: 0,0:01:02.56,0:01:03.18,Main,,0,0,0,,CRACKED, AND THE
+Dialogue: 0,0:01:03.18,0:01:04.41,Main,,0,0,0,,JAR FINALLY OPENED
+Dialogue: 0,0:01:04.64,0:01:05.08,Main,,0,0,0,,I HELD IT
+Dialogue: 0,0:01:05.08,0:01:05.98,Main,,0,0,0,,RIGHT UNDER THE
+Dialogue: 0,0:01:05.98,0:01:06.70,Main,,0,0,0,,{\c&H43D8FF&}CLOUD{\c&HFFFFFF&}, BUT INSTEAD
+Dialogue: 0,0:01:06.70,0:01:07.63,Main,,0,0,0,,OF GOING INSIDE,
+Dialogue: 0,0:01:07.63,0:01:08.34,Main,,0,0,0,,THE {\c&H43D8FF&}CLOUD{\c&HFFFFFF&} GREW
+Dialogue: 0,0:01:08.34,0:01:08.95,Main,,0,0,0,,BIGGER NOW IT
+Dialogue: 0,0:01:08.95,0:01:10.06,Main,,0,0,0,,WAS RAINING OVER
+Dialogue: 0,0:01:10.06,0:01:10.74,Main,,0,0,0,,THE WHOLE TOWN
+Dialogue: 0,0:01:10.97,0:01:11.66,Main,,0,0,0,,THEN I NOTICED
+Dialogue: 0,0:01:11.66,0:01:13.06,Main,,0,0,0,,SOMETHING EVERY TIME
+Dialogue: 0,0:01:13.06,0:01:13.67,Main,,0,0,0,,I YELLED AT
+Dialogue: 0,0:01:13.67,0:01:14.19,Main,,0,0,0,,THE {\c&H43D8FF&}CLOUD{\c&HFFFFFF&}, IT
+Dialogue: 0,0:01:14.19,0:01:15.23,Main,,0,0,0,,FLASHED EVERY TIME
+Dialogue: 0,0:01:15.23,0:01:16.05,Main,,0,0,0,,I STOPPED MOVING,
+Dialogue: 0,0:01:16.05,0:01:16.79,Main,,0,0,0,,IT BECAME QUIET
+Dialogue: 0,0:01:17.02,0:01:17.46,Main,,0,0,0,,SO I SAT
+Dialogue: 0,0:01:17.46,0:01:18.22,Main,,0,0,0,,DOWN IN THE
+Dialogue: 0,0:01:18.22,0:01:18.76,Main,,0,0,0,,RAIN MY FRIEND
+Dialogue: 0,0:01:18.76,0:01:19.77,Main,,0,0,0,,SAT BESIDE ME
+Dialogue: 0,0:01:19.77,0:01:20.60,Main,,0,0,0,,WE STOPPED CHASING
+Dialogue: 0,0:01:20.60,0:01:20.88,Main,,0,0,0,,IT
+Dialogue: 0,0:01:21.11,0:01:21.73,Main,,0,0,0,,A LITTLE DROP
+Dialogue: 0,0:01:21.73,0:01:22.30,Main,,0,0,0,,FELL ON THE
+Dialogue: 0,0:01:22.30,0:01:23.88,Main,,0,0,0,,GARDENER'S EMPTY WATERING
+Dialogue: 0,0:01:23.88,0:01:24.52,Main,,0,0,0,,CAN SHE HELD
+Dialogue: 0,0:01:24.52,0:01:25.03,Main,,0,0,0,,IT UP, AND
+Dialogue: 0,0:01:25.03,0:01:25.67,Main,,0,0,0,,THE {\c&H43D8FF&}CLOUD{\c&HFFFFFF&} DRIFTED
+Dialogue: 0,0:01:25.67,0:01:26.45,Main,,0,0,0,,OVER TO HER
+Dialogue: 0,0:01:26.68,0:01:27.81,Main,,0,0,0,,IT WATERED EVERY
+Dialogue: 0,0:01:27.81,0:01:28.57,Main,,0,0,0,,FLOWER, FILLED THE
+Dialogue: 0,0:01:28.57,0:01:29.33,Main,,0,0,0,,LITTLE FOUNTAIN, AND
+Dialogue: 0,0:01:29.33,0:01:30.36,Main,,0,0,0,,FINALLY SHRANK DOWN
+Dialogue: 0,0:01:30.36,0:01:30.97,Main,,0,0,0,,TO THE SIZE
+Dialogue: 0,0:01:30.97,0:01:31.52,Main,,0,0,0,,OF A BALLOON
+Dialogue: 0,0:01:31.75,0:01:32.31,Main,,0,0,0,,I HELD THE
+Dialogue: 0,0:01:32.31,0:01:33.31,Main,,0,0,0,,JAR OPEN AGAIN
+Dialogue: 0,0:01:33.31,0:01:34.22,Main,,0,0,0,,THIS TIME, THE
+Dialogue: 0,0:01:34.22,0:01:35.15,Main,,0,0,0,,TINY {\c&H43D8FF&}CLOUD{\c&HFFFFFF&} FLOATED
+Dialogue: 0,0:01:35.15,0:01:36.20,Main,,0,0,0,,INSIDE ALL BY
+Dialogue: 0,0:01:36.20,0:01:37.01,Main,,0,0,0,,ITSELF MY FRIEND
+Dialogue: 0,0:01:37.01,0:01:37.93,Main,,0,0,0,,SLOWLY CLOSED THE
+Dialogue: 0,0:01:37.93,0:01:38.21,Main,,0,0,0,,LID
+Dialogue: 0,0:01:38.44,0:01:39.39,Main,,0,0,0,,BUT THE GARDENER
+Dialogue: 0,0:01:39.39,0:01:40.22,Main,,0,0,0,,SMILED AND HANDED
+Dialogue: 0,0:01:40.22,0:01:40.80,Main,,0,0,0,,ME A NEW
+Dialogue: 0,0:01:40.80,0:01:41.43,Main,,0,0,0,,LABEL IT DIDN'T
+Dialogue: 0,0:01:41.43,0:01:42.58,Main,,0,0,0,,SAY {\c&H43D8FF&}UNLIMITED{\c&HFFFFFF&} IT
+Dialogue: 0,0:01:42.58,0:01:43.41,Main,,0,0,0,,SAID, CARRY GENTLY
+Dialogue: 0,0:01:43.64,0:01:44.23,Main,,0,0,0,,I PUT THE
+Dialogue: 0,0:01:44.23,0:01:44.70,Main,,0,0,0,,JAR BACK IN
+Dialogue: 0,0:01:44.70,0:01:45.70,Main,,0,0,0,,MY DELIVERY BAG
+Dialogue: 0,0:01:45.70,0:01:46.29,Main,,0,0,0,,THEN A TINY
+Dialogue: 0,0:01:46.29,0:01:47.20,Main,,0,0,0,,{\c&H43D8FF&}RAINBOW{\c&HFFFFFF&} POPPED OUT
+Dialogue: 0,0:01:47.20,0:01:47.88,Main,,0,0,0,,OF MY POCKET
+Dialogue: 0,0:01:47.88,0:01:49.01,Main,,0,0,0,,APPARENTLY, IT WANTED
+Dialogue: 0,0:01:49.01,0:01:49.70,Main,,0,0,0,,A RIDE TOO

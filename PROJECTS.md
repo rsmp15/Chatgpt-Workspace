@@ -4,7 +4,7 @@ Dated, portable index. Read the latest handover and verify the actual repo/envir
 
 | Project | Repository / location | Current state | Next step |
 |---|---|---|---|
-| Original Shorts | Native Roblox Studio, local Windows | ACTIVE PRIMARY: Gravity Umbrella V5 complete; exact recurring Dummy, native acting, articulated robin. Episode 2 Pocket-Sized Weather in progress. | [Current handover](projects/shorts/CURRENT.md), [workflow](projects/shorts/CHANNEL-PRODUCTION.md), [story register](projects/shorts/STORY-REGISTER.md). |
+| Original Shorts | Native Roblox Studio, local Windows | ACTIVE PRIMARY: Gravity Umbrella V5 complete; exact recurring Dummy, native acting, articulated robin. Episode 2 Pocket-Sized Weather delivered; Episode 3 The Borrowed Minute in production. | [Current handover](projects/shorts/CURRENT.md), [workflow](projects/shorts/CHANNEL-PRODUCTION.md), [story register](projects/shorts/STORY-REGISTER.md). |
 | Selene | [rsmp15/Rafael](https://github.com/rsmp15/Rafael) | RC3 d8aba599 clean; 776 app, 179 release, 22 worker checks and 118 browser checkpoints; not deployed. | [Verified RC3 recovery](projects/selene/CURRENT.md) and [four workstream briefs](projects/selene/FOUR-WORKSTREAMS.md). |
 | Film City V3 | Local Windows Three.js project | Original source preserved, selected snapshot, R2 partial verification. | [Current handover](projects/film-city/CURRENT.md). |
 | Guru Mandap | Local client video edit | V5 delivered, song synced. | [Handover](projects/client-reel/HANDOVER.md). |
@@ -17,4 +17,5 @@ Dated, portable index. Read the latest handover and verify the actual repo/envir
 | Fastroads | Exploration simulator | Archived architecture plan, not a current verified implementation. | [Plan](projects/fastroads/Architecture-Review.md). |
 
 Working preference: truthful updates, small reversible commits, real verified test evidence, no unnecessary costs. Model choices are explicit per project. Current priority is continuous Shorts, with no routine clarification and rigorous visual review.
+
 

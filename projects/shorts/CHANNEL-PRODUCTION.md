@@ -36,3 +36,10 @@ Each story, dialogue, staging and art must be original. Do not claim finished un
 - Prefer native faces/FaceControls when they improve a compatible character. If the approved source head has a baked face with no native facial rig, don't replace its identity or float features over it: convey the action by eye-line staging, native neck/head pose, posture, framing and the reacting partner instead.
 - Narration is voiceover. No continuous phoneme/RMS mouth animation for narration. Only genuinely spoken on-screen dialogue can lip sync. Expressions follow actions with anticipation and recovery, not an audio amplitude curve.
 - Laptop hard limit: at most two Roblox Studio windows; only one active render. Verify projects before closing, save work first and close only our obsolete sessions; never close an unknown user project. Keep the private slate sequential and repeat quality review before each delivery.
+
+## Episode 02 wardrobe
+# Kite hero wardrobe — Episode 02
+Identity lock: imported Battlegrounds Dummy 99366607079990 R6 body, head mesh 14785607003 / face image 80801555213854, hair mesh 14272359117 / texture 14272358765, exact original attachment transform. Never swap head/hair/body.
+Reference study: fitted navy jacket, blue tonal fabric planes, cream front, red accent, cuffs and defined trousers. We authored an original cleaner navy courier uniform with contrasting lapel panels, pressed trouser seams, piping, red tie, cream shirt front, brass compass/badges, and the previous messenger satchel. These pieces are fixed to torso/limbs using Weld; nothing sits over facial mesh. No blood-like distress marks or overlaid face. User's image remains private and is not in the distribution ZIP.
+When using the same hero again, vary clothing deliberately but retain recognizable hair, original face and thin courier compass emblem. Existing V5 outfit remains separately saved. Native animation, action-driven facial cues and stable eyelines are the production norm; voiceover never drives lips.
+

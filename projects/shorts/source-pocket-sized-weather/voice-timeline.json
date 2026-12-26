@@ -1,0 +1,127 @@
+{
+  "voice": "am_adam",
+  "duration": 110.36666666666666,
+  "words": 392,
+  "lines": [
+    {
+      "key": "hook",
+      "text": "Today, a tiny thunderstorm chased me all the way across town.",
+      "start": 0.18,
+      "end": 3.3373
+    },
+    {
+      "key": "rule",
+      "text": "In this town, the weather arrives in little glass jars. You open the lid, and out comes exactly one day's weather.",
+      "start": 3.5673,
+      "end": 9.4767
+    },
+    {
+      "key": "market",
+      "text": "My friend was buying sunshine for the soccer match. I was delivering rain to the gardener, just like every Friday.",
+      "start": 9.7067,
+      "end": 15.424
+    },
+    {
+      "key": "mistake",
+      "text": "But a label on my last jar said, unlimited. Obviously, I wanted to see what would happen.",
+      "start": 15.654,
+      "end": 20.3047
+    },
+    {
+      "key": "release",
+      "text": "I unscrewed the lid. A tiny cloud popped out, landed on my head, and started raining. Only on me.",
+      "start": 20.5347,
+      "end": 25.8467
+    },
+    {
+      "key": "attempt",
+      "text": "I tried to put it back. The cloud slipped through my fingers, sneezed, and turned the fruit stand into a swimming pool.",
+      "start": 26.0767,
+      "end": 31.602
+    },
+    {
+      "key": "run",
+      "text": "My friend waved me toward the park. I grabbed the jar, sprinted down the street, and the cloud followed.",
+      "start": 31.832,
+      "end": 36.888
+    },
+    {
+      "key": "wind",
+      "text": "Then it sneezed again. A huge gust picked up every apple and rolled them straight toward my friend.",
+      "start": 37.118,
+      "end": 41.8967
+    },
+    {
+      "key": "rescue",
+      "text": "He caught a crate before it hit the ground. I jumped over a rolling barrel, and somehow caught the last apple.",
+      "start": 42.1267,
+      "end": 47.14
+    },
+    {
+      "key": "snow",
+      "text": "Then the cloud got cold. In seconds, a snowdrift blocked the road. Even the gardener's flowers disappeared under the snow.",
+      "start": 47.37,
+      "end": 53.5567
+    },
+    {
+      "key": "frozen",
+      "text": "I climbed onto a bench. My friend pulled himself up beside me, but the glass jar was frozen shut.",
+      "start": 53.7867,
+      "end": 58.6507
+    },
+    {
+      "key": "idea",
+      "text": "I remembered the sunshine my friend bought. We heated the lid with it. The ice cracked, and the jar finally opened.",
+      "start": 58.8807,
+      "end": 64.406
+    },
+    {
+      "key": "failure",
+      "text": "I held it right under the cloud, but instead of going inside, the cloud grew bigger. Now it was raining over the whole town.",
+      "start": 64.636,
+      "end": 70.7373
+    },
+    {
+      "key": "quiet",
+      "text": "Then I noticed something. Every time I yelled at the cloud, it flashed. Every time I stopped moving, it became quiet.",
+      "start": 70.9673,
+      "end": 76.7913
+    },
+    {
+      "key": "trust",
+      "text": "So I sat down in the rain. My friend sat beside me. We stopped chasing it.",
+      "start": 77.0213,
+      "end": 80.8827
+    },
+    {
+      "key": "drop",
+      "text": "A little drop fell on the gardener's empty watering can. She held it up, and the cloud drifted over to her.",
+      "start": 81.1127,
+      "end": 86.446
+    },
+    {
+      "key": "garden",
+      "text": "It watered every flower, filled the little fountain, and finally shrank down to the size of a balloon.",
+      "start": 86.676,
+      "end": 91.5187
+    },
+    {
+      "key": "home",
+      "text": "I held the jar open again. This time, the tiny cloud floated inside all by itself. My friend slowly closed the lid.",
+      "start": 91.7487,
+      "end": 98.2127
+    },
+    {
+      "key": "twist",
+      "text": "But the gardener smiled and handed me a new label. It didn't say unlimited. It said, carry gently.",
+      "start": 98.4427,
+      "end": 103.4133
+    },
+    {
+      "key": "ending",
+      "text": "I put the jar back in my delivery bag. Then a tiny rainbow popped out of my pocket. Apparently, it wanted a ride too.",
+      "start": 103.6433,
+      "end": 109.702
+    }
+  ]
+}

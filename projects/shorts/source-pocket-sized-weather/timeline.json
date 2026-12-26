@@ -1,0 +1,811 @@
+{
+  "voice": "am_adam",
+  "duration": 110.36666666666666,
+  "words": 392,
+  "lines": [
+    {
+      "key": "hook",
+      "text": "Today, a tiny thunderstorm chased me all the way across town.",
+      "start": 0.18,
+      "end": 3.3373
+    },
+    {
+      "key": "rule",
+      "text": "In this town, the weather arrives in little glass jars. You open the lid, and out comes exactly one day's weather.",
+      "start": 3.5673,
+      "end": 9.4767
+    },
+    {
+      "key": "market",
+      "text": "My friend was buying sunshine for the soccer match. I was delivering rain to the gardener, just like every Friday.",
+      "start": 9.7067,
+      "end": 15.424
+    },
+    {
+      "key": "mistake",
+      "text": "But a label on my last jar said, unlimited. Obviously, I wanted to see what would happen.",
+      "start": 15.654,
+      "end": 20.3047
+    },
+    {
+      "key": "release",
+      "text": "I unscrewed the lid. A tiny cloud popped out, landed on my head, and started raining. Only on me.",
+      "start": 20.5347,
+      "end": 25.8467
+    },
+    {
+      "key": "attempt",
+      "text": "I tried to put it back. The cloud slipped through my fingers, sneezed, and turned the fruit stand into a swimming pool.",
+      "start": 26.0767,
+      "end": 31.602
+    },
+    {
+      "key": "run",
+      "text": "My friend waved me toward the park. I grabbed the jar, sprinted down the street, and the cloud followed.",
+      "start": 31.832,
+      "end": 36.888
+    },
+    {
+      "key": "wind",
+      "text": "Then it sneezed again. A huge gust picked up every apple and rolled them straight toward my friend.",
+      "start": 37.118,
+      "end": 41.8967
+    },
+    {
+      "key": "rescue",
+      "text": "He caught a crate before it hit the ground. I jumped over a rolling barrel, and somehow caught the last apple.",
+      "start": 42.1267,
+      "end": 47.14
+    },
+    {
+      "key": "snow",
+      "text": "Then the cloud got cold. In seconds, a snowdrift blocked the road. Even the gardener's flowers disappeared under the snow.",
+      "start": 47.37,
+      "end": 53.5567
+    },
+    {
+      "key": "frozen",
+      "text": "I climbed onto a bench. My friend pulled himself up beside me, but the glass jar was frozen shut.",
+      "start": 53.7867,
+      "end": 58.6507
+    },
+    {
+      "key": "idea",
+      "text": "I remembered the sunshine my friend bought. We heated the lid with it. The ice cracked, and the jar finally opened.",
+      "start": 58.8807,
+      "end": 64.406
+    },
+    {
+      "key": "failure",
+      "text": "I held it right under the cloud, but instead of going inside, the cloud grew bigger. Now it was raining over the whole town.",
+      "start": 64.636,
+      "end": 70.7373
+    },
+    {
+      "key": "quiet",
+      "text": "Then I noticed something. Every time I yelled at the cloud, it flashed. Every time I stopped moving, it became quiet.",
+      "start": 70.9673,
+      "end": 76.7913
+    },
+    {
+      "key": "trust",
+      "text": "So I sat down in the rain. My friend sat beside me. We stopped chasing it.",
+      "start": 77.0213,
+      "end": 80.8827
+    },
+    {
+      "key": "drop",
+      "text": "A little drop fell on the gardener's empty watering can. She held it up, and the cloud drifted over to her.",
+      "start": 81.1127,
+      "end": 86.446
+    },
+    {
+      "key": "garden",
+      "text": "It watered every flower, filled the little fountain, and finally shrank down to the size of a balloon.",
+      "start": 86.676,
+      "end": 91.5187
+    },
+    {
+      "key": "home",
+      "text": "I held the jar open again. This time, the tiny cloud floated inside all by itself. My friend slowly closed the lid.",
+      "start": 91.7487,
+      "end": 98.2127
+    },
+    {
+      "key": "twist",
+      "text": "But the gardener smiled and handed me a new label. It didn't say unlimited. It said, carry gently.",
+      "start": 98.4427,
+      "end": 103.4133
+    },
+    {
+      "key": "ending",
+      "text": "I put the jar back in my delivery bag. Then a tiny rainbow popped out of my pocket. Apparently, it wanted a ride too.",
+      "start": 103.6433,
+      "end": 109.702
+    }
+  ],
+  "phrase_captions": [
+    {
+      "start": 0.18,
+      "end": 1.071,
+      "text": "Today, a tiny"
+    },
+    {
+      "start": 1.071,
+      "end": 2.112,
+      "text": "thunderstorm chased me"
+    },
+    {
+      "start": 2.112,
+      "end": 2.657,
+      "text": "all the way"
+    },
+    {
+      "start": 2.657,
+      "end": 3.337,
+      "text": "across town."
+    },
+    {
+      "start": 3.567,
+      "end": 4.145,
+      "text": "In this town,"
+    },
+    {
+      "start": 4.145,
+      "end": 5.34,
+      "text": "the weather arrives"
+    },
+    {
+      "start": 5.34,
+      "end": 6.166,
+      "text": "in little glass"
+    },
+    {
+      "start": 6.166,
+      "end": 6.794,
+      "text": "jars. You open"
+    },
+    {
+      "start": 6.794,
+      "end": 7.406,
+      "text": "the lid, and"
+    },
+    {
+      "start": 7.406,
+      "end": 8.409,
+      "text": "out comes exactly"
+    },
+    {
+      "start": 8.409,
+      "end": 9.477,
+      "text": "one day's weather."
+    },
+    {
+      "start": 9.707,
+      "end": 10.238,
+      "text": "My friend was"
+    },
+    {
+      "start": 10.238,
+      "end": 11.215,
+      "text": "buying sunshine for"
+    },
+    {
+      "start": 11.215,
+      "end": 12.066,
+      "text": "the soccer match."
+    },
+    {
+      "start": 12.066,
+      "end": 13.014,
+      "text": "I was delivering"
+    },
+    {
+      "start": 13.014,
+      "end": 13.552,
+      "text": "rain to the"
+    },
+    {
+      "start": 13.552,
+      "end": 14.622,
+      "text": "gardener, just like"
+    },
+    {
+      "start": 14.622,
+      "end": 15.424,
+      "text": "every Friday."
+    },
+    {
+      "start": 15.654,
+      "end": 16.419,
+      "text": "But a label"
+    },
+    {
+      "start": 16.419,
+      "end": 16.796,
+      "text": "on my last"
+    },
+    {
+      "start": 16.796,
+      "end": 18.112,
+      "text": "jar said, unlimited."
+    },
+    {
+      "start": 18.112,
+      "end": 19.184,
+      "text": "Obviously, I wanted"
+    },
+    {
+      "start": 19.184,
+      "end": 19.782,
+      "text": "to see what"
+    },
+    {
+      "start": 19.782,
+      "end": 20.305,
+      "text": "would happen."
+    },
+    {
+      "start": 20.535,
+      "end": 21.556,
+      "text": "I unscrewed the"
+    },
+    {
+      "start": 21.556,
+      "end": 22.173,
+      "text": "lid. A tiny"
+    },
+    {
+      "start": 22.173,
+      "end": 23.105,
+      "text": "cloud popped out,"
+    },
+    {
+      "start": 23.105,
+      "end": 23.921,
+      "text": "landed on my"
+    },
+    {
+      "start": 23.921,
+      "end": 24.769,
+      "text": "head, and started"
+    },
+    {
+      "start": 24.769,
+      "end": 25.597,
+      "text": "raining. Only on"
+    },
+    {
+      "start": 25.597,
+      "end": 25.847,
+      "text": "me."
+    },
+    {
+      "start": 26.077,
+      "end": 26.717,
+      "text": "I tried to"
+    },
+    {
+      "start": 26.717,
+      "end": 27.156,
+      "text": "put it back."
+    },
+    {
+      "start": 27.156,
+      "end": 28.047,
+      "text": "The cloud slipped"
+    },
+    {
+      "start": 28.047,
+      "end": 28.901,
+      "text": "through my fingers,"
+    },
+    {
+      "start": 28.901,
+      "end": 29.891,
+      "text": "sneezed, and turned"
+    },
+    {
+      "start": 29.891,
+      "end": 30.371,
+      "text": "the fruit stand"
+    },
+    {
+      "start": 30.371,
+      "end": 31.302,
+      "text": "into a swimming"
+    },
+    {
+      "start": 31.302,
+      "end": 31.602,
+      "text": "pool."
+    },
+    {
+      "start": 31.832,
+      "end": 32.539,
+      "text": "My friend waved"
+    },
+    {
+      "start": 32.539,
+      "end": 33.478,
+      "text": "me toward the"
+    },
+    {
+      "start": 33.478,
+      "end": 34.213,
+      "text": "park. I grabbed"
+    },
+    {
+      "start": 34.213,
+      "end": 35.033,
+      "text": "the jar, sprinted"
+    },
+    {
+      "start": 35.033,
+      "end": 35.766,
+      "text": "down the street,"
+    },
+    {
+      "start": 35.766,
+      "end": 36.397,
+      "text": "and the cloud"
+    },
+    {
+      "start": 36.397,
+      "end": 36.888,
+      "text": "followed."
+    },
+    {
+      "start": 37.118,
+      "end": 37.932,
+      "text": "Then it sneezed"
+    },
+    {
+      "start": 37.932,
+      "end": 38.724,
+      "text": "again. A huge"
+    },
+    {
+      "start": 38.724,
+      "end": 39.321,
+      "text": "gust picked up"
+    },
+    {
+      "start": 39.321,
+      "end": 40.285,
+      "text": "every apple and"
+    },
+    {
+      "start": 40.285,
+      "end": 41.066,
+      "text": "rolled them straight"
+    },
+    {
+      "start": 41.066,
+      "end": 41.897,
+      "text": "toward my friend."
+    },
+    {
+      "start": 42.127,
+      "end": 42.528,
+      "text": "He caught a"
+    },
+    {
+      "start": 42.528,
+      "end": 43.455,
+      "text": "crate before it"
+    },
+    {
+      "start": 43.455,
+      "end": 44.066,
+      "text": "hit the ground."
+    },
+    {
+      "start": 44.066,
+      "end": 44.761,
+      "text": "I jumped over"
+    },
+    {
+      "start": 44.761,
+      "end": 45.625,
+      "text": "a rolling barrel,"
+    },
+    {
+      "start": 45.625,
+      "end": 46.372,
+      "text": "and somehow caught"
+    },
+    {
+      "start": 46.372,
+      "end": 47.14,
+      "text": "the last apple."
+    },
+    {
+      "start": 47.37,
+      "end": 48.098,
+      "text": "Then the cloud"
+    },
+    {
+      "start": 48.098,
+      "end": 48.589,
+      "text": "got cold. In"
+    },
+    {
+      "start": 48.589,
+      "end": 49.66,
+      "text": "seconds, a snowdrift"
+    },
+    {
+      "start": 49.66,
+      "end": 50.417,
+      "text": "blocked the road."
+    },
+    {
+      "start": 50.417,
+      "end": 51.669,
+      "text": "Even the gardener's"
+    },
+    {
+      "start": 51.669,
+      "end": 53.189,
+      "text": "flowers disappeared under"
+    },
+    {
+      "start": 53.189,
+      "end": 53.557,
+      "text": "the snow."
+    },
+    {
+      "start": 53.787,
+      "end": 54.758,
+      "text": "I climbed onto"
+    },
+    {
+      "start": 54.758,
+      "end": 55.15,
+      "text": "a bench. My"
+    },
+    {
+      "start": 55.15,
+      "end": 56.223,
+      "text": "friend pulled himself"
+    },
+    {
+      "start": 56.223,
+      "end": 57.002,
+      "text": "up beside me,"
+    },
+    {
+      "start": 57.002,
+      "end": 57.776,
+      "text": "but the glass"
+    },
+    {
+      "start": 57.776,
+      "end": 58.341,
+      "text": "jar was frozen"
+    },
+    {
+      "start": 58.341,
+      "end": 58.651,
+      "text": "shut."
+    },
+    {
+      "start": 58.881,
+      "end": 59.733,
+      "text": "I remembered the"
+    },
+    {
+      "start": 59.733,
+      "end": 60.656,
+      "text": "sunshine my friend"
+    },
+    {
+      "start": 60.656,
+      "end": 61.417,
+      "text": "bought. We heated"
+    },
+    {
+      "start": 61.417,
+      "end": 61.893,
+      "text": "the lid with"
+    },
+    {
+      "start": 61.893,
+      "end": 62.559,
+      "text": "it. The ice"
+    },
+    {
+      "start": 62.559,
+      "end": 63.184,
+      "text": "cracked, and the"
+    },
+    {
+      "start": 63.184,
+      "end": 64.406,
+      "text": "jar finally opened."
+    },
+    {
+      "start": 64.636,
+      "end": 65.077,
+      "text": "I held it"
+    },
+    {
+      "start": 65.077,
+      "end": 65.978,
+      "text": "right under the"
+    },
+    {
+      "start": 65.978,
+      "end": 66.704,
+      "text": "cloud, but instead"
+    },
+    {
+      "start": 66.704,
+      "end": 67.626,
+      "text": "of going inside,"
+    },
+    {
+      "start": 67.626,
+      "end": 68.338,
+      "text": "the cloud grew"
+    },
+    {
+      "start": 68.338,
+      "end": 68.946,
+      "text": "bigger. Now it"
+    },
+    {
+      "start": 68.946,
+      "end": 70.06,
+      "text": "was raining over"
+    },
+    {
+      "start": 70.06,
+      "end": 70.737,
+      "text": "the whole town."
+    },
+    {
+      "start": 70.967,
+      "end": 71.661,
+      "text": "Then I noticed"
+    },
+    {
+      "start": 71.661,
+      "end": 73.059,
+      "text": "something. Every time"
+    },
+    {
+      "start": 73.059,
+      "end": 73.665,
+      "text": "I yelled at"
+    },
+    {
+      "start": 73.665,
+      "end": 74.186,
+      "text": "the cloud, it"
+    },
+    {
+      "start": 74.186,
+      "end": 75.231,
+      "text": "flashed. Every time"
+    },
+    {
+      "start": 75.231,
+      "end": 76.047,
+      "text": "I stopped moving,"
+    },
+    {
+      "start": 76.047,
+      "end": 76.791,
+      "text": "it became quiet."
+    },
+    {
+      "start": 77.021,
+      "end": 77.461,
+      "text": "So I sat"
+    },
+    {
+      "start": 77.461,
+      "end": 78.223,
+      "text": "down in the"
+    },
+    {
+      "start": 78.223,
+      "end": 78.757,
+      "text": "rain. My friend"
+    },
+    {
+      "start": 78.757,
+      "end": 79.769,
+      "text": "sat beside me."
+    },
+    {
+      "start": 79.769,
+      "end": 80.601,
+      "text": "We stopped chasing"
+    },
+    {
+      "start": 80.601,
+      "end": 80.883,
+      "text": "it."
+    },
+    {
+      "start": 81.113,
+      "end": 81.731,
+      "text": "A little drop"
+    },
+    {
+      "start": 81.731,
+      "end": 82.295,
+      "text": "fell on the"
+    },
+    {
+      "start": 82.295,
+      "end": 83.881,
+      "text": "gardener's empty watering"
+    },
+    {
+      "start": 83.881,
+      "end": 84.515,
+      "text": "can. She held"
+    },
+    {
+      "start": 84.515,
+      "end": 85.026,
+      "text": "it up, and"
+    },
+    {
+      "start": 85.026,
+      "end": 85.669,
+      "text": "the cloud drifted"
+    },
+    {
+      "start": 85.669,
+      "end": 86.446,
+      "text": "over to her."
+    },
+    {
+      "start": 86.676,
+      "end": 87.809,
+      "text": "It watered every"
+    },
+    {
+      "start": 87.809,
+      "end": 88.572,
+      "text": "flower, filled the"
+    },
+    {
+      "start": 88.572,
+      "end": 89.33,
+      "text": "little fountain, and"
+    },
+    {
+      "start": 89.33,
+      "end": 90.36,
+      "text": "finally shrank down"
+    },
+    {
+      "start": 90.36,
+      "end": 90.97,
+      "text": "to the size"
+    },
+    {
+      "start": 90.97,
+      "end": 91.519,
+      "text": "of a balloon."
+    },
+    {
+      "start": 91.749,
+      "end": 92.311,
+      "text": "I held the"
+    },
+    {
+      "start": 92.311,
+      "end": 93.313,
+      "text": "jar open again."
+    },
+    {
+      "start": 93.313,
+      "end": 94.222,
+      "text": "This time, the"
+    },
+    {
+      "start": 94.222,
+      "end": 95.149,
+      "text": "tiny cloud floated"
+    },
+    {
+      "start": 95.149,
+      "end": 96.197,
+      "text": "inside all by"
+    },
+    {
+      "start": 96.197,
+      "end": 97.007,
+      "text": "itself. My friend"
+    },
+    {
+      "start": 97.007,
+      "end": 97.927,
+      "text": "slowly closed the"
+    },
+    {
+      "start": 97.927,
+      "end": 98.213,
+      "text": "lid."
+    },
+    {
+      "start": 98.443,
+      "end": 99.391,
+      "text": "But the gardener"
+    },
+    {
+      "start": 99.391,
+      "end": 100.215,
+      "text": "smiled and handed"
+    },
+    {
+      "start": 100.215,
+      "end": 100.799,
+      "text": "me a new"
+    },
+    {
+      "start": 100.799,
+      "end": 101.43,
+      "text": "label. It didn't"
+    },
+    {
+      "start": 101.43,
+      "end": 102.575,
+      "text": "say unlimited. It"
+    },
+    {
+      "start": 102.575,
+      "end": 103.413,
+      "text": "said, carry gently."
+    },
+    {
+      "start": 103.643,
+      "end": 104.227,
+      "text": "I put the"
+    },
+    {
+      "start": 104.227,
+      "end": 104.703,
+      "text": "jar back in"
+    },
+    {
+      "start": 104.703,
+      "end": 105.697,
+      "text": "my delivery bag."
+    },
+    {
+      "start": 105.697,
+      "end": 106.287,
+      "text": "Then a tiny"
+    },
+    {
+      "start": 106.287,
+      "end": 107.2,
+      "text": "rainbow popped out"
+    },
+    {
+      "start": 107.2,
+      "end": 107.883,
+      "text": "of my pocket."
+    },
+    {
+      "start": 107.883,
+      "end": 109.012,
+      "text": "Apparently, it wanted"
+    },
+    {
+      "start": 109.012,
+      "end": 109.702,
+      "text": "a ride too."
+    }
+  ],
+  "caption_precision": "estimated phrase alignment snapped to speech energy; line boundaries measured directly",
+  "narration_is_voiceover": true
+}
