@@ -12,6 +12,7 @@ This is a portable, owner-requested handover of project knowledge, decisions, wo
 - [Span implementation and release record](SPAN.md) — current cross-platform UI work.
 - [Other projects and recovery map](PROJECTS.md) — Selene, Shorts, Film City, VEGA, PoseMate, hardware and media.
 - [Working preferences and knowledge map](WORKFLOW.md) — the owner's established engineering and design preferences, and safe handoff practices.
+- [Preserved binary artifacts](artifacts/README.md) — actual native source/examples and setup ZIP plus exact v20 build provenance, stored in Git.
 
 ## What is retained
 
