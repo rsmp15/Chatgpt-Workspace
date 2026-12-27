@@ -1,0 +1,352 @@
+{
+  "duration": 111.06666666666666,
+  "metrics": {
+    "baseVoice": "am_eric",
+    "nativeSpeed": 1.0,
+    "exactFilter": "aresample=44100,asetrate=44100*1.36,aresample=44100,atempo=0.9191,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "neutralDuration": 138.477,
+    "processedDuration": 110.757,
+    "measuredDurationRatio": 1.250282,
+    "neutralPitch": {
+      "voicedFrames": 8631,
+      "medianF0": 155.8,
+      "p10": 118.8,
+      "p90": 198.3,
+      "stdHz": 31.5
+    },
+    "processedPitch": {
+      "voicedFrames": 7299,
+      "medianF0": 214.1,
+      "p10": 162.1,
+      "p90": 272.2,
+      "stdHz": 42.9
+    },
+    "wordCount": 409,
+    "estimatedSpokenWPM": 247.78,
+    "duration": 111.06666666666666
+  },
+  "lines": [
+    {
+      "index": 0,
+      "key": "blank_hook",
+      "text": "In this town, every morning the giant calendar wakes up completely blank! Nobody remembers the word tomorrow.",
+      "start": 0.12,
+      "end": 4.7622,
+      "gap": 0.576
+    },
+    {
+      "index": 1,
+      "key": "street_signs",
+      "text": "Every street sign just said TODAY. Every clock stopped at eleven fifty-nine, and nobody dared to plan a single thing.",
+      "start": 5.3382,
+      "end": 10.4752,
+      "gap": 0.544
+    },
+    {
+      "index": 2,
+      "key": "bakery_problem",
+      "text": "At the bakery, the baker stared at empty flour sacks. He couldn't guess how many loaves to make without knowing tomorrow.",
+      "start": 11.0192,
+      "end": 15.9344,
+      "gap": 0.576
+    },
+    {
+      "index": 3,
+      "key": "courier_office",
+      "text": "I'm Kite, the town courier. Inside my dusty office, my old brass paper-plane compass suddenly spun straight toward the clocktower.",
+      "start": 16.5104,
+      "end": 22.04,
+      "gap": 0.5599999999999999
+    },
+    {
+      "index": 4,
+      "key": "mina_clue",
+      "text": "Then my friend Mina burst in carrying a cracked golden gear tooth. She whispered, Something inside the tower is jammed.",
+      "start": 22.6,
+      "end": 27.4298,
+      "gap": 0.576
+    },
+    {
+      "index": 5,
+      "key": "compare_compass",
+      "text": "We held the golden tooth next to my compass. Its needle locked onto the metal and glowed warm amber.",
+      "start": 28.0058,
+      "end": 32.3066,
+      "gap": 0.544
+    },
+    {
+      "index": 6,
+      "key": "clock_bridge",
+      "text": "We raced across the stone clock bridge while blank calendar pages whipped past our boots in the cold night wind.",
+      "start": 32.8506,
+      "end": 37.3392,
+      "gap": 0.592
+    },
+    {
+      "index": 7,
+      "key": "gust_catch",
+      "text": "A huge gust nearly knocked Mina's satchel over the rail. I lunged forward and caught the strap with both hands.",
+      "start": 37.9312,
+      "end": 42.5904,
+      "gap": 0.576
+    },
+    {
+      "index": 8,
+      "key": "tower_door",
+      "text": "At the tower door, a heavy iron bar blocked the entrance. Mina pulled her side while I leaned my shoulder in.",
+      "start": 43.1664,
+      "end": 47.672,
+      "gap": 0.5599999999999999
+    },
+    {
+      "index": 9,
+      "key": "gear_vault",
+      "text": "Inside the gear vault, brass wheels loomed over our heads. One giant main gear sat frozen with a single missing tooth.",
+      "start": 48.232,
+      "end": 53.335,
+      "gap": 0.608
+    },
+    {
+      "index": 10,
+      "key": "insert_tooth",
+      "text": "We hoisted the golden tooth into place. It clicked in tightly, and the whole brass chamber groaned awake.",
+      "start": 53.943,
+      "end": 58.1926,
+      "gap": 0.576
+    },
+    {
+      "index": 11,
+      "key": "orin_stop",
+      "text": "Wait! Caretaker Orin hurried down the stairs waving a glowing lantern. Stop the gear before the midnight bell rings!",
+      "start": 58.7686,
+      "end": 63.6496,
+      "gap": 0.592
+    },
+    {
+      "index": 12,
+      "key": "belfry_climb",
+      "text": "We climbed up to the open bell platform overlooking the lantern-lit city. The clock hand trembled one inch from twelve.",
+      "start": 64.2416,
+      "end": 69.3104,
+      "gap": 0.608
+    },
+    {
+      "index": 13,
+      "key": "orin_truth",
+      "text": "Orin lowered his lantern and sighed. Years ago, a terrible storm scared everyone. I jammed the gear so nobody would worry about tomorrow.",
+      "start": 69.9184,
+      "end": 75.9942,
+      "gap": 0.64
+    },
+    {
+      "index": 14,
+      "key": "look_at_city",
+      "text": "I looked down at the quiet streets. Without tomorrow, the baker stopped dreaming, and kids stopped drawing chalk pictures.",
+      "start": 76.6342,
+      "end": 81.1738,
+      "gap": 0.592
+    },
+    {
+      "index": 15,
+      "key": "choice_moment",
+      "text": "Orin stepped beside the bell rope. If I let it ring, everyone will feel scared again. Mina said, Or brave enough to rebuild.",
+      "start": 81.7658,
+      "end": 86.92,
+      "gap": 0.624
+    },
+    {
+      "index": 16,
+      "key": "pull_rope",
+      "text": "All three of us grabbed the thick rope together and pulled hard. The giant bronze bell swung clear into the midnight sky.",
+      "start": 87.544,
+      "end": 92.647,
+      "gap": 0.64
+    },
+    {
+      "index": 17,
+      "key": "midnight_chime",
+      "text": "One deep chime echoed across every rooftop. Clocks snapped past eleven fifty-nine, and warm golden light flooded the square.",
+      "start": 93.287,
+      "end": 98.697,
+      "gap": 0.624
+    },
+    {
+      "index": 18,
+      "key": "tomorrow_plaza",
+      "text": "At sunrise, the blank calendar wasn't blank anymore. Kids covered the whole board with colorful chalk plans for a town picnic.",
+      "start": 99.321,
+      "end": 104.663,
+      "gap": 0.576
+    },
+    {
+      "index": 19,
+      "key": "payoff_end",
+      "text": "Orin set down his lantern beside a fresh basket of bread. Turns out, tomorrow wasn't scary. The city just missed its turn.",
+      "start": 105.239,
+      "end": 110.3418,
+      "gap": 0.44000000000000006
+    }
+  ],
+  "neutralLines": [
+    {
+      "index": 0,
+      "key": "blank_hook",
+      "text": "In this town, every morning the giant calendar wakes up completely blank! Nobody remembers the word tomorrow.",
+      "start": 0.15,
+      "end": 5.9527,
+      "gap": 0.72
+    },
+    {
+      "index": 1,
+      "key": "street_signs",
+      "text": "Every street sign just said TODAY. Every clock stopped at eleven fifty-nine, and nobody dared to plan a single thing.",
+      "start": 6.6727,
+      "end": 13.094,
+      "gap": 0.68
+    },
+    {
+      "index": 2,
+      "key": "bakery_problem",
+      "text": "At the bakery, the baker stared at empty flour sacks. He couldn't guess how many loaves to make without knowing tomorrow.",
+      "start": 13.774,
+      "end": 19.918,
+      "gap": 0.72
+    },
+    {
+      "index": 3,
+      "key": "courier_office",
+      "text": "I'm Kite, the town courier. Inside my dusty office, my old brass paper-plane compass suddenly spun straight toward the clocktower.",
+      "start": 20.638,
+      "end": 27.55,
+      "gap": 0.7
+    },
+    {
+      "index": 4,
+      "key": "mina_clue",
+      "text": "Then my friend Mina burst in carrying a cracked golden gear tooth. She whispered, Something inside the tower is jammed.",
+      "start": 28.25,
+      "end": 34.2873,
+      "gap": 0.72
+    },
+    {
+      "index": 5,
+      "key": "compare_compass",
+      "text": "We held the golden tooth next to my compass. Its needle locked onto the metal and glowed warm amber.",
+      "start": 35.0073,
+      "end": 40.3833,
+      "gap": 0.68
+    },
+    {
+      "index": 6,
+      "key": "clock_bridge",
+      "text": "We raced across the stone clock bridge while blank calendar pages whipped past our boots in the cold night wind.",
+      "start": 41.0633,
+      "end": 46.674,
+      "gap": 0.74
+    },
+    {
+      "index": 7,
+      "key": "gust_catch",
+      "text": "A huge gust nearly knocked Mina's satchel over the rail. I lunged forward and caught the strap with both hands.",
+      "start": 47.414,
+      "end": 53.238,
+      "gap": 0.72
+    },
+    {
+      "index": 8,
+      "key": "tower_door",
+      "text": "At the tower door, a heavy iron bar blocked the entrance. Mina pulled her side while I leaned my shoulder in.",
+      "start": 53.958,
+      "end": 59.59,
+      "gap": 0.7
+    },
+    {
+      "index": 9,
+      "key": "gear_vault",
+      "text": "Inside the gear vault, brass wheels loomed over our heads. One giant main gear sat frozen with a single missing tooth.",
+      "start": 60.29,
+      "end": 66.6687,
+      "gap": 0.76
+    },
+    {
+      "index": 10,
+      "key": "insert_tooth",
+      "text": "We hoisted the golden tooth into place. It clicked in tightly, and the whole brass chamber groaned awake.",
+      "start": 67.4287,
+      "end": 72.7407,
+      "gap": 0.72
+    },
+    {
+      "index": 11,
+      "key": "orin_stop",
+      "text": "Wait! Caretaker Orin hurried down the stairs waving a glowing lantern. Stop the gear before the midnight bell rings!",
+      "start": 73.4607,
+      "end": 79.562,
+      "gap": 0.74
+    },
+    {
+      "index": 12,
+      "key": "belfry_climb",
+      "text": "We climbed up to the open bell platform overlooking the lantern-lit city. The clock hand trembled one inch from twelve.",
+      "start": 80.302,
+      "end": 86.638,
+      "gap": 0.76
+    },
+    {
+      "index": 13,
+      "key": "orin_truth",
+      "text": "Orin lowered his lantern and sighed. Years ago, a terrible storm scared everyone. I jammed the gear so nobody would worry about tomorrow.",
+      "start": 87.398,
+      "end": 94.9927,
+      "gap": 0.8
+    },
+    {
+      "index": 14,
+      "key": "look_at_city",
+      "text": "I looked down at the quiet streets. Without tomorrow, the baker stopped dreaming, and kids stopped drawing chalk pictures.",
+      "start": 95.7927,
+      "end": 101.4673,
+      "gap": 0.74
+    },
+    {
+      "index": 15,
+      "key": "choice_moment",
+      "text": "Orin stepped beside the bell rope. If I let it ring, everyone will feel scared again. Mina said, Or brave enough to rebuild.",
+      "start": 102.2073,
+      "end": 108.65,
+      "gap": 0.78
+    },
+    {
+      "index": 16,
+      "key": "pull_rope",
+      "text": "All three of us grabbed the thick rope together and pulled hard. The giant bronze bell swung clear into the midnight sky.",
+      "start": 109.43,
+      "end": 115.8087,
+      "gap": 0.8
+    },
+    {
+      "index": 17,
+      "key": "midnight_chime",
+      "text": "One deep chime echoed across every rooftop. Clocks snapped past eleven fifty-nine, and warm golden light flooded the square.",
+      "start": 116.6087,
+      "end": 123.3713,
+      "gap": 0.78
+    },
+    {
+      "index": 18,
+      "key": "tomorrow_plaza",
+      "text": "At sunrise, the blank calendar wasn't blank anymore. Kids covered the whole board with colorful chalk plans for a town picnic.",
+      "start": 124.1513,
+      "end": 130.8287,
+      "gap": 0.72
+    },
+    {
+      "index": 19,
+      "key": "payoff_end",
+      "text": "Orin set down his lantern beside a fresh basket of bread. Turns out, tomorrow wasn't scary. The city just missed its turn.",
+      "start": 131.5487,
+      "end": 137.9273,
+      "gap": 0.55
+    }
+  ]
+}

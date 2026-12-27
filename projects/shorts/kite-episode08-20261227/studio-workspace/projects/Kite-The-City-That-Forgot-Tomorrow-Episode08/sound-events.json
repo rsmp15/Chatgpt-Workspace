@@ -1,0 +1,26 @@
+[
+  {
+    "t": 29.81,
+    "cue": "compass_lock"
+  },
+  {
+    "t": 40.33,
+    "cue": "satchel_catch"
+  },
+  {
+    "t": 45.17,
+    "cue": "door_bar"
+  },
+  {
+    "t": 55.84,
+    "cue": "gear_click_wake"
+  },
+  {
+    "t": 89.64,
+    "cue": "rope_pull"
+  },
+  {
+    "t": 93.64,
+    "cue": "midnight_bell_chime"
+  }
+]

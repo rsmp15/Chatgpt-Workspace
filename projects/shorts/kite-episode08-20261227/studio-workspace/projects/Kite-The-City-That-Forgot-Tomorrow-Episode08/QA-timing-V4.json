@@ -1,0 +1,12 @@
+{
+  "version": "V4_laSenu_60cuts",
+  "durationSec": 111.067,
+  "resolution": "720x1280",
+  "captureFps": 15,
+  "outputFps": 30,
+  "framesCaptured": 1666,
+  "masterSizeMB": 99.23,
+  "compactSizeMB": 33.05,
+  "blackDetectCount": 0,
+  "blackIntervals": []
+}

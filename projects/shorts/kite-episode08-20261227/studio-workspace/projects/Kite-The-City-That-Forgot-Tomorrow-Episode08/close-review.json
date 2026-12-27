@@ -1,0 +1,4 @@
+[
+  { "name": "save_place", "arguments": {} },
+  { "name": "close_place", "arguments": {} }
+]

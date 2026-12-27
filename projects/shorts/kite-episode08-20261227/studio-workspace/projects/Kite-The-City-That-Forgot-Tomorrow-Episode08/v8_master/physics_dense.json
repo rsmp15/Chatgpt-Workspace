@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "fingerprint": "ba8d2f6ea09ece0bc1370e02edce3ebcf4efbcdb5a218910716b6e59e94da1d0",
+  "frames": 3332,
+  "adjustments": 3475,
+  "unresolvedCount": 0,
+  "unresolved": [],
+  "maxHeadTilt": 2.385811133765802,
+  "maxJointGap": 2.15791860682657e-05
+}

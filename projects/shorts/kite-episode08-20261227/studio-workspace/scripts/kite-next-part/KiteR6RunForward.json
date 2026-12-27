@@ -1,0 +1,272 @@
+{
+  "name": "KiteR6RunForward",
+  "rig": "R6",
+  "loop": true,
+  "priority": "Movement",
+  "easing": {
+    "style": "CubicV2",
+    "direction": "InOut"
+  },
+  "keyframes": [
+    {
+      "time": 0.0,
+      "joints": {
+        "Root": {
+          "position": [
+            0,
+            0.125,
+            0
+          ],
+          "rotation": [
+            -7,
+            0,
+            0
+          ]
+        },
+        "Neck": {
+          "rotation": [
+            7,
+            0,
+            0
+          ]
+        },
+        "LeftHip": {
+          "aim": [
+            -0.04,
+            -1,
+            0.62
+          ]
+        },
+        "RightHip": {
+          "aim": [
+            0.04,
+            -1,
+            -0.62
+          ]
+        },
+        "LeftShoulder": {
+          "aim": [
+            -0.14,
+            -1,
+            0.08
+          ]
+        },
+        "RightShoulder": {
+          "aim": [
+            0.14,
+            -1,
+            0.6
+          ]
+        }
+      }
+    },
+    {
+      "time": 0.16666666666666666,
+      "joints": {
+        "Root": {
+          "position": [
+            0,
+            0.065,
+            0
+          ],
+          "rotation": [
+            -7,
+            0,
+            0
+          ]
+        },
+        "Neck": {
+          "rotation": [
+            7,
+            0,
+            0
+          ]
+        },
+        "LeftHip": {
+          "aim": [
+            -0.04,
+            -1,
+            -0.04
+          ]
+        },
+        "RightHip": {
+          "aim": [
+            0.04,
+            -1,
+            0.04
+          ]
+        },
+        "LeftShoulder": {
+          "aim": [
+            -0.14,
+            -1,
+            0.3
+          ]
+        },
+        "RightShoulder": {
+          "aim": [
+            0.14,
+            -1,
+            0.3
+          ]
+        }
+      }
+    },
+    {
+      "time": 0.3333333333333333,
+      "joints": {
+        "Root": {
+          "position": [
+            0,
+            0.125,
+            0
+          ],
+          "rotation": [
+            -7,
+            0,
+            0
+          ]
+        },
+        "Neck": {
+          "rotation": [
+            7,
+            0,
+            0
+          ]
+        },
+        "LeftHip": {
+          "aim": [
+            -0.04,
+            -1,
+            -0.62
+          ]
+        },
+        "RightHip": {
+          "aim": [
+            0.04,
+            -1,
+            0.62
+          ]
+        },
+        "LeftShoulder": {
+          "aim": [
+            -0.14,
+            -1,
+            0.6
+          ]
+        },
+        "RightShoulder": {
+          "aim": [
+            0.14,
+            -1,
+            0.08
+          ]
+        }
+      }
+    },
+    {
+      "time": 0.5,
+      "joints": {
+        "Root": {
+          "position": [
+            0,
+            0.065,
+            0
+          ],
+          "rotation": [
+            -7,
+            0,
+            0
+          ]
+        },
+        "Neck": {
+          "rotation": [
+            7,
+            0,
+            0
+          ]
+        },
+        "LeftHip": {
+          "aim": [
+            -0.04,
+            -1,
+            0.04
+          ]
+        },
+        "RightHip": {
+          "aim": [
+            0.04,
+            -1,
+            -0.04
+          ]
+        },
+        "LeftShoulder": {
+          "aim": [
+            -0.14,
+            -1,
+            0.3
+          ]
+        },
+        "RightShoulder": {
+          "aim": [
+            0.14,
+            -1,
+            0.3
+          ]
+        }
+      }
+    },
+    {
+      "time": 0.6666666666666666,
+      "joints": {
+        "Root": {
+          "position": [
+            0,
+            0.125,
+            0
+          ],
+          "rotation": [
+            -7,
+            0,
+            0
+          ]
+        },
+        "Neck": {
+          "rotation": [
+            7,
+            0,
+            0
+          ]
+        },
+        "LeftHip": {
+          "aim": [
+            -0.04,
+            -1,
+            0.62
+          ]
+        },
+        "RightHip": {
+          "aim": [
+            0.04,
+            -1,
+            -0.62
+          ]
+        },
+        "LeftShoulder": {
+          "aim": [
+            -0.14,
+            -1,
+            0.08
+          ]
+        },
+        "RightShoulder": {
+          "aim": [
+            0.14,
+            -1,
+            0.6
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1509 @@
+{
+  "source_layout": "studio-workspace/",
+  "created": "2026-12-27 IST",
+  "files": [
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Align-Episode08-Voice.py",
+      "bytes": 1495,
+      "sha256": "8226b7b842db59717753afa59728cbc8db0c9927098c745e864fd10b215fa220",
+      "original_sha256": "8226b7b842db59717753afa59728cbc8db0c9927098c745e864fd10b215fa220",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Assemble-Episode08-V2.py",
+      "bytes": 4519,
+      "sha256": "e062f1ed24ade16221e5a8a9f37b57bd0c8a65315516a3de96c66442cecbd8c5",
+      "original_sha256": "e062f1ed24ade16221e5a8a9f37b57bd0c8a65315516a3de96c66442cecbd8c5",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Assemble-Episode08-V3.py",
+      "bytes": 4164,
+      "sha256": "a3a94426479e08fd3a58237d28e2bbff4d9edaa2f5bb96eb5f97f864dd9a3de5",
+      "original_sha256": "a3a94426479e08fd3a58237d28e2bbff4d9edaa2f5bb96eb5f97f864dd9a3de5",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Assemble-Episode08.py",
+      "bytes": 4532,
+      "sha256": "5725edec906edd5cff265380f41ca5a2fd7959549ab9f1d2211364963a8fb998",
+      "original_sha256": "5725edec906edd5cff265380f41ca5a2fd7959549ab9f1d2211364963a8fb998",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/audio-mix-metrics.json",
+      "bytes": 525,
+      "sha256": "f16e7636e12fe5876f41ce0f6a3ccaa65456bcd9960bcb9af770ce4c9b485589",
+      "original_sha256": "f16e7636e12fe5876f41ce0f6a3ccaa65456bcd9960bcb9af770ce4c9b485589",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Build-E08-V3-RealAssets.luau",
+      "bytes": 5854,
+      "sha256": "0a0cb4325a8837b6fa737fb8b4af1bfc87a663bea5e824921eaa0c665690f961",
+      "original_sha256": "0a0cb4325a8837b6fa737fb8b4af1bfc87a663bea5e824921eaa0c665690f961",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Build-Episode08-Audio.py",
+      "bytes": 4319,
+      "sha256": "6f8477633b5d5e775e00eccb483bb8a7ab018a05098950a43b61dda9f3add539",
+      "original_sha256": "6f8477633b5d5e775e00eccb483bb8a7ab018a05098950a43b61dda9f3add539",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Build-Episode08-Captions.py",
+      "bytes": 2614,
+      "sha256": "6850555fe36a41b20adcb2f8584282124e35b1906fd936249661aa1cc396e602",
+      "original_sha256": "6850555fe36a41b20adcb2f8584282124e35b1906fd936249661aa1cc396e602",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Build-Episode08-Captures.py",
+      "bytes": 5136,
+      "sha256": "d31ae569160f03118e75bf73415435b1b03ae3c77b9783e3adf35c8ea45fab89",
+      "original_sha256": "d31ae569160f03118e75bf73415435b1b03ae3c77b9783e3adf35c8ea45fab89",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Build-Episode08-Voice.py",
+      "bytes": 4071,
+      "sha256": "9dbf0816019b28d831f16d2cdd02ad61f5696c7a18e8142002686ab4546d1fcb",
+      "original_sha256": "b4169b341db5091909bb455b37635decef0373e0caa14b1fe7e2d5bbda443753",
+      "changes": [
+        "operator must set KITE_VOICE_MODEL_DIR to approved local model directory"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Build-Episode08-Worlds.luau",
+      "bytes": 6744,
+      "sha256": "86296ca423b8c214607e32acdf373e4e5e9cfdedc35a11ac1db629875709ed4c",
+      "original_sha256": "86296ca423b8c214607e32acdf373e4e5e9cfdedc35a11ac1db629875709ed4c",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/build-v3.json",
+      "bytes": 6408,
+      "sha256": "a787a2efce4f166b62a3e52570c30b3158ca1d5c9beb6849126efc5757d1eb67",
+      "original_sha256": "a787a2efce4f166b62a3e52570c30b3158ca1d5c9beb6849126efc5757d1eb67",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/captions.ass",
+      "bytes": 26995,
+      "sha256": "f1d842c65d576bea93da626f6312587d9cd0de460e3846a90647fcfefc875da8",
+      "original_sha256": "f1d842c65d576bea93da626f6312587d9cd0de460e3846a90647fcfefc875da8",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/capture-a.json",
+      "bytes": 3599,
+      "sha256": "26b9082768a19974ccd8e69120ea671b1f2e34198aa533d90ccf1cbe6feaa13f",
+      "original_sha256": "26b9082768a19974ccd8e69120ea671b1f2e34198aa533d90ccf1cbe6feaa13f",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/capture-b.json",
+      "bytes": 3601,
+      "sha256": "805efab660bdcbdca42b88a5cb346e3a6fab211ca8e49b5081d539e64e9b9d49",
+      "original_sha256": "805efab660bdcbdca42b88a5cb346e3a6fab211ca8e49b5081d539e64e9b9d49",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/capture-c.json",
+      "bytes": 3601,
+      "sha256": "b629bd68093e90ee38ff4e2e0e63a6f5267d5640d542c3df5f434200ae54c314",
+      "original_sha256": "b629bd68093e90ee38ff4e2e0e63a6f5267d5640d542c3df5f434200ae54c314",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/capture-d.json",
+      "bytes": 3601,
+      "sha256": "310b7fd8414434a18cdc4910a62095836832f7f628f3e40453654ffbbc2039e1",
+      "original_sha256": "310b7fd8414434a18cdc4910a62095836832f7f628f3e40453654ffbbc2039e1",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/capture-e.json",
+      "bytes": 3602,
+      "sha256": "ef8ae09c55e2a41f46c4e26f75d1cddd69a31463aee69edc3fcafbe40d2554ef",
+      "original_sha256": "ef8ae09c55e2a41f46c4e26f75d1cddd69a31463aee69edc3fcafbe40d2554ef",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/capture-f.json",
+      "bytes": 3604,
+      "sha256": "e5f0b6ca940e23acacad8176dc9673f58e2d9bf039f6cc947e12e350dcc9db6d",
+      "original_sha256": "e5f0b6ca940e23acacad8176dc9673f58e2d9bf039f6cc947e12e350dcc9db6d",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/clean-e08.json",
+      "bytes": 2262,
+      "sha256": "e318c9560914ad1b80c1925cdf35ca7391f0ec1e7936dab0b70f736f8ed529fb",
+      "original_sha256": "e318c9560914ad1b80c1925cdf35ca7391f0ec1e7936dab0b70f736f8ed529fb",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/close-review.json",
+      "bytes": 94,
+      "sha256": "f4eebd4d624e862e8e29c80d0b0416c77dd426db8ec07835178dce795ee50c16",
+      "original_sha256": "f4eebd4d624e862e8e29c80d0b0416c77dd426db8ec07835178dce795ee50c16",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-Director-V2.client.luau",
+      "bytes": 23275,
+      "sha256": "e6d943d59b685f3ecbab76a5e8d70b723b6add9ecdc1808040ee7d9dd216b014",
+      "original_sha256": "e6d943d59b685f3ecbab76a5e8d70b723b6add9ecdc1808040ee7d9dd216b014",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-Director.client.luau",
+      "bytes": 12436,
+      "sha256": "471d1c1516c44a1d874baa8cc8d3167a10fade2604eb71ebc98d204a570f390a",
+      "original_sha256": "471d1c1516c44a1d874baa8cc8d3167a10fade2604eb71ebc98d204a570f390a",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-Director.template.luau",
+      "bytes": 4259,
+      "sha256": "16e6e6ba74df2c5332bb6341d2fb13e27c2a1d8902399e8d653c3859bac4e5d5",
+      "original_sha256": "16e6e6ba74df2c5332bb6341d2fb13e27c2a1d8902399e8d653c3859bac4e5d5",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-V3-Director.client.luau",
+      "bytes": 20534,
+      "sha256": "da613bd054584a00a0702acd0c6a72057d81f9f8b3a45df7aa815acadfc6e004",
+      "original_sha256": "da613bd054584a00a0702acd0c6a72057d81f9f8b3a45df7aa815acadfc6e004",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Fix-E08-V3-World.luau",
+      "bytes": 2047,
+      "sha256": "b5e3cf1e9708c70f573f4fcae714e6090d9a6d201a28eaf64263d85a9eb9b3d9",
+      "original_sha256": "b5e3cf1e9708c70f573f4fcae714e6090d9a6d201a28eaf64263d85a9eb9b3d9",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/fix-v3.json",
+      "bytes": 2417,
+      "sha256": "7da30598482a7273e7399ff1fe3b930b5895826967be4520667c6211a12594c3",
+      "original_sha256": "7da30598482a7273e7399ff1fe3b930b5895826967be4520667c6211a12594c3",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Generate-Episode08-Director-V2.py",
+      "bytes": 16318,
+      "sha256": "4e00a5a2db9aa8a055734d185a6d0cadd0f4259d7fc5eccb1b7d5348a9f3f1e3",
+      "original_sha256": "4e00a5a2db9aa8a055734d185a6d0cadd0f4259d7fc5eccb1b7d5348a9f3f1e3",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Generate-Episode08-Director-V3.py",
+      "bytes": 17325,
+      "sha256": "dd7c55e07bced29570d097e28a2950f4c4a6c4b8d4a0cd6be03225d21cf57a8b",
+      "original_sha256": "dd7c55e07bced29570d097e28a2950f4c4a6c4b8d4a0cd6be03225d21cf57a8b",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Generate-Episode08-Director.py",
+      "bytes": 12316,
+      "sha256": "2eafd195228f4e8b994480f803d1db6bf4440107561cd035499f07bad9f8c24d",
+      "original_sha256": "2eafd195228f4e8b994480f803d1db6bf4440107561cd035499f07bad9f8c24d",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Harvest.py",
+      "bytes": 725,
+      "sha256": "95d7f867de232ddc5830545644227e0669fcc2d48b77452687b3a47ea8c1909f",
+      "original_sha256": "95d7f867de232ddc5830545644227e0669fcc2d48b77452687b3a47ea8c1909f",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/insert-assets.json",
+      "bytes": 775,
+      "sha256": "f6385835cb6e20ffbc839edd4d6c904a62a7057e6001a8c93f9c66dc527e09cb",
+      "original_sha256": "f6385835cb6e20ffbc839edd4d6c904a62a7057e6001a8c93f9c66dc527e09cb",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/inspect-e08.json",
+      "bytes": 844,
+      "sha256": "47ce9ddc4f9e1ed17263bdb1414ca51017246ed927e87d744fdf3a71a866bf5b",
+      "original_sha256": "47ce9ddc4f9e1ed17263bdb1414ca51017246ed927e87d744fdf3a71a866bf5b",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/install-dir-v2.json",
+      "bytes": 24314,
+      "sha256": "17c5297eea87f529a04f14334c5121ebf85cfa385c2f3e7ea5cf88acbaceacbc",
+      "original_sha256": "17c5297eea87f529a04f14334c5121ebf85cfa385c2f3e7ea5cf88acbaceacbc",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/install-dir-v3-fix.json",
+      "bytes": 21478,
+      "sha256": "02b7ece0a434e2fed6d820be02d61d7e525263d31ae0e1097f1150f4881000b4",
+      "original_sha256": "02b7ece0a434e2fed6d820be02d61d7e525263d31ae0e1097f1150f4881000b4",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/install-dir-v3.json",
+      "bytes": 21959,
+      "sha256": "639a268d7be8bdcf8a86468a0fd63743934e50819d6364651878f94e5673e485",
+      "original_sha256": "639a268d7be8bdcf8a86468a0fd63743934e50819d6364651878f94e5673e485",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/install-e08.json",
+      "bytes": 20783,
+      "sha256": "fe519d06c8c622223e32fab383dc225d09e261414a5a465b4fbdb510e901d6fb",
+      "original_sha256": "fe519d06c8c622223e32fab383dc225d09e261414a5a465b4fbdb510e901d6fb",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Make-Install-JSON.py",
+      "bytes": 1234,
+      "sha256": "d4524525fb921d9ce431e316d496dd08554bdc9d2b2d493b79967a5ad7c53db6",
+      "original_sha256": "d4524525fb921d9ce431e316d496dd08554bdc9d2b2d493b79967a5ad7c53db6",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Make-Install-V3-Fix.py",
+      "bytes": 750,
+      "sha256": "35761ebf874a9a2912fb41c828a57580755624256f579975a127bbcbe9fe7776",
+      "original_sha256": "35761ebf874a9a2912fb41c828a57580755624256f579975a127bbcbe9fe7776",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/native-a-manifest.json",
+      "bytes": 463,
+      "sha256": "4df87cfb662f20c08a296510ac323af1b8b0fca6bf1df4f8a061355f0c32b086",
+      "original_sha256": "4df87cfb662f20c08a296510ac323af1b8b0fca6bf1df4f8a061355f0c32b086",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/native-a-pts.json",
+      "bytes": 14006,
+      "sha256": "a892189dbb289f00bdcb9af9ee9382f94707a51e4d8dc8bdde5a4e9c0278ee93",
+      "original_sha256": "a892189dbb289f00bdcb9af9ee9382f94707a51e4d8dc8bdde5a4e9c0278ee93",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/native-b-manifest.json",
+      "bytes": 463,
+      "sha256": "8f7f2fac2118fdde10701dfa79f8d05685b191d0a90f8e9b926f38d200a01a3d",
+      "original_sha256": "8f7f2fac2118fdde10701dfa79f8d05685b191d0a90f8e9b926f38d200a01a3d",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/native-b-pts.json",
+      "bytes": 13521,
+      "sha256": "642ea0d4d134b7f839489a2557c2258bb1ff3afb20243519da8fa5086ac5e4cc",
+      "original_sha256": "642ea0d4d134b7f839489a2557c2258bb1ff3afb20243519da8fa5086ac5e4cc",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/native-c-manifest.json",
+      "bytes": 463,
+      "sha256": "ce62f00128ff7a5b082f5999576318e2badfdbc676837a8ca64426e8396f5d15",
+      "original_sha256": "ce62f00128ff7a5b082f5999576318e2badfdbc676837a8ca64426e8396f5d15",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/native-c-pts.json",
+      "bytes": 19467,
+      "sha256": "21a81b168c0227257cda7c03337b6f6f9a1df0e1a4f67b62fedd5fef71f230b8",
+      "original_sha256": "21a81b168c0227257cda7c03337b6f6f9a1df0e1a4f67b62fedd5fef71f230b8",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/native-d-manifest.json",
+      "bytes": 463,
+      "sha256": "fade88b823b3e3203de6dd08d95e09a335a6e1f4965449feb40b9b94c5a0e02a",
+      "original_sha256": "fade88b823b3e3203de6dd08d95e09a335a6e1f4965449feb40b9b94c5a0e02a",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/native-d-pts.json",
+      "bytes": 20563,
+      "sha256": "caf05a2a97ec292f9b8ef232ae66db4a1f917ee7ce6e39fae8886ed4fba7f695",
+      "original_sha256": "caf05a2a97ec292f9b8ef232ae66db4a1f917ee7ce6e39fae8886ed4fba7f695",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/native-e-manifest.json",
+      "bytes": 463,
+      "sha256": "e8037537cbf9455f16d3db6520d3433c608731cd3919b549d0f39bf5a70c88bb",
+      "original_sha256": "e8037537cbf9455f16d3db6520d3433c608731cd3919b549d0f39bf5a70c88bb",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/native-e-pts.json",
+      "bytes": 20528,
+      "sha256": "a1e5543da625bd4211572d5d32db8e35e6351975b4a8c882891d9d06f8ba4be4",
+      "original_sha256": "a1e5543da625bd4211572d5d32db8e35e6351975b4a8c882891d9d06f8ba4be4",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/native-f-manifest.json",
+      "bytes": 463,
+      "sha256": "ee8b9f42d03cce24c6f1cb29d34f6c532f2df89b7b8f079cce43ec25455bd198",
+      "original_sha256": "ee8b9f42d03cce24c6f1cb29d34f6c532f2df89b7b8f079cce43ec25455bd198",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/native-f-pts.json",
+      "bytes": 7505,
+      "sha256": "b9b7feabc0a97a54b592cf5d41282b3ba0119c5c0fb1edfcc47f7fe9ecd9861d",
+      "original_sha256": "b9b7feabc0a97a54b592cf5d41282b3ba0119c5c0fb1edfcc47f7fe9ecd9861d",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/neutral-word-alignment.json",
+      "bytes": 43602,
+      "sha256": "5c3d662fbd11224cd45d769bec31dc12b56bfd5e585bf1c5b06d08218a86a425",
+      "original_sha256": "5c3d662fbd11224cd45d769bec31dc12b56bfd5e585bf1c5b06d08218a86a425",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/open-e08.json",
+      "bytes": 136,
+      "sha256": "a5c402e8d66ecc7ec049d7858d4171a71dc8c1b12f43cf4181eb0b54ca6417c6",
+      "original_sha256": "18fa7c600aa8662689812cc9349062fd4cd5b821cf57be129842e58d65ca8ae5",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/parse_assets.py",
+      "bytes": 603,
+      "sha256": "521bfed1b253a32fecbea6625b4a865de0ed004f851303058ad5d84426a14cf9",
+      "original_sha256": "2d3636b756bbcaf4e30ead539edc975645166b46fd0478a38d895dbd354794b4",
+      "changes": [
+        "project-relative source path"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/QA-REPORT-V2.md",
+      "bytes": 2245,
+      "sha256": "73d7c508680d45cc76a9f1ff609d28e90fa06b601a39c9ee923d22a7b53203e4",
+      "original_sha256": "73d7c508680d45cc76a9f1ff609d28e90fa06b601a39c9ee923d22a7b53203e4",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/QA-REPORT.md",
+      "bytes": 2883,
+      "sha256": "a5743a0910cf1fd5e81567cadb400ccffc0fe62a7490b691c71683240c650db9",
+      "original_sha256": "a5743a0910cf1fd5e81567cadb400ccffc0fe62a7490b691c71683240c650db9",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/QA-timing-V3.json",
+      "bytes": 922,
+      "sha256": "daf6e05995c29d0073b2431674ce02698a40fb77256c6f28d95e083283a9928a",
+      "original_sha256": "daf6e05995c29d0073b2431674ce02698a40fb77256c6f28d95e083283a9928a",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/QA-timing-V4.json",
+      "bytes": 265,
+      "sha256": "6a2e8eac766706f7d9c27eebb0f2f0f5603edbb4f6737e17e6ddaa0830228218",
+      "original_sha256": "6a2e8eac766706f7d9c27eebb0f2f0f5603edbb4f6737e17e6ddaa0830228218",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/QA-timing-V5.json",
+      "bytes": 444,
+      "sha256": "5440c09c039fcc1f1204c57f12e6e893076933cfa531fba29b0265dd8acb821d",
+      "original_sha256": "a2d1ab21bb1bc19e91023c3d34867b93ca7d3c8a4dda94f8631cd953289411dc",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/QA-timing.json",
+      "bytes": 1132,
+      "sha256": "7dd6d1369c289d7fc81760b520771143dd66ea0aa9a0f2af3e68d7911ec317c0",
+      "original_sha256": "7dd6d1369c289d7fc81760b520771143dd66ea0aa9a0f2af3e68d7911ec317c0",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/QA-V6-FULL-AUDIT.json",
+      "bytes": 902,
+      "sha256": "8ac5bdd5cb89f114dcf50a4be92c8e0cbc83b008394100ef30206586833347e5",
+      "original_sha256": "8ae34dc656dad8e5321b65d7c3a3665c607607f7c484e0ca75b1150f53e781be",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/README.md",
+      "bytes": 2344,
+      "sha256": "62a95da21097ca79f3a66898b3b1302b41e929759184548e61acdccf273bf953",
+      "original_sha256": "62a95da21097ca79f3a66898b3b1302b41e929759184548e61acdccf273bf953",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Rebuild-Episode08-V2.luau",
+      "bytes": 18782,
+      "sha256": "1388a7506cfbe1d8e9c4e8fb533b639e717b091b6a9af9730fcb2a4c7d8797b4",
+      "original_sha256": "1388a7506cfbe1d8e9c4e8fb533b639e717b091b6a9af9730fcb2a4c7d8797b4",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/rebuild-v2.json",
+      "bytes": 19726,
+      "sha256": "fbd7df5a1fc5b55dea4dafc7d93c3ef24347c1d2de3b8f99eaeb9d41e5a93cd0",
+      "original_sha256": "fbd7df5a1fc5b55dea4dafc7d93c3ef24347c1d2de3b8f99eaeb9d41e5a93cd0",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Run-Episode08-Captures.ps1",
+      "bytes": 591,
+      "sha256": "9e58f1f2132fd5287810100d0de796cc5005b80cc4cc56e1b1191611a0153bfd",
+      "original_sha256": "7ca112018f9e875b2f115e09307a5616b3459031bf5de15596ed4f4bfc7c444e",
+      "changes": [
+        "project-relative execution path"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/sanitize-assets.json",
+      "bytes": 1250,
+      "sha256": "024deff37178fc5bc3cef71912daa4b7f1859e768b32efbcd705a98e371d0e1a",
+      "original_sha256": "024deff37178fc5bc3cef71912daa4b7f1859e768b32efbcd705a98e371d0e1a",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Sanitize-Assets.luau",
+      "bytes": 1004,
+      "sha256": "d43314df35061bdb1e087acd3a664aaf2ab68d2aab5f78a3e6ebe33589563d32",
+      "original_sha256": "d43314df35061bdb1e087acd3a664aaf2ab68d2aab5f78a3e6ebe33589563d32",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/SCRIPT.txt",
+      "bytes": 2430,
+      "sha256": "5c217a83209dfd9dc9739f2de61fddb17865ece48bcbd87bff80cb96c144831e",
+      "original_sha256": "5c217a83209dfd9dc9739f2de61fddb17865ece48bcbd87bff80cb96c144831e",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/search-assets.json",
+      "bytes": 895,
+      "sha256": "abf696da6657a099eaab4d0cec6560c6d0650bae7f02028c5fd9d551b4cc8a68",
+      "original_sha256": "abf696da6657a099eaab4d0cec6560c6d0650bae7f02028c5fd9d551b4cc8a68",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/shot-v3.json",
+      "bytes": 183,
+      "sha256": "ab0afbc9ee5652c6c387fa7ceccb6ed8109837e450febd9f270d6e06bca8c3a9",
+      "original_sha256": "ab0afbc9ee5652c6c387fa7ceccb6ed8109837e450febd9f270d6e06bca8c3a9",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/sound-events.json",
+      "bytes": 337,
+      "sha256": "fa0747b142636bc98a3b57e7830b207812ac23345504a7fa5ee8b15d1ed810ef",
+      "original_sha256": "fa0747b142636bc98a3b57e7830b207812ac23345504a7fa5ee8b15d1ed810ef",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/stop-play.json",
+      "bytes": 64,
+      "sha256": "90e7625e3d0f832cbb5df57fe147b5c955cbc231015aef6ad84c4b7fe6cc40ec",
+      "original_sha256": "90e7625e3d0f832cbb5df57fe147b5c955cbc231015aef6ad84c4b7fe6cc40ec",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/STORY.json",
+      "bytes": 4046,
+      "sha256": "4cbfb5461902e3b464470fd93457968d52fc436b58826f7d5e91177c08025b34",
+      "original_sha256": "4cbfb5461902e3b464470fd93457968d52fc436b58826f7d5e91177c08025b34",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/STORYBOARD.md",
+      "bytes": 3877,
+      "sha256": "70903dbcf6f31fb07915e2a7c56db4fe9463733c2804037036788b25a16e9fa9",
+      "original_sha256": "70903dbcf6f31fb07915e2a7c56db4fe9463733c2804037036788b25a16e9fa9",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/StudioMCP-Curated.py",
+      "bytes": 3247,
+      "sha256": "212ab4198bae0c3351cd3b0968031babab200f1bbd78265f5851582d582df2c2",
+      "original_sha256": "212ab4198bae0c3351cd3b0968031babab200f1bbd78265f5851582d582df2c2",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/timeline-episode08.json",
+      "bytes": 16973,
+      "sha256": "02841e8e24b845818128e1e3355a9f884d00dd2d2d9c43906b5e417f5d95cae7",
+      "original_sha256": "02841e8e24b845818128e1e3355a9f884d00dd2d2d9c43906b5e417f5d95cae7",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Vista-Check.luau",
+      "bytes": 1823,
+      "sha256": "0eb279905ab656be79d12165c36cdf30c333763045199b99869441429d47e7af",
+      "original_sha256": "0eb279905ab656be79d12165c36cdf30c333763045199b99869441429d47e7af",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/vista.json",
+      "bytes": 2147,
+      "sha256": "8d01b236cc13a77e60a337bd2e1e385905faa55fa5ea66cd67c7859b3e8ee4c8",
+      "original_sha256": "8d01b236cc13a77e60a337bd2e1e385905faa55fa5ea66cd67c7859b3e8ee4c8",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/voice-recipe-metrics.json",
+      "bytes": 633,
+      "sha256": "c33491002c2cc02172f14e886f78dd7c52034f3768333159298b4c1204935423",
+      "original_sha256": "c33491002c2cc02172f14e886f78dd7c52034f3768333159298b4c1204935423",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/voice-timeline.json",
+      "bytes": 11522,
+      "sha256": "20bc28ad00dfc3dd1d31a652e342e7f7eb43489d414544913c55ff39d4065b28",
+      "original_sha256": "20bc28ad00dfc3dd1d31a652e342e7f7eb43489d414544913c55ff39d4065b28",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/voice_roblox.ps1",
+      "bytes": 418,
+      "sha256": "b1ca0d0e6a224c8895c2aad44e9814dad585c7e1bc8c51d4b353973f599fb813",
+      "original_sha256": "b1ca0d0e6a224c8895c2aad44e9814dad585c7e1bc8c51d4b353973f599fb813",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/word-alignment.json",
+      "bytes": 43431,
+      "sha256": "498fd5ad8a06ac8e19da05d6937b1a98ffed99a0b5a59c9c0cf60fa58a9e3f81",
+      "original_sha256": "498fd5ad8a06ac8e19da05d6937b1a98ffed99a0b5a59c9c0cf60fa58a9e3f81",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/assemble_full_v4.py",
+      "bytes": 2590,
+      "sha256": "0380bdae712605e5a5ea5d9fb11d7aa4b9529d835ed9640427e6dfd992935f28",
+      "original_sha256": "0380bdae712605e5a5ea5d9fb11d7aa4b9529d835ed9640427e6dfd992935f28",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/assemble_place1.py",
+      "bytes": 3176,
+      "sha256": "006659c964755ef08aa639d5e0da5070fc9199eb0333a817d7da7cd74bbbfbfa",
+      "original_sha256": "006659c964755ef08aa639d5e0da5070fc9199eb0333a817d7da7cd74bbbfbfa",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/audit.luau",
+      "bytes": 2499,
+      "sha256": "3e6f0f9f0fe198e2cf9402095881bcc8d2a7a587c620e6ee3f9ca9bdfd0b830d",
+      "original_sha256": "3e6f0f9f0fe198e2cf9402095881bcc8d2a7a587c620e6ee3f9ca9bdfd0b830d",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/audit_cmds.json",
+      "bytes": 2892,
+      "sha256": "e002c08fe8d3bd79dcc78a85f4c9267cc6571cd99af4e03ab24cfa566a5d2e80",
+      "original_sha256": "d0450fcdb3b569042c1df39fc85d4cc7ee65c190c0b88b11a17229fe5aa2400d",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/build_full_world.luau",
+      "bytes": 14487,
+      "sha256": "8cd7f1794662cce3b6853e9d8237ca7298e587fb79f3b6e0273a943de6084d00",
+      "original_sha256": "8cd7f1794662cce3b6853e9d8237ca7298e587fb79f3b6e0273a943de6084d00",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/build_measure.json",
+      "bytes": 22878,
+      "sha256": "bbd45980e28c11a529a6733a2698861b16a2521c7dda46b0bd864e8ac74e2e8a",
+      "original_sha256": "bbd45980e28c11a529a6733a2698861b16a2521c7dda46b0bd864e8ac74e2e8a",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/build_place1.luau",
+      "bytes": 10967,
+      "sha256": "bbc70e897d0c2d625327bbb8d72924ae9f576f400f1630224943e856fd8b3df5",
+      "original_sha256": "bbc70e897d0c2d625327bbb8d72924ae9f576f400f1630224943e856fd8b3df5",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/capture_full_sheet.py",
+      "bytes": 3153,
+      "sha256": "dcb4f3c21e63c198a8eb215ece8b6e07fe2a6d2c173375aff71104ecb255e573",
+      "original_sha256": "dcb4f3c21e63c198a8eb215ece8b6e07fe2a6d2c173375aff71104ecb255e573",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/capture_place1_stills.py",
+      "bytes": 3281,
+      "sha256": "1a9f493f2489e53b497e239d96300517b9984cb7bc439d1833e74ddd1ce47f36",
+      "original_sha256": "1a9f493f2489e53b497e239d96300517b9984cb7bc439d1833e74ddd1ce47f36",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/frame_full.luau",
+      "bytes": 33444,
+      "sha256": "258b0a8a9e4cbf06016fa8d71268864c79009d79e849c1a0d5307996c608918e",
+      "original_sha256": "258b0a8a9e4cbf06016fa8d71268864c79009d79e849c1a0d5307996c608918e",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/frame_place1.luau",
+      "bytes": 10511,
+      "sha256": "be62c659a2c3614f1fcc420b06e6df99356e37b77d02171b629969f152cbbea4",
+      "original_sha256": "be62c659a2c3614f1fcc420b06e6df99356e37b77d02171b629969f152cbbea4",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/full_stills_cmds.json",
+      "bytes": 54390,
+      "sha256": "1f5ee24569ea73df0082eccc4dc14b9ad1d3f0b7d58c1726a09431d979e1d60a",
+      "original_sha256": "8b6bd95170c27a2e02c806a5622baeb00a24105df061e38fa096e383e4b29d33",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/generate_full_director.py",
+      "bytes": 26196,
+      "sha256": "25a817829a7e872bd2cef6f6a05107b1e99be155c0f4f62c41cadd98015df262",
+      "original_sha256": "25a817829a7e872bd2cef6f6a05107b1e99be155c0f4f62c41cadd98015df262",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/ins_cottage.json",
+      "bytes": 936,
+      "sha256": "5e639a632650bd1c2bc2ca9e19d0a0df0fb086cf535bd3f7d396ed5074fe4288",
+      "original_sha256": "5e639a632650bd1c2bc2ca9e19d0a0df0fb086cf535bd3f7d396ed5074fe4288",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/insert_props.json",
+      "bytes": 12008,
+      "sha256": "7835af522ac65008239ef4a41768c4ea8d3e8bf7d5145bf4fbb925494b252d3c",
+      "original_sha256": "7835af522ac65008239ef4a41768c4ea8d3e8bf7d5145bf4fbb925494b252d3c",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/insert_props.py",
+      "bytes": 2845,
+      "sha256": "7d51ddca4ed865cbf61adc3e4c2593c771caeb05f4224a333dcbc4e27bd92157",
+      "original_sha256": "7d51ddca4ed865cbf61adc3e4c2593c771caeb05f4224a333dcbc4e27bd92157",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/inv_assets.json",
+      "bytes": 1004,
+      "sha256": "d275cb29a0e8b90c73b6e975ed0ab74c1182857d026c3ec5d5f1b99540872d35",
+      "original_sha256": "d275cb29a0e8b90c73b6e975ed0ab74c1182857d026c3ec5d5f1b99540872d35",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/inv_assets.luau",
+      "bytes": 883,
+      "sha256": "f05b77baada35b893b1ad0c8aa9012ff733e2d08f7724a58d54c71c1612cb4bb",
+      "original_sha256": "f05b77baada35b893b1ad0c8aa9012ff733e2d08f7724a58d54c71c1612cb4bb",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/parse_props.py",
+      "bytes": 491,
+      "sha256": "6feb798672fc82f7f7a99de42e1edbb46da611279e220a75de2a4b90feaede57",
+      "original_sha256": "6feb798672fc82f7f7a99de42e1edbb46da611279e220a75de2a4b90feaede57",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/Place1-QA.json",
+      "bytes": 213,
+      "sha256": "d5cb1f950e221b39b22fe80337763c08d6afdd960c436d4d21417a03bb3df762",
+      "original_sha256": "d5cb1f950e221b39b22fe80337763c08d6afdd960c436d4d21417a03bb3df762",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/rebuild_p1.json",
+      "bytes": 11794,
+      "sha256": "9649f5d1e32cfa2376a07a5c3072656a42876062cff0cda2e12c41869187a23a",
+      "original_sha256": "9649f5d1e32cfa2376a07a5c3072656a42876062cff0cda2e12c41869187a23a",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/render_full_v4.py",
+      "bytes": 5293,
+      "sha256": "b94c7eaf576bcc66be7e58e3dbeca0653ca276ab2c695b2b2178704cb5b2171b",
+      "original_sha256": "b94c7eaf576bcc66be7e58e3dbeca0653ca276ab2c695b2b2178704cb5b2171b",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/render_place1.py",
+      "bytes": 5319,
+      "sha256": "67db3c05f15f26e88bbcde5f3b443b6870118a3c5d926898a1ef66ffaed8670f",
+      "original_sha256": "67db3c05f15f26e88bbcde5f3b443b6870118a3c5d926898a1ef66ffaed8670f",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/search_house.json",
+      "bytes": 111,
+      "sha256": "4e00abaf2336950754eafc8d4bff62d055b41f5f32f1961efa3f0a7e1d560210",
+      "original_sha256": "4e00abaf2336950754eafc8d4bff62d055b41f5f32f1961efa3f0a7e1d560210",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/search_props.json",
+      "bytes": 614,
+      "sha256": "472ecf9db7ffd6ae51f8e6442391952a9639ef0889b08e2a2b0578f0a37fd7de",
+      "original_sha256": "472ecf9db7ffd6ae51f8e6442391952a9639ef0889b08e2a2b0578f0a37fd7de",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/search_props.py",
+      "bytes": 1132,
+      "sha256": "d813ae9d8558c34ace9d2391de7bb747a07193dd85dc4722b197e539bf14f1b5",
+      "original_sha256": "d813ae9d8558c34ace9d2391de7bb747a07193dd85dc4722b197e539bf14f1b5",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/stills_cmds.json",
+      "bytes": 15185,
+      "sha256": "4ec6c0b5d0eaa5306db8d9ae3dea735905f386a17f824d350b052608915c2d2e",
+      "original_sha256": "cbe67a5699869cb048128d0eeee15e1a22cb7e2d8cf96487750543cc2a5bc6ca",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/verify_fix.json",
+      "bytes": 23780,
+      "sha256": "22574f028485d7d49030cea3d58ceff468997647fa5424b8b82a98868bc83a1d",
+      "original_sha256": "ba839a4f21b4224bcec2573ff0ccf9c80892e88976a4e27b449307a7026614e8",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v5_optimized/assemble_v5.py",
+      "bytes": 2554,
+      "sha256": "180c8e02d723b32a311a2900026635684f32ff5da0d88c4e5d4e6d2774040abd",
+      "original_sha256": "2c94fe37a5f8967e58f8602bab441325f336271d35976dc62e1b06dbe2a3a6b4",
+      "changes": [
+        "removed private BGM location from historical report label"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v5_optimized/auto_tag_narration.py",
+      "bytes": 3406,
+      "sha256": "5c8c2ac48ed256c9953cf10a5a438b5a274d75bdb28742387d7200668506eb94",
+      "original_sha256": "5c8c2ac48ed256c9953cf10a5a438b5a274d75bdb28742387d7200668506eb94",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v5_optimized/build_v5_details.luau",
+      "bytes": 5673,
+      "sha256": "ac4b245cc3ae1b04acb08727421608522f51ec48ebb07856af2f018899b20267",
+      "original_sha256": "ac4b245cc3ae1b04acb08727421608522f51ec48ebb07856af2f018899b20267",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v5_optimized/capture_v5_verify.py",
+      "bytes": 2769,
+      "sha256": "059dfca89abd10721593aa3d8baf14a9660c3cc95acbc99f9325408720407094",
+      "original_sha256": "059dfca89abd10721593aa3d8baf14a9660c3cc95acbc99f9325408720407094",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v5_optimized/frame_v5.luau",
+      "bytes": 34501,
+      "sha256": "8ce3a8d5e20d778c0715664e40d0ed1aae5de44cac489e87d8b1528902b409bd",
+      "original_sha256": "8ce3a8d5e20d778c0715664e40d0ed1aae5de44cac489e87d8b1528902b409bd",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v5_optimized/generate_v5_director.py",
+      "bytes": 27145,
+      "sha256": "fd19965213984d0dc3bbedf587f3560e96a1fca1cadb49a0e4268b0d8df513e9",
+      "original_sha256": "fd19965213984d0dc3bbedf587f3560e96a1fca1cadb49a0e4268b0d8df513e9",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v5_optimized/ins_stall.json",
+      "bytes": 866,
+      "sha256": "054787159dbce2fcda4a8e2fbad4be60784a9e61500368c59d2b42f9c4d09461",
+      "original_sha256": "054787159dbce2fcda4a8e2fbad4be60784a9e61500368c59d2b42f9c4d09461",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v5_optimized/narration-tags.json",
+      "bytes": 13476,
+      "sha256": "dc91032626b5988e2efdbb2d25996d6ab6de76a914e70a2d7e73286954a084a9",
+      "original_sha256": "dc91032626b5988e2efdbb2d25996d6ab6de76a914e70a2d7e73286954a084a9",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v5_optimized/render_v5_chunked.py",
+      "bytes": 5420,
+      "sha256": "f3d18b81a2a377c09e61734f07fdad491a33207d2c46fee6c07de624beb6a7a7",
+      "original_sha256": "f3d18b81a2a377c09e61734f07fdad491a33207d2c46fee6c07de624beb6a7a7",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v5_optimized/verify_cmds.json",
+      "bytes": 44218,
+      "sha256": "ae92d65fdb5cb5d226eb0cf0770985d12e4e7c9510f0aa5eb7ec424dc97230f7",
+      "original_sha256": "983bb55352bd7f664cf7d98ef0a8722341d6612398f214f626507cf1026278a8",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/assemble_v6.py",
+      "bytes": 4041,
+      "sha256": "6baacc450d12160e04143d56573eaa97c3ee50982afed6b746805aa2e5903d23",
+      "original_sha256": "4247a0627606306e197f5226f90ceddcb18b6ae44bc8a9f562d1013dbe321c1b",
+      "changes": [
+        "removed private BGM location from historical report label"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/audit_v6.json",
+      "bytes": 90490,
+      "sha256": "514ce5da4bbdf20b8deed690290633709e3f5207d31968130b73e8fdb4726525",
+      "original_sha256": "514ce5da4bbdf20b8deed690290633709e3f5207d31968130b73e8fdb4726525",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/audit_v6b.json",
+      "bytes": 58971,
+      "sha256": "344c5f1681e1e3b7018893ba20d9ca7d5ffdd382a14ccb065b3ccf3a4ccfb60c",
+      "original_sha256": "344c5f1681e1e3b7018893ba20d9ca7d5ffdd382a14ccb065b3ccf3a4ccfb60c",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/bb.json",
+      "bytes": 716,
+      "sha256": "b1b4685797be42b27f8837a3075e1586e9415725704a880a65aa559d51e02900",
+      "original_sha256": "b1b4685797be42b27f8837a3075e1586e9415725704a880a65aa559d51e02900",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/bb.luau",
+      "bytes": 619,
+      "sha256": "c5ff5dd4078a6f421592fe8533eac602afd42568b38fe6f5794c95558843449e",
+      "original_sha256": "c5ff5dd4078a6f421592fe8533eac602afd42568b38fe6f5794c95558843449e",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/build_v6_upgraded_audio.py",
+      "bytes": 26542,
+      "sha256": "b182bddbf8378b3be2a5bdac6b4c223d78848cf36cece39308330354d94a6be0",
+      "original_sha256": "b182bddbf8378b3be2a5bdac6b4c223d78848cf36cece39308330354d94a6be0",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/build_v6_world.luau",
+      "bytes": 30333,
+      "sha256": "804843c498a570546c96302ba28c05f08623822d64bbd7271ecd3595d7b3a214",
+      "original_sha256": "804843c498a570546c96302ba28c05f08623822d64bbd7271ecd3595d7b3a214",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/bw6.json",
+      "bytes": 31220,
+      "sha256": "0bea923c45fe1786277383e409e08f61e6380aea20d77f3518f971fb36bc9788",
+      "original_sha256": "0bea923c45fe1786277383e409e08f61e6380aea20d77f3518f971fb36bc9788",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/capture_v6_sheet.py",
+      "bytes": 3504,
+      "sha256": "3cd6324770c434f71462266c2f121ea64803eb613cfd4ba837f3d02ab14ea4ee",
+      "original_sha256": "3cd6324770c434f71462266c2f121ea64803eb613cfd4ba837f3d02ab14ea4ee",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/frame_v6.luau",
+      "bytes": 56485,
+      "sha256": "cda3884e5861a5ffa581a244ca7f8ab4589ffd3b7c84d765c03d9be34658630d",
+      "original_sha256": "cda3884e5861a5ffa581a244ca7f8ab4589ffd3b7c84d765c03d9be34658630d",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/generate_v6_director.py",
+      "bytes": 35570,
+      "sha256": "ccc97ab1ef8cddbb7347bce005e120774120373ff303f2f793492c3c50122c8c",
+      "original_sha256": "ccc97ab1ef8cddbb7347bce005e120774120373ff303f2f793492c3c50122c8c",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/insp.json",
+      "bytes": 2327,
+      "sha256": "0c8636110702f2c798f4457648c8ec19625ebb16fcdc5044a3ece7cdd32d7aad",
+      "original_sha256": "0c8636110702f2c798f4457648c8ec19625ebb16fcdc5044a3ece7cdd32d7aad",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/inspect_v6.luau",
+      "bytes": 2058,
+      "sha256": "75640a3c0e56e84de7349c5f521d53a2736d2e2309d3bc11c39fe5c156bcdb4d",
+      "original_sha256": "75640a3c0e56e84de7349c5f521d53a2736d2e2309d3bc11c39fe5c156bcdb4d",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/rb6.json",
+      "bytes": 31676,
+      "sha256": "81a05afc20c134ea01f83aaf0aec35ae7a6d919126933497eeaa3ce59afdb478",
+      "original_sha256": "81a05afc20c134ea01f83aaf0aec35ae7a6d919126933497eeaa3ce59afdb478",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/render_v6_chunked.py",
+      "bytes": 5812,
+      "sha256": "100ae1a093df7df02b3e235b962cef812617aa37f40211f84359dbd8b9269ae7",
+      "original_sha256": "100ae1a093df7df02b3e235b962cef812617aa37f40211f84359dbd8b9269ae7",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/sfx_and_fx_plan.json",
+      "bytes": 21187,
+      "sha256": "d729138fba96d4af3fa09843e1221fd94d04fa07d535980340da5e1d82b4df72",
+      "original_sha256": "ef63c94d97026f5255f734eac0b715a2face9b9f49b1136a693ddb0c6760dbcb",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/verify_v6.json",
+      "bytes": 63615,
+      "sha256": "9fd329b8e4120632e73f60f4dec1573ea23df050a28f08ba58707e322cbe14b8",
+      "original_sha256": "597ef72d7e813ed0e03798312d79263c9a0b7d1c4277e81047458f3622e16bd4",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/assemble_v7.pre_low_memory.py",
+      "bytes": 5136,
+      "sha256": "32bad7f93e971c088f9632d6d66810665fedcdd5fba0b0225f5a05a9ed663b9c",
+      "original_sha256": "32bad7f93e971c088f9632d6d66810665fedcdd5fba0b0225f5a05a9ed663b9c",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/assemble_v7.py",
+      "bytes": 5588,
+      "sha256": "68b550040beca4b6a305da665a72571cd274fca4b02eb08936ce6c4e61d58fc7",
+      "original_sha256": "68b550040beca4b6a305da665a72571cd274fca4b02eb08936ce6c4e61d58fc7",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/build_world_reference.luau",
+      "bytes": 30333,
+      "sha256": "804843c498a570546c96302ba28c05f08623822d64bbd7271ecd3595d7b3a214",
+      "original_sha256": "804843c498a570546c96302ba28c05f08623822d64bbd7271ecd3595d7b3a214",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/frame_v7.luau",
+      "bytes": 63302,
+      "sha256": "e1a44479b39916647d6c504c19770c1abf729cc12cab8259be45f802957afff6",
+      "original_sha256": "e1a44479b39916647d6c504c19770c1abf729cc12cab8259be45f802957afff6",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/gap_smoke.json",
+      "bytes": 2869,
+      "sha256": "ff769228cdcc4d73129737428676563cc7bfcff3b3c460f522c65b70e5ecf603",
+      "original_sha256": "ff769228cdcc4d73129737428676563cc7bfcff3b3c460f522c65b70e5ecf603",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/generate_v7_director.py",
+      "bytes": 45674,
+      "sha256": "958296cbd5bfbd3608b549a630cc6a2d91e5fb407d24d02d7b7de5411f708c80",
+      "original_sha256": "958296cbd5bfbd3608b549a630cc6a2d91e5fb407d24d02d7b7de5411f708c80",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/latest_render.json",
+      "bytes": 182,
+      "sha256": "4d828034ad726921b2b9bac91be5ebe2ca07f7d34e1a8762d3b3b373698fc63b",
+      "original_sha256": "ae9d600006512bec353a4e0d911266a948f2a776aa0123354886958f630dd808",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/preview_audit.txt",
+      "bytes": 136,
+      "sha256": "153efb0c2ba33d3fa1cc2c26af4cbb3db2caf48c80f71078c3f4ca4d1da55487",
+      "original_sha256": "153efb0c2ba33d3fa1cc2c26af4cbb3db2caf48c80f71078c3f4ca4d1da55487",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/qa_v7.json",
+      "bytes": 640,
+      "sha256": "d0116f6a2e3a6d1dd76a5f0d66b397edc19375096ebb8f2eff5cb2d0d7872080",
+      "original_sha256": "d0116f6a2e3a6d1dd76a5f0d66b397edc19375096ebb8f2eff5cb2d0d7872080",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/README-V7.md",
+      "bytes": 2860,
+      "sha256": "0c3decde5dabc54091393fa75cea19eeebab0c9b16c4475427641cbd014a9fea",
+      "original_sha256": "0c3decde5dabc54091393fa75cea19eeebab0c9b16c4475427641cbd014a9fea",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/render_v7.py",
+      "bytes": 10982,
+      "sha256": "54d311d9d14bcf3fce193201670ed77be8d7e92168304ee43c3dd66add74bd5e",
+      "original_sha256": "54d311d9d14bcf3fce193201670ed77be8d7e92168304ee43c3dd66add74bd5e",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/run_v7.py",
+      "bytes": 676,
+      "sha256": "e18c1f7d7b74b01545b2d2132490953d2f2b52c0cd16c37a07540d1d22d60b62",
+      "original_sha256": "e18c1f7d7b74b01545b2d2132490953d2f2b52c0cd16c37a07540d1d22d60b62",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/shots.json",
+      "bytes": 78296,
+      "sha256": "e52e40aae06579e4b9b91f86f5bb65af29953db2f2174e5ebd28a87e790b06fc",
+      "original_sha256": "e52e40aae06579e4b9b91f86f5bb65af29953db2f2174e5ebd28a87e790b06fc",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/test_v7.py",
+      "bytes": 1051,
+      "sha256": "673c579595bf0282065759242f45346f134eacde4a06fe8998122b1271777ee1",
+      "original_sha256": "673c579595bf0282065759242f45346f134eacde4a06fe8998122b1271777ee1",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/verify_v7_smoke.py",
+      "bytes": 1232,
+      "sha256": "bf72b68eb26bce1a4f4528ee14ba316977b6de2ae2422558c87c433eb3880b6d",
+      "original_sha256": "bf72b68eb26bce1a4f4528ee14ba316977b6de2ae2422558c87c433eb3880b6d",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/assemble_v8.py",
+      "bytes": 5588,
+      "sha256": "556a5a9dddf81c43cfda08471d01b1ffc73c88d9a675cc9cf6049287d3404fbf",
+      "original_sha256": "556a5a9dddf81c43cfda08471d01b1ffc73c88d9a675cc9cf6049287d3404fbf",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/build_world_reference.luau",
+      "bytes": 30794,
+      "sha256": "45be4b6c3be8cb5ee860ee3e7421949e3c7a77533dd82767ebcd3e087c41f262",
+      "original_sha256": "45be4b6c3be8cb5ee860ee3e7421949e3c7a77533dd82767ebcd3e087c41f262",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/frame_v8.luau",
+      "bytes": 72419,
+      "sha256": "0e9ce5b3b3345cffa965e79fed1dc6fe1dd4285b9e0f4e772efb566aa9f1bc4c",
+      "original_sha256": "0e9ce5b3b3345cffa965e79fed1dc6fe1dd4285b9e0f4e772efb566aa9f1bc4c",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/generate_v8_director.py",
+      "bytes": 54859,
+      "sha256": "55ac252cc83c53697e3a95bc3195c7efb8cad889202a4d293234daa7525ba8f2",
+      "original_sha256": "55ac252cc83c53697e3a95bc3195c7efb8cad889202a4d293234daa7525ba8f2",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/latest_render.json",
+      "bytes": 182,
+      "sha256": "1d1e4071507879992faea65d0196f5d17a0cc612fb724906481714f3385d54ff",
+      "original_sha256": "7599f501215a1b6476461e944c96ca36e1600fd8701cfa19c24eacf24d0b4a16",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/physics_audit.json",
+      "bytes": 332,
+      "sha256": "f313d1ad96c082cd3a978522060ce29e507f84bc9c250ace469b36a33b7a0682",
+      "original_sha256": "f313d1ad96c082cd3a978522060ce29e507f84bc9c250ace469b36a33b7a0682",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/physics_dense.json",
+      "bytes": 267,
+      "sha256": "5a00df15fb702f5a878bfb12166ac2045fd4715f2a9cff8a4a841ecb8719483e",
+      "original_sha256": "5a00df15fb702f5a878bfb12166ac2045fd4715f2a9cff8a4a841ecb8719483e",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/physics_preflight.json",
+      "bytes": 1075,
+      "sha256": "6ad2cf5c8b8871d2be3abee3d23aa4f89df8cba49d54b6501d872868661e493f",
+      "original_sha256": "6ad2cf5c8b8871d2be3abee3d23aa4f89df8cba49d54b6501d872868661e493f",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/preview_audit.txt",
+      "bytes": 386,
+      "sha256": "d8aac02df643edd79895b22ed41293fb813a89324a31581a22be07fe23481dfd",
+      "original_sha256": "d8aac02df643edd79895b22ed41293fb813a89324a31581a22be07fe23481dfd",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/qa_v8.json",
+      "bytes": 640,
+      "sha256": "7937135480bc46c3c8842e00487b00ef25764b7cef0a94ef4f3cd4e976c50442",
+      "original_sha256": "7937135480bc46c3c8842e00487b00ef25764b7cef0a94ef4f3cd4e976c50442",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/README-V8.md",
+      "bytes": 1741,
+      "sha256": "e09c60b42ebba564d209fcdc576f0dda48cddd477dd724640c3993a297859218",
+      "original_sha256": "e09c60b42ebba564d209fcdc576f0dda48cddd477dd724640c3993a297859218",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/render_v8.py",
+      "bytes": 11953,
+      "sha256": "6688309d3db93c50f34d270fb207dc5fcdb2fac1bde8dcf17f2172db3ce1ad08",
+      "original_sha256": "6688309d3db93c50f34d270fb207dc5fcdb2fac1bde8dcf17f2172db3ce1ad08",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/run_v8.py",
+      "bytes": 926,
+      "sha256": "0b38ff60e6bedada5a2deabd9368e20efd70369bb9ce1bafa98d63524d837478",
+      "original_sha256": "0b38ff60e6bedada5a2deabd9368e20efd70369bb9ce1bafa98d63524d837478",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/shots.json",
+      "bytes": 78296,
+      "sha256": "e52e40aae06579e4b9b91f86f5bb65af29953db2f2174e5ebd28a87e790b06fc",
+      "original_sha256": "e52e40aae06579e4b9b91f86f5bb65af29953db2f2174e5ebd28a87e790b06fc",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/test_v8.py",
+      "bytes": 1071,
+      "sha256": "0134f62d753cc0f32728e6506ee9f1793a9ea23408cfe8c2784cef1db188b5a4",
+      "original_sha256": "0134f62d753cc0f32728e6506ee9f1793a9ea23408cfe8c2784cef1db188b5a4",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/verify_v8_dense.py",
+      "bytes": 1764,
+      "sha256": "6c1b24290bfc6b13c083bce4f6a284b726772ab24595125e0b9e36f1af586284",
+      "original_sha256": "6c1b24290bfc6b13c083bce4f6a284b726772ab24595125e0b9e36f1af586284",
+      "changes": []
+    },
+    {
+      "path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/verify_v8_preflight.py",
+      "bytes": 2318,
+      "sha256": "20a964316799cdd817453c1b026935ab67e5ce482e338f12318f9b6688bc9044",
+      "original_sha256": "20a964316799cdd817453c1b026935ab67e5ce482e338f12318f9b6688bc9044",
+      "changes": []
+    },
+    {
+      "path": "scripts/kite-next-part/DirectorGuard.luau",
+      "bytes": 6744,
+      "sha256": "5f662f203d915b209d9b8c29ac26fec7b1220c9e8f54063b3f9f04763eb27190",
+      "original_sha256": "5f662f203d915b209d9b8c29ac26fec7b1220c9e8f54063b3f9f04763eb27190",
+      "changes": []
+    },
+    {
+      "path": "scripts/kite-next-part/KiteR15RunForward-audit.json",
+      "bytes": 1589,
+      "sha256": "3ae293cb29dec9b766a8e4f97b76ca26add1cdb4ff9da5cf37d57d2d669dbde6",
+      "original_sha256": "ad07982fd55bb90b677dc118f4eb86d5429d43f1eb3badd6f0a91cbe905764e7",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "scripts/kite-next-part/KiteR15RunForward.json",
+      "bytes": 6661,
+      "sha256": "3de05861e0e85cf89b358d30b49d1b80acd0ad6875adc2104976665a1211ba95",
+      "original_sha256": "3de05861e0e85cf89b358d30b49d1b80acd0ad6875adc2104976665a1211ba95",
+      "changes": []
+    },
+    {
+      "path": "scripts/kite-next-part/KiteR15RunForward.luau",
+      "bytes": 7489,
+      "sha256": "82dbf7b4c704508091b52aadf271135bcf6eb762888735abb7333b7772b4d2e8",
+      "original_sha256": "82dbf7b4c704508091b52aadf271135bcf6eb762888735abb7333b7772b4d2e8",
+      "changes": []
+    },
+    {
+      "path": "scripts/kite-next-part/KiteR15RunForward.png",
+      "bytes": 89591,
+      "sha256": "6e3a749f75fd7131c85599b65168be5ab4da716c5fd2770319d8c487f62f64cb",
+      "original_sha256": "6e3a749f75fd7131c85599b65168be5ab4da716c5fd2770319d8c487f62f64cb",
+      "changes": []
+    },
+    {
+      "path": "scripts/kite-next-part/KiteR6RunForward-audit.json",
+      "bytes": 1618,
+      "sha256": "dd2c2fb9f19b203362e80737d0a011450a06072eb49a69c68205f6b2cfb66e55",
+      "original_sha256": "fcf7bf0c507a1b154f100ca2de610b7ca09bd8d3401fcea6b54ae10d67971c35",
+      "changes": [
+        "normalized local path metadata; semantic JSON preserved"
+      ]
+    },
+    {
+      "path": "scripts/kite-next-part/KiteR6RunForward.json",
+      "bytes": 4648,
+      "sha256": "ba16b25b24fde18df8d2a5b9e20b2ec6d18b3cf9ccb0ba354b07ce53cf08abcb",
+      "original_sha256": "ba16b25b24fde18df8d2a5b9e20b2ec6d18b3cf9ccb0ba354b07ce53cf08abcb",
+      "changes": []
+    },
+    {
+      "path": "scripts/kite-next-part/KiteR6RunForward.luau",
+      "bytes": 5221,
+      "sha256": "9c40b9378f4ed9f59a12ac4406d3aad0b906a96be9791f48470b731f01eb7a2c",
+      "original_sha256": "9c40b9378f4ed9f59a12ac4406d3aad0b906a96be9791f48470b731f01eb7a2c",
+      "changes": []
+    },
+    {
+      "path": "scripts/kite-next-part/KiteR6RunForward.png",
+      "bytes": 77787,
+      "sha256": "fe8a3048425783b5d093fc44b318dd914980a931ba779a644175a000b28516a7",
+      "original_sha256": "fe8a3048425783b5d093fc44b318dd914980a931ba779a644175a000b28516a7",
+      "changes": []
+    },
+    {
+      "path": "scripts/kite-next-part/README.md",
+      "bytes": 2820,
+      "sha256": "be876c67095d9173f80d843bea4944e7132ce6292efb0354b139e9d868614e96",
+      "original_sha256": "be876c67095d9173f80d843bea4944e7132ce6292efb0354b139e9d868614e96",
+      "changes": []
+    },
+    {
+      "path": "scripts/kite-next-part/shot-review.html",
+      "bytes": 8029,
+      "sha256": "d152e3f9a33a9605bee6946743e741f1d2571949c487b375424cc95cd9fe642c",
+      "original_sha256": "d152e3f9a33a9605bee6946743e741f1d2571949c487b375424cc95cd9fe642c",
+      "changes": []
+    },
+    {
+      "path": "scripts/kite-next-part/SKILL-BACKED-WORKFLOW.md",
+      "bytes": 4198,
+      "sha256": "ce9d6ced49db821b5d148f85ce05ab372e59d659f8dd3cb0d492a518ac297192",
+      "original_sha256": "ce9d6ced49db821b5d148f85ce05ab372e59d659f8dd3cb0d492a518ac297192",
+      "changes": []
+    },
+    {
+      "path": "scripts/kite-next-part/test_director_math.py",
+      "bytes": 1625,
+      "sha256": "bede9004e759b56021aceb2bac17fdcfb03c8e684062ab33371267b0d2b9683d",
+      "original_sha256": "bede9004e759b56021aceb2bac17fdcfb03c8e684062ab33371267b0d2b9683d",
+      "changes": []
+    },
+    {
+      "path": "scripts/kite-next-part/test_review_ui.py",
+      "bytes": 2054,
+      "sha256": "ba912f4333d4c082a1c1e3071d2ec6393fce4148739f01cfcff6a46fe0fa1530",
+      "original_sha256": "ba912f4333d4c082a1c1e3071d2ec6393fce4148739f01cfcff6a46fe0fa1530",
+      "changes": []
+    },
+    {
+      "path": "PRODUCTION-SKILLS.md",
+      "bytes": 4930,
+      "sha256": "0b4fd8938d0966729aca73ec0e36f82c0d6877eec042e0a08e57496af681fd0e",
+      "original_sha256": "0b4fd8938d0966729aca73ec0e36f82c0d6877eec042e0a08e57496af681fd0e",
+      "changes": []
+    }
+  ],
+  "excluded_required_or_reference_media": [
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Kite-The-City-That-Forgot-Tomorrow-Episode08.rbxl",
+      "size": 1069890,
+      "sha256": "5a01bd79890c4b4003530e94f63aca25073f96e500f5a1ee8bd578ddfd8b9566",
+      "reason": ".rbxl includes referenced/cloned Roblox Creator Store assets; private project copy and permissions needed"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-Exact-Guide-Narration.wav",
+      "size": 9768836,
+      "sha256": "35f2bd8435c20b54e5feff2f63759b608cd7cd823318b080be3be3a0809c0e20",
+      "reason": "original audio/media; rights unverified, keep authorized local copy and do not republish"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-Neutral-Eric.wav",
+      "size": 6646956,
+      "sha256": "1a634d382566c9164b384c085303f93021b52d9a89a28a62acf7006ec02cdbed",
+      "reason": "original audio/media; rights unverified, keep authorized local copy and do not republish"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/voice_roblox.wav",
+      "size": 9768836,
+      "sha256": "35f2bd8435c20b54e5feff2f63759b608cd7cd823318b080be3be3a0809c0e20",
+      "reason": "original audio/media; rights unverified, keep authorized local copy and do not republish"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/final-mix.wav",
+      "size": 19592238,
+      "sha256": "508e1af86027d4b2729bc51d695d39c724b5d1e818b8f4594f63b2661b41ce39",
+      "reason": "original audio/media; rights unverified, keep authorized local copy and do not republish"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v5_optimized/final-mix-v5.wav",
+      "size": 19537594,
+      "sha256": "25de0740a5345e729118c41b2772f1ff57e15f504ec00a28bcbb1ce31fa5c852",
+      "reason": "original audio/media; rights unverified, keep authorized local copy and do not republish"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v6_master/final-mix-v6.wav",
+      "size": 21318478,
+      "sha256": "3f919ee982bad008923a32420a2785d046db28eb32b7cec43d8df5061826b21c",
+      "reason": "original audio/media; rights unverified, keep authorized local copy and do not republish"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/Kite-Episode08-V7.rbxl",
+      "size": 1089581,
+      "sha256": "f85143b05e7823d0000b8dbb9e955db7f678df19e7993abeaaf1593af820d73a",
+      "reason": ".rbxl includes referenced/cloned Roblox Creator Store assets; private project copy and permissions needed"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/Kite-Episode08-V8.rbxl",
+      "size": 1090486,
+      "sha256": "8739be6e160ab6b596413db6a13872229f1611f6d69b9e61ab6c24e9732a34ad",
+      "reason": ".rbxl includes referenced/cloned Roblox Creator Store assets; private project copy and permissions needed"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/Episode08-V7-MASTER.mp4",
+      "size": 102701934,
+      "sha256": "e9ed8d57f356b76defefaefec9a33df9b14d5999dfdedd213b59ad7386360eab",
+      "reason": "original audio/media; rights unverified, keep authorized local copy and do not republish"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v7_master/Episode08-V7-COMPACT.mp4",
+      "size": 32953886,
+      "sha256": "dc32ddc3a26c67578aa1ffe18e8c67ea7ab0bc9a9007e08679fcfa661729ced4",
+      "reason": "original audio/media; rights unverified, keep authorized local copy and do not republish"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/Episode08-V8-MASTER.mp4",
+      "size": 102090009,
+      "sha256": "8ccf615ad8cfc783efd9f9ccc5959285bf7efbc2bc8c0bf045f8da5dfdc7c546",
+      "reason": "original audio/media; rights unverified, keep authorized local copy and do not republish"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v8_master/Episode08-V8-COMPACT.mp4",
+      "size": 32874916,
+      "sha256": "1b3939f9c6eb8d8daf04d0cadb5f0eb1776fb1ab050fd6b2d77498d8e909bab2",
+      "reason": "original audio/media; rights unverified, keep authorized local copy and do not republish"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-COMPACT.mp4",
+      "size": 9829268,
+      "sha256": "668cba541c6145d2d1bb68aafecbb057611b78942353e1fe9475ddb3a58f2b76",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-Source.zip",
+      "size": 95987,
+      "sha256": "c2fc1a11b004d4bd6ee654d13e0f3a170ed90bfa5fbdefabf44ca4350dc2a102",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-The-City-That-Forgot-Tomorrow-MASTER.mp4",
+      "size": 27048888,
+      "sha256": "f4fba31e0b1c532e0d34cc69f465034ff6f279b0accdd2454074984e9ff27090",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-V2-COMPACT.mp4",
+      "size": 19250984,
+      "sha256": "672377af4f615bf3033625973d2a4f6951c0cad810bce0e06ce8385ebf3e8b71",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-V2-MASTER.mp4",
+      "size": 53498259,
+      "sha256": "65ffba0be33ce42a714d9de4bbbd7f2adf4d1c1c0d63a23ca7adb4efd2d73204",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-V3-COMPACT.mp4",
+      "size": 19802405,
+      "sha256": "6ca73ce12f70bf968b18d98cb2297d6f2c5cb165cc4b18ef33830cadbb150234",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-V3-MASTER.mp4",
+      "size": 53651416,
+      "sha256": "245e9ec22da407ed1c53ab1b9fb7b2c0f2e9e0f3c3eb38d47d3a9e3c567c67db",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-V4-COMPACT.mp4",
+      "size": 33048514,
+      "sha256": "c8a8cb6909eb82501bc6430b44d3d5028dcf4286a1c01fe2f552f7525c12a309",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-V4-MASTER.mp4",
+      "size": 99234882,
+      "sha256": "fff77a998667fcc16f501c80e2da02855ec88fdea324b4f0a38ac5bed1d3a7fa",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-V5-COMPACT.mp4",
+      "size": 36840837,
+      "sha256": "a4b6bb6212c399a358e40e49f30bb645af998615215ebafe2096778d64a09a6a",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-V5-MASTER.mp4",
+      "size": 107418857,
+      "sha256": "70aa39336743bebc16bf5fbca6ddb42330292a07907a0c4b9e4062268481e7c2",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-V6-COMPACT.mp4",
+      "size": 32116350,
+      "sha256": "fd999e7b6ea22ac1bea450b118d7515f0e9260ce50262d13b6168721219eb84b",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/Episode08-V6-MASTER.mp4",
+      "size": 106249317,
+      "sha256": "d5ce8e04cd86778357e53dadcba1d386cf528b3680585fe97d059fb51cffe5f5",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/Place1-COMPACT.mp4",
+      "size": 3542493,
+      "sha256": "2e0551e48e181bd33e98003b0aaef263de2e852104ac7312b21f3782783cbd0b",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    },
+    {
+      "relative_path": "projects/Kite-The-City-That-Forgot-Tomorrow-Episode08/v4_laSenu/Place1-MASTER.mp4",
+      "size": 19207101,
+      "sha256": "66e9c01f4927bac73672e18226c05bac25ab7955106f64da4c75eaacd690094e",
+      "reason": "legacy output / opaque archive / original audio kept locally; no distribution rights inferred"
+    }
+  ],
+  "python_ast_errors": [],
+  "exclusion_categories": [
+    "Creator Store place binaries and imported models",
+    "music/narration/mixed audio and all videos",
+    "render frame caches, previews, generated stills, logs/lockfiles, legacy opaque archives, runtime process state",
+    "unrelated global skill repositories, plugins, user data, tools, credentials"
+  ]
+}

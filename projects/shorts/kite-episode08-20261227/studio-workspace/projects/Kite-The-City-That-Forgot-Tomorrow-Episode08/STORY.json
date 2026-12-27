@@ -1,0 +1,122 @@
+[
+  {
+    "index": 0,
+    "key": "blank_hook",
+    "text": "In this town, every morning the giant calendar wakes up completely blank! Nobody remembers the word tomorrow.",
+    "gap": 0.72
+  },
+  {
+    "index": 1,
+    "key": "street_signs",
+    "text": "Every street sign just said TODAY. Every clock stopped at eleven fifty-nine, and nobody dared to plan a single thing.",
+    "gap": 0.68
+  },
+  {
+    "index": 2,
+    "key": "bakery_problem",
+    "text": "At the bakery, the baker stared at empty flour sacks. He couldn't guess how many loaves to make without knowing tomorrow.",
+    "gap": 0.72
+  },
+  {
+    "index": 3,
+    "key": "courier_office",
+    "text": "I'm Kite, the town courier. Inside my dusty office, my old brass paper-plane compass suddenly spun straight toward the clocktower.",
+    "gap": 0.70
+  },
+  {
+    "index": 4,
+    "key": "mina_clue",
+    "text": "Then my friend Mina burst in carrying a cracked golden gear tooth. She whispered, Something inside the tower is jammed.",
+    "gap": 0.72
+  },
+  {
+    "index": 5,
+    "key": "compare_compass",
+    "text": "We held the golden tooth next to my compass. Its needle locked onto the metal and glowed warm amber.",
+    "gap": 0.68
+  },
+  {
+    "index": 6,
+    "key": "clock_bridge",
+    "text": "We raced across the stone clock bridge while blank calendar pages whipped past our boots in the cold night wind.",
+    "gap": 0.74
+  },
+  {
+    "index": 7,
+    "key": "gust_catch",
+    "text": "A huge gust nearly knocked Mina's satchel over the rail. I lunged forward and caught the strap with both hands.",
+    "gap": 0.72
+  },
+  {
+    "index": 8,
+    "key": "tower_door",
+    "text": "At the tower door, a heavy iron bar blocked the entrance. Mina pulled her side while I leaned my shoulder in.",
+    "gap": 0.70
+  },
+  {
+    "index": 9,
+    "key": "gear_vault",
+    "text": "Inside the gear vault, brass wheels loomed over our heads. One giant main gear sat frozen with a single missing tooth.",
+    "gap": 0.76
+  },
+  {
+    "index": 10,
+    "key": "insert_tooth",
+    "text": "We hoisted the golden tooth into place. It clicked in tightly, and the whole brass chamber groaned awake.",
+    "gap": 0.72
+  },
+  {
+    "index": 11,
+    "key": "orin_stop",
+    "text": "Wait! Caretaker Orin hurried down the stairs waving a glowing lantern. Stop the gear before the midnight bell rings!",
+    "gap": 0.74
+  },
+  {
+    "index": 12,
+    "key": "belfry_climb",
+    "text": "We climbed up to the open bell platform overlooking the lantern-lit city. The clock hand trembled one inch from twelve.",
+    "gap": 0.76
+  },
+  {
+    "index": 13,
+    "key": "orin_truth",
+    "text": "Orin lowered his lantern and sighed. Years ago, a terrible storm scared everyone. I jammed the gear so nobody would worry about tomorrow.",
+    "gap": 0.80
+  },
+  {
+    "index": 14,
+    "key": "look_at_city",
+    "text": "I looked down at the quiet streets. Without tomorrow, the baker stopped dreaming, and kids stopped drawing chalk pictures.",
+    "gap": 0.74
+  },
+  {
+    "index": 15,
+    "key": "choice_moment",
+    "text": "Orin stepped beside the bell rope. If I let it ring, everyone will feel scared again. Mina said, Or brave enough to rebuild.",
+    "gap": 0.78
+  },
+  {
+    "index": 16,
+    "key": "pull_rope",
+    "text": "All three of us grabbed the thick rope together and pulled hard. The giant bronze bell swung clear into the midnight sky.",
+    "gap": 0.80
+  },
+  {
+    "index": 17,
+    "key": "midnight_chime",
+    "text": "One deep chime echoed across every rooftop. Clocks snapped past eleven fifty-nine, and warm golden light flooded the square.",
+    "gap": 0.78
+  },
+  {
+    "index": 18,
+    "key": "tomorrow_plaza",
+    "text": "At sunrise, the blank calendar wasn't blank anymore. Kids covered the whole board with colorful chalk plans for a town picnic.",
+    "gap": 0.72
+  },
+  {
+    "index": 19,
+    "key": "payoff_end",
+    "text": "Orin set down his lantern beside a fresh basket of bread. Turns out, tomorrow wasn't scary. The city just missed its turn.",
+    "gap": 0.55
+  }
+]

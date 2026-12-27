@@ -1,0 +1,496 @@
+{
+  "duration": 111.067,
+  "beatCount": 20,
+  "totalTags": 37,
+  "primaryFocusDistribution": {
+    "calendar": 3,
+    "sign": 1,
+    "bakery": 1,
+    "clock": 3,
+    "mina": 4,
+    "compass": 1,
+    "gears": 1,
+    "tooth": 1,
+    "orin": 3,
+    "town": 1,
+    "bell": 1
+  },
+  "beats": [
+    {
+      "index": 0,
+      "key": "blank_hook",
+      "start": 0.12,
+      "end": 4.762,
+      "text": "In this town, every morning the giant calendar wakes up completely blank! Nobody remembers the word tomorrow.",
+      "tags": [
+        {
+          "at": 2.441,
+          "type": "prop",
+          "target": "BlankCalendarBoard",
+          "action": "page_flip",
+          "shotSize": "wide",
+          "focus": "calendar"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "key": "street_signs",
+      "start": 5.338,
+      "end": 10.475,
+      "text": "Every street sign just said TODAY. Every clock stopped at eleven fifty-nine, and nobody dared to plan a single thing.",
+      "tags": [
+        {
+          "at": 7.907,
+          "type": "prop",
+          "target": "TodayStreetSign",
+          "action": "sign_reveal",
+          "shotSize": "insert",
+          "focus": "sign"
+        },
+        {
+          "at": 7.907,
+          "type": "prop",
+          "target": "ClockDialSign",
+          "action": "clock_tremble",
+          "shotSize": "insert",
+          "focus": "clock"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "key": "bakery_problem",
+      "start": 11.019,
+      "end": 15.934,
+      "text": "At the bakery, the baker stared at empty flour sacks. He couldn't guess how many loaves to make without knowing tomorrow.",
+      "tags": [
+        {
+          "at": 13.477,
+          "type": "prop",
+          "target": "FlourSacks",
+          "action": "bakery_pan",
+          "shotSize": "wide",
+          "focus": "bakery"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "key": "courier_office",
+      "start": 16.51,
+      "end": 22.04,
+      "text": "I'm Kite, the town courier. Inside my dusty office, my old brass paper-plane compass suddenly spun straight toward the clocktower.",
+      "tags": [
+        {
+          "at": 19.275,
+          "type": "prop",
+          "target": "ClockDialSign",
+          "action": "clock_tremble",
+          "shotSize": "insert",
+          "focus": "clock"
+        },
+        {
+          "at": 19.275,
+          "type": "prop",
+          "target": "BrassCompass",
+          "action": "compass_spin",
+          "shotSize": "insert",
+          "focus": "compass"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "key": "mina_clue",
+      "start": 22.6,
+      "end": 27.43,
+      "text": "Then my friend Mina burst in carrying a cracked golden gear tooth. She whispered, Something inside the tower is jammed.",
+      "tags": [
+        {
+          "at": 25.015,
+          "type": "char",
+          "target": "Mina",
+          "action": "mina_feature",
+          "shotSize": "medium",
+          "focus": "mina"
+        },
+        {
+          "at": 25.015,
+          "type": "prop",
+          "target": "GoldenGearTooth",
+          "action": "tooth_glow",
+          "shotSize": "insert",
+          "focus": "tooth"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "key": "compare_compass",
+      "start": 28.006,
+      "end": 32.307,
+      "text": "We held the golden tooth next to my compass. Its needle locked onto the metal and glowed warm amber.",
+      "tags": [
+        {
+          "at": 30.156,
+          "type": "prop",
+          "target": "BrassCompass",
+          "action": "compass_spin",
+          "shotSize": "insert",
+          "focus": "compass"
+        },
+        {
+          "at": 30.156,
+          "type": "prop",
+          "target": "GoldenGearTooth",
+          "action": "tooth_glow",
+          "shotSize": "insert",
+          "focus": "tooth"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "key": "clock_bridge",
+      "start": 32.851,
+      "end": 37.339,
+      "text": "We raced across the stone clock bridge while blank calendar pages whipped past our boots in the cold night wind.",
+      "tags": [
+        {
+          "at": 35.095,
+          "type": "prop",
+          "target": "BlankCalendarBoard",
+          "action": "page_flip",
+          "shotSize": "wide",
+          "focus": "calendar"
+        },
+        {
+          "at": 35.095,
+          "type": "prop",
+          "target": "ClockDialSign",
+          "action": "clock_tremble",
+          "shotSize": "insert",
+          "focus": "clock"
+        },
+        {
+          "at": 35.095,
+          "type": "env",
+          "target": "StoneBridge",
+          "action": "pages_whip",
+          "shotSize": "wide",
+          "focus": "bridge"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "key": "gust_catch",
+      "start": 37.931,
+      "end": 42.59,
+      "text": "A huge gust nearly knocked Mina's satchel over the rail. I lunged forward and caught the strap with both hands.",
+      "tags": [
+        {
+          "at": 40.261,
+          "type": "char",
+          "target": "Mina",
+          "action": "mina_feature",
+          "shotSize": "medium",
+          "focus": "mina"
+        },
+        {
+          "at": 40.261,
+          "type": "env",
+          "target": "StoneBridge",
+          "action": "pages_whip",
+          "shotSize": "wide",
+          "focus": "bridge"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "key": "tower_door",
+      "start": 43.166,
+      "end": 47.672,
+      "text": "At the tower door, a heavy iron bar blocked the entrance. Mina pulled her side while I leaned my shoulder in.",
+      "tags": [
+        {
+          "at": 45.419,
+          "type": "char",
+          "target": "Mina",
+          "action": "mina_feature",
+          "shotSize": "medium",
+          "focus": "mina"
+        },
+        {
+          "at": 45.419,
+          "type": "prop",
+          "target": "TowerIronBar",
+          "action": "bar_lift",
+          "shotSize": "full",
+          "focus": "door"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "key": "gear_vault",
+      "start": 48.232,
+      "end": 53.335,
+      "text": "Inside the gear vault, brass wheels loomed over our heads. One giant main gear sat frozen with a single missing tooth.",
+      "tags": [
+        {
+          "at": 50.784,
+          "type": "env",
+          "target": "MainBrassGear",
+          "action": "gear_turn",
+          "shotSize": "wide",
+          "focus": "gears"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "key": "insert_tooth",
+      "start": 53.943,
+      "end": 58.193,
+      "text": "We hoisted the golden tooth into place. It clicked in tightly, and the whole brass chamber groaned awake.",
+      "tags": [
+        {
+          "at": 56.068,
+          "type": "prop",
+          "target": "GoldenGearTooth",
+          "action": "tooth_glow",
+          "shotSize": "insert",
+          "focus": "tooth"
+        },
+        {
+          "at": 56.068,
+          "type": "action",
+          "target": "GoldenGearTooth",
+          "action": "tooth_click",
+          "shotSize": "insert",
+          "focus": "tooth"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "key": "orin_stop",
+      "start": 58.769,
+      "end": 63.65,
+      "text": "Wait! Caretaker Orin hurried down the stairs waving a glowing lantern. Stop the gear before the midnight bell rings!",
+      "tags": [
+        {
+          "at": 61.209,
+          "type": "char",
+          "target": "CaretakerOrin",
+          "action": "orin_lantern",
+          "shotSize": "medium",
+          "focus": "orin"
+        },
+        {
+          "at": 61.209,
+          "type": "prop",
+          "target": "RealBronzeBell",
+          "action": "bell_swing",
+          "shotSize": "wide",
+          "focus": "bell"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "key": "belfry_climb",
+      "start": 64.242,
+      "end": 69.31,
+      "text": "We climbed up to the open bell platform overlooking the lantern-lit city. The clock hand trembled one inch from twelve.",
+      "tags": [
+        {
+          "at": 66.776,
+          "type": "prop",
+          "target": "ClockDialSign",
+          "action": "clock_tremble",
+          "shotSize": "insert",
+          "focus": "clock"
+        },
+        {
+          "at": 66.776,
+          "type": "char",
+          "target": "CaretakerOrin",
+          "action": "orin_lantern",
+          "shotSize": "medium",
+          "focus": "orin"
+        },
+        {
+          "at": 66.776,
+          "type": "prop",
+          "target": "RealBronzeBell",
+          "action": "bell_swing",
+          "shotSize": "wide",
+          "focus": "bell"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "key": "orin_truth",
+      "start": 69.918,
+      "end": 75.994,
+      "text": "Orin lowered his lantern and sighed. Years ago, a terrible storm scared everyone. I jammed the gear so nobody would worry about tomorrow.",
+      "tags": [
+        {
+          "at": 72.956,
+          "type": "char",
+          "target": "CaretakerOrin",
+          "action": "orin_lantern",
+          "shotSize": "medium",
+          "focus": "orin"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "key": "look_at_city",
+      "start": 76.634,
+      "end": 81.174,
+      "text": "I looked down at the quiet streets. Without tomorrow, the baker stopped dreaming, and kids stopped drawing chalk pictures.",
+      "tags": [
+        {
+          "at": 78.904,
+          "type": "prop",
+          "target": "BlankCalendarBoard",
+          "action": "picnic_reveal",
+          "shotSize": "wide",
+          "focus": "town"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "key": "choice_moment",
+      "start": 81.766,
+      "end": 86.92,
+      "text": "Orin stepped beside the bell rope. If I let it ring, everyone will feel scared again. Mina said, Or brave enough to rebuild.",
+      "tags": [
+        {
+          "at": 84.343,
+          "type": "char",
+          "target": "Mina",
+          "action": "mina_feature",
+          "shotSize": "medium",
+          "focus": "mina"
+        },
+        {
+          "at": 84.343,
+          "type": "char",
+          "target": "CaretakerOrin",
+          "action": "orin_lantern",
+          "shotSize": "medium",
+          "focus": "orin"
+        },
+        {
+          "at": 84.343,
+          "type": "prop",
+          "target": "RealBronzeBell",
+          "action": "bell_swing",
+          "shotSize": "wide",
+          "focus": "bell"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "key": "pull_rope",
+      "start": 87.544,
+      "end": 92.647,
+      "text": "All three of us grabbed the thick rope together and pulled hard. The giant bronze bell swung clear into the midnight sky.",
+      "tags": [
+        {
+          "at": 90.096,
+          "type": "prop",
+          "target": "RealBronzeBell",
+          "action": "bell_swing",
+          "shotSize": "wide",
+          "focus": "bell"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "key": "midnight_chime",
+      "start": 93.287,
+      "end": 98.697,
+      "text": "One deep chime echoed across every rooftop. Clocks snapped past eleven fifty-nine, and warm golden light flooded the square.",
+      "tags": [
+        {
+          "at": 95.992,
+          "type": "prop",
+          "target": "ClockDialSign",
+          "action": "clock_tremble",
+          "shotSize": "insert",
+          "focus": "clock"
+        },
+        {
+          "at": 95.992,
+          "type": "prop",
+          "target": "RealBronzeBell",
+          "action": "bell_swing",
+          "shotSize": "wide",
+          "focus": "bell"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "key": "tomorrow_plaza",
+      "start": 99.321,
+      "end": 104.663,
+      "text": "At sunrise, the blank calendar wasn't blank anymore. Kids covered the whole board with colorful chalk plans for a town picnic.",
+      "tags": [
+        {
+          "at": 101.992,
+          "type": "prop",
+          "target": "BlankCalendarBoard",
+          "action": "page_flip",
+          "shotSize": "wide",
+          "focus": "calendar"
+        },
+        {
+          "at": 101.992,
+          "type": "prop",
+          "target": "BlankCalendarBoard",
+          "action": "picnic_reveal",
+          "shotSize": "wide",
+          "focus": "town"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "key": "payoff_end",
+      "start": 105.239,
+      "end": 110.342,
+      "text": "Orin set down his lantern beside a fresh basket of bread. Turns out, tomorrow wasn't scary. The city just missed its turn.",
+      "tags": [
+        {
+          "at": 107.79,
+          "type": "char",
+          "target": "CaretakerOrin",
+          "action": "orin_lantern",
+          "shotSize": "medium",
+          "focus": "orin"
+        },
+        {
+          "at": 107.79,
+          "type": "prop",
+          "target": "BreadBasket",
+          "action": "bread_share",
+          "shotSize": "insert",
+          "focus": "bread"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "version": "V3",
+  "durationSec": 111.067,
+  "resolution": "720x1280",
+  "fps": 30,
+  "segments": [
+    {
+      "segment": "a",
+      "rawDuration": 20.806,
+      "rawFrames": 422,
+      "sliceDur": 20.0
+    },
+    {
+      "segment": "b",
+      "rawDuration": 20.832,
+      "rawFrames": 408,
+      "sliceDur": 20.0
+    },
+    {
+      "segment": "c",
+      "rawDuration": 20.725,
+      "rawFrames": 585,
+      "sliceDur": 20.0
+    },
+    {
+      "segment": "d",
+      "rawDuration": 20.613,
+      "rawFrames": 619,
+      "sliceDur": 20.0
+    },
+    {
+      "segment": "e",
+      "rawDuration": 20.613,
+      "rawFrames": 618,
+      "sliceDur": 20.0
+    },
+    {
+      "segment": "f",
+      "rawDuration": 11.896,
+      "rawFrames": 231,
+      "sliceDur": 11.067
+    }
+  ],
+  "masterSizeMB": 53.65,
+  "compactSizeMB": 19.8,
+  "blackDetectCount": 0,
+  "blackIntervals": []
+}

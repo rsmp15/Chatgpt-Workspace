@@ -1,0 +1,25 @@
+{
+  "baseVoice": "am_eric",
+  "nativeSpeed": 1.0,
+  "exactFilter": "aresample=44100,asetrate=44100*1.36,aresample=44100,atempo=0.9191,loudnorm=I=-16:TP=-1.5:LRA=11",
+  "neutralDuration": 138.477,
+  "processedDuration": 110.757,
+  "measuredDurationRatio": 1.250282,
+  "neutralPitch": {
+    "voicedFrames": 8631,
+    "medianF0": 155.8,
+    "p10": 118.8,
+    "p90": 198.3,
+    "stdHz": 31.5
+  },
+  "processedPitch": {
+    "voicedFrames": 7299,
+    "medianF0": 214.1,
+    "p10": 162.1,
+    "p90": 272.2,
+    "stdHz": 42.9
+  },
+  "wordCount": 409,
+  "estimatedSpokenWPM": 247.78,
+  "duration": 111.06666666666666
+}

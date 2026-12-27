@@ -1,0 +1,23 @@
+{
+  "version": "V6_4sets_animatedFaces_stairs_zeroOcclusion",
+  "bgm": "<authorized local BGM input; not archived> (-14 dB under narration)",
+  "durationSec": 111.067,
+  "resolution": "720x1280",
+  "captureFps": 12,
+  "outputFps": 30,
+  "framesScanned": 1333,
+  "darkFramesCount": 0,
+  "darkFramesSample": [],
+  "flatFramesCount": 0,
+  "flatFramesSample": [],
+  "blackDetectCount": 0,
+  "blackIntervals": [],
+  "loudness": [
+    "[Parsed_ebur128_0 @ 0000020c99187380] t: 110.599979 TARGET:-23 LUFS    M: -39.2 S: -15.2     I: -15.0 LUFS       LRA:   1.4 LU  FTPK: -37.6 -36.7 dBFS  TPK:  -2.7  -2.2 dBFS",
+    "[Parsed_ebur128_0 @ 0000020c99187380] t: 110.699979 TARGET:-23 LUFS    M: -42.0 S: -15.2     I: -15.0 LUFS       LRA:   1.4 LU  FTPK: -43.7 -42.5 dBFS  TPK:  -2.7  -2.2 dBFS",
+    "I:         -15.0 LUFS",
+    "Peak:       -2.2 dBFS"
+  ],
+  "masterSizeMB": 106.25,
+  "compactSizeMB": 32.12
+}

@@ -1,0 +1,14 @@
+# Kite next-part director gate
+
+Use DirectorGuard.luau as a ModuleScript in the next episode. Episode 08 remains unchanged.
+
+1. Build each actor in a verified neutral pose. Capture it once via captureNeutral; call reset on each frame before animation. Use poseArms rather than stacking saved shoulder rotations. Apply natural opposite arm/leg gait. Use elbows/wrists for raised expressions without backward shoulder flips. For legs and props, keep the existing collision sweeps and add actual per-limb contact audits.
+2. Author continuous scene-local movement curves. Resolve collisions at deterministic timestamps before/current/after the frame; do not use the previous shot or camera as motion. Call placeFacing with the resolved anchor including rig ground offset. If the path stops, keep the authored facing or select an idle pose, not a run-in-place. Check pivot-front alignment for every character.
+3. After settling joints, call auditPose for all active characters at every rendered frame. A failed check blocks the render; correct the pose/staging instead of hiding the actor or widening tolerances. Also run V8's actor/environment sweeps and exact overlap checks; center-plane test is not a complete limb collision detector.
+4. For every camera setup declare a motivating action, focus target(s), shot size, movement direction, and intentional axis changes. Use a wide establishing view when moving sets, medium action shot with visible hands/feet, then a reaction/insert as motivated. Follow screen direction (180-degree rule) unless a neutral establishing shot bridges an intentional reversal.
+5. Set Camera.CFrame and Focus together, settle the actual viewport, check cameraCheck with head, hand, body, and relevant prop points appropriate to the shot. Include occluding scenery and other actors. Preserve portrait safe zones, lead room and visible faces; do not falsely require feet in a close-up. Block accidental direction reversal or occlusion.
+6. Before full render, inspect moving previews of every travel, turn, contact, and camera cut; scrub first/mid/last per shot, particularly transitions. Sample decoded images at every cut plus every flagged frame. Fix issues and re-run; numerical checks do not replace visual approval.
+
+DirectorGuard is a new reusable implementation; integration and actual Studio visual validation await the next episode scene/rig. Do not mark a final animation approved just because guards are available.
+
+Open shot-review.html locally, load the episode MP4 and shots.json, then review each cut and export a manual receipt. The UI follows the installed Vercel Web Interface Guidelines (semantic controls, labels, visible focus, responsive layout, local files, explicit review status, unsaved-change protection). It does not replace the Studio collision/pose/camera tests.

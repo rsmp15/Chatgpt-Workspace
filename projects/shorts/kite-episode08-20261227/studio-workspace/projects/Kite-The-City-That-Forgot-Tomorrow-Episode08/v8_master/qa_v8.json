@@ -1,0 +1,20 @@
+{
+  "status": "PASS_TECHNICAL",
+  "fp": "ba8d2f6ea09ece0bc1370e02edce3ebcf4efbcdb5a218910716b6e59e94da1d0",
+  "duration": 111.066667,
+  "fps": 30,
+  "sourceFramesVerified": 3332,
+  "badDarkFrames": 0,
+  "badFlatFrames": 0,
+  "whiteoutFrames": 0,
+  "blackIntervals": 0,
+  "duplicateSourceFrames": 0,
+  "lufs": -15.0,
+  "peakDbfs": -2.2,
+  "masterSha256": "8ccf615ad8cfc783efd9f9ccc5959285bf7efbc2bc8c0bf045f8da5dfdc7c546",
+  "mediaInputs": {
+    "mix": "25de0740a5345e729118c41b2772f1ff57e15f504ec00a28bcbb1ce31fa5c852",
+    "captions": "f1d842c65d576bea93da626f6312587d9cd0de460e3846a90647fcfefc875da8"
+  },
+  "manualReviewRequired": true
+}

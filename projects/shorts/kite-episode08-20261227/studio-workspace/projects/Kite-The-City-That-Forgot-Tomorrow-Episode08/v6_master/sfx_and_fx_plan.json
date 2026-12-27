@@ -1,0 +1,799 @@
+{
+  "project": "Kite-The-City-That-Forgot-Tomorrow-Episode08",
+  "version": "v6_master",
+  "duration": 111.06666666666666,
+  "sampleRate": 48000,
+  "channels": 2,
+  "narrationSource": "../Episode08-Exact-Guide-Narration.wav",
+  "bgmSource": "<authorized local BGM input; not archived>",
+  "bgmRelativeDb": -14.0,
+  "targetLufs": -15.0,
+  "targetTruePeakDb": -1.5,
+  "targetLra": 11.0,
+  "outputFile": "final-mix-v6.wav",
+  "sfxCues": [
+    {
+      "id": "sfx_01",
+      "t": 0.12,
+      "type": "calendar_page_flip",
+      "duration": 0.35,
+      "gainDb": -13.0,
+      "anchorWord": "In",
+      "sceneKey": "blank_hook",
+      "reason": "Opening crisp paper flip introducing the town's giant calendar"
+    },
+    {
+      "id": "sfx_02",
+      "t": 1.5,
+      "type": "calendar_page_flip",
+      "duration": 0.45,
+      "gainDb": -11.0,
+      "anchorWord": "calendar",
+      "sceneKey": "blank_hook",
+      "reason": "Giant calendar page snaps awake on the hook beat"
+    },
+    {
+      "id": "sfx_03",
+      "t": 2.58,
+      "type": "blank_stamp_thud",
+      "duration": 0.35,
+      "gainDb": -12.0,
+      "anchorWord": "blank.",
+      "sceneKey": "blank_hook",
+      "reason": "Soft muffled impact emphasizing the completely blank board"
+    },
+    {
+      "id": "sfx_04",
+      "t": 4.34,
+      "type": "hollow_wind_gust",
+      "duration": 0.85,
+      "gainDb": -16.0,
+      "anchorWord": "tomorrow.",
+      "sceneKey": "blank_hook",
+      "reason": "Eerie quiet breeze underscoring the forgotten word tomorrow"
+    },
+    {
+      "id": "sfx_05",
+      "t": 6.42,
+      "type": "sign_creak_tick",
+      "duration": 0.3,
+      "gainDb": -14.0,
+      "anchorWord": "today.",
+      "sceneKey": "street_signs",
+      "reason": "Dry wooden sign creak as every sign reads TODAY"
+    },
+    {
+      "id": "sfx_06",
+      "t": 7.36,
+      "type": "clock_tick",
+      "duration": 0.22,
+      "gainDb": -12.0,
+      "anchorWord": "clock",
+      "sceneKey": "street_signs",
+      "reason": "Single crisp escapement tick on clock mention"
+    },
+    {
+      "id": "sfx_07",
+      "t": 7.54,
+      "type": "clock_stop_clack",
+      "duration": 0.4,
+      "gainDb": -11.0,
+      "anchorWord": "stopped",
+      "sceneKey": "street_signs",
+      "reason": "Mechanical gear halt as clocks freeze at 11:59"
+    },
+    {
+      "id": "sfx_08",
+      "t": 8.2,
+      "type": "clock_tick",
+      "duration": 0.22,
+      "gainDb": -14.0,
+      "anchorWord": ".59",
+      "sceneKey": "street_signs",
+      "reason": "Stalled final tick emphasizing 11:59"
+    },
+    {
+      "id": "sfx_09",
+      "t": 12.6,
+      "type": "sack_rustle",
+      "duration": 0.55,
+      "gainDb": -14.0,
+      "anchorWord": "flower",
+      "sceneKey": "bakery_problem",
+      "reason": "Soft burlap rustle for the baker's empty flour sacks"
+    },
+    {
+      "id": "sfx_10",
+      "t": 15.34,
+      "type": "clock_tick",
+      "duration": 0.22,
+      "gainDb": -16.0,
+      "anchorWord": "tomorrow.",
+      "sceneKey": "bakery_problem",
+      "reason": "Subtle distant tick tying the bakery's dilemma to frozen time"
+    },
+    {
+      "id": "sfx_11",
+      "t": 18.36,
+      "type": "room_ambience_tick",
+      "duration": 0.4,
+      "gainDb": -18.0,
+      "anchorWord": "dusty",
+      "sceneKey": "courier_office",
+      "reason": "Quiet interior tick setting up Kite's dusty courier office"
+    },
+    {
+      "id": "sfx_12",
+      "t": 19.96,
+      "type": "compass_spin",
+      "duration": 0.7,
+      "gainDb": -10.0,
+      "anchorWord": "compass",
+      "sceneKey": "courier_office",
+      "reason": "Brass needle whirring rapidly on the paper-plane compass"
+    },
+    {
+      "id": "sfx_13",
+      "t": 20.6,
+      "type": "compass_lock",
+      "duration": 0.45,
+      "gainDb": -9.0,
+      "anchorWord": "spun",
+      "sceneKey": "courier_office",
+      "reason": "Resonant magnetic snap locking straight toward the clocktower"
+    },
+    {
+      "id": "sfx_14",
+      "t": 23.22,
+      "type": "door_burst",
+      "duration": 0.45,
+      "gainDb": -10.0,
+      "anchorWord": "burst",
+      "sceneKey": "mina_clue",
+      "reason": "Quick wooden door thump and latch as Mina bursts into the office"
+    },
+    {
+      "id": "sfx_15",
+      "t": 24.6,
+      "type": "gear_tooth_click",
+      "duration": 0.38,
+      "gainDb": -10.0,
+      "anchorWord": "gear",
+      "sceneKey": "mina_clue",
+      "reason": "Bright metallic clink introducing the cracked golden gear tooth"
+    },
+    {
+      "id": "sfx_16",
+      "t": 26.98,
+      "type": "jam_grind",
+      "duration": 0.5,
+      "gainDb": -13.0,
+      "anchorWord": "jammed.",
+      "sceneKey": "mina_clue",
+      "reason": "Dull mechanical scrape on Mina's warning about the tower"
+    },
+    {
+      "id": "sfx_17",
+      "t": 30.42,
+      "type": "compass_lock",
+      "duration": 0.55,
+      "gainDb": -8.5,
+      "anchorWord": "locked",
+      "sceneKey": "compare_compass",
+      "reason": "Clear brass lock chime when the needle aligns with the golden tooth"
+    },
+    {
+      "id": "sfx_18",
+      "t": 31.4,
+      "type": "amber_glow_swell",
+      "duration": 1.1,
+      "gainDb": -12.0,
+      "anchorWord": "glowed",
+      "sceneKey": "compare_compass",
+      "reason": "Warm harmonic shimmer as the compass glows amber"
+    },
+    {
+      "id": "sfx_19",
+      "t": 32.94,
+      "type": "footsteps_stone",
+      "duration": 1.1,
+      "gainDb": -15.0,
+      "anchorWord": "raced",
+      "sceneKey": "clock_bridge",
+      "reason": "Quick paired footsteps running across the stone clock bridge"
+    },
+    {
+      "id": "sfx_20",
+      "t": 35.38,
+      "type": "calendar_page_flip",
+      "duration": 0.65,
+      "gainDb": -10.5,
+      "anchorWord": "whipped",
+      "sceneKey": "clock_bridge",
+      "reason": "Flurry of blank calendar pages whipping past their boots"
+    },
+    {
+      "id": "sfx_21",
+      "t": 36.5,
+      "type": "wind_gust",
+      "duration": 1.25,
+      "gainDb": -13.0,
+      "anchorWord": "cold",
+      "sceneKey": "clock_bridge",
+      "reason": "Cold night wind sweeping across the exposed bridge"
+    },
+    {
+      "id": "sfx_22",
+      "t": 38.02,
+      "type": "wind_gust",
+      "duration": 1.35,
+      "gainDb": -9.5,
+      "anchorWord": "huge",
+      "sceneKey": "gust_catch",
+      "reason": "Strong sudden wind blast threatening Mina's satchel"
+    },
+    {
+      "id": "sfx_23",
+      "t": 38.8,
+      "type": "satchel_scrape",
+      "duration": 0.4,
+      "gainDb": -11.0,
+      "anchorWord": "knocked",
+      "sceneKey": "gust_catch",
+      "reason": "Leather-on-stone brush as the satchel slides toward the rail"
+    },
+    {
+      "id": "sfx_24",
+      "t": 40.64,
+      "type": "lunge_whoosh",
+      "duration": 0.38,
+      "gainDb": -10.5,
+      "anchorWord": "lunged",
+      "sceneKey": "gust_catch",
+      "reason": "Quick cloth/air whoosh as Kite dives forward"
+    },
+    {
+      "id": "sfx_25",
+      "t": 41.28,
+      "type": "strap_catch_snap",
+      "duration": 0.3,
+      "gainDb": -9.5,
+      "anchorWord": "caught",
+      "sceneKey": "gust_catch",
+      "reason": "Tight leather strap snap confirming the catch"
+    },
+    {
+      "id": "sfx_26",
+      "t": 44.08,
+      "type": "iron_bar_clang",
+      "duration": 0.55,
+      "gainDb": -10.5,
+      "anchorWord": "iron",
+      "sceneKey": "tower_door",
+      "reason": "Heavy metallic ring establishing the iron bar blocking the door"
+    },
+    {
+      "id": "sfx_27",
+      "t": 45.84,
+      "type": "iron_bar_lift",
+      "duration": 1.45,
+      "gainDb": -9.5,
+      "anchorWord": "pulled",
+      "sceneKey": "tower_door",
+      "reason": "Strained iron scrape and heavy door groan as both push it open"
+    },
+    {
+      "id": "sfx_28",
+      "t": 49.1,
+      "type": "vault_resonance",
+      "duration": 1.4,
+      "gainDb": -14.0,
+      "anchorWord": "brass",
+      "sceneKey": "gear_vault",
+      "reason": "Low cavernous brass drone inside the towering gear vault"
+    },
+    {
+      "id": "sfx_29",
+      "t": 51.78,
+      "type": "clock_stop_clack",
+      "duration": 0.45,
+      "gainDb": -12.0,
+      "anchorWord": "frozen",
+      "sceneKey": "gear_vault",
+      "reason": "Stiff metal tension emphasizing the frozen main gear"
+    },
+    {
+      "id": "sfx_30",
+      "t": 54.04,
+      "type": "gear_hoist",
+      "duration": 0.7,
+      "gainDb": -12.0,
+      "anchorWord": "hoisted",
+      "sceneKey": "insert_tooth",
+      "reason": "Effort lift scrape raising the golden tooth into the wheel"
+    },
+    {
+      "id": "sfx_31",
+      "t": 55.84,
+      "type": "gear_tooth_click",
+      "duration": 0.4,
+      "gainDb": -7.5,
+      "anchorWord": "clicked",
+      "sceneKey": "insert_tooth",
+      "reason": "Hero crisp golden-tooth latch snap seating cleanly into the gear"
+    },
+    {
+      "id": "sfx_32",
+      "t": 57.16,
+      "type": "gears_waking_rumble",
+      "duration": 2.1,
+      "gainDb": -9.0,
+      "anchorWord": "chamber",
+      "sceneKey": "insert_tooth",
+      "reason": "Deep clockwork groan and rhythmic brass rumble waking the tower"
+    },
+    {
+      "id": "sfx_33",
+      "t": 58.8,
+      "type": "alert_stinger",
+      "duration": 0.38,
+      "gainDb": -10.0,
+      "anchorWord": "Weight,",
+      "sceneKey": "orin_stop",
+      "reason": "Sudden urgent brass sting on Caretaker Orin's 'Wait!'"
+    },
+    {
+      "id": "sfx_34",
+      "t": 59.7,
+      "type": "footsteps_stairs",
+      "duration": 0.9,
+      "gainDb": -14.0,
+      "anchorWord": "hurried",
+      "sceneKey": "orin_stop",
+      "reason": "Descending wooden/stone stair steps as Orin rushes down"
+    },
+    {
+      "id": "sfx_35",
+      "t": 60.88,
+      "type": "lantern_whoosh",
+      "duration": 0.65,
+      "gainDb": -10.5,
+      "anchorWord": "glowing",
+      "sceneKey": "orin_stop",
+      "reason": "Warm swinging flame-air whoosh as Orin waves his lantern"
+    },
+    {
+      "id": "sfx_36",
+      "t": 62.74,
+      "type": "bell_foreshadow_hum",
+      "duration": 0.95,
+      "gainDb": -15.0,
+      "anchorWord": "midnight",
+      "sceneKey": "orin_stop",
+      "reason": "Distant faint bronze harmonic foreshadowing the midnight bell"
+    },
+    {
+      "id": "sfx_37",
+      "t": 64.32,
+      "type": "wind_gust",
+      "duration": 1.2,
+      "gainDb": -14.0,
+      "anchorWord": "climbed",
+      "sceneKey": "belfry_climb",
+      "reason": "Open-air night wind greeting them on the bell platform"
+    },
+    {
+      "id": "sfx_38",
+      "t": 67.9,
+      "type": "clock_tremble_tick",
+      "duration": 0.85,
+      "gainDb": -10.5,
+      "anchorWord": "trembled",
+      "sceneKey": "belfry_climb",
+      "reason": "Taut trembling escapement shudder one inch from twelve"
+    },
+    {
+      "id": "sfx_39",
+      "t": 70.56,
+      "type": "lantern_settle",
+      "duration": 0.5,
+      "gainDb": -15.0,
+      "anchorWord": "lantern",
+      "sceneKey": "orin_truth",
+      "reason": "Gentle brass handle clink as Orin lowers his lantern"
+    },
+    {
+      "id": "sfx_40",
+      "t": 72.5,
+      "type": "distant_storm_rumble",
+      "duration": 1.6,
+      "gainDb": -13.0,
+      "anchorWord": "storm",
+      "sceneKey": "orin_truth",
+      "reason": "Low filtered thunder memory under Orin's storm flashback"
+    },
+    {
+      "id": "sfx_41",
+      "t": 73.96,
+      "type": "jam_grind",
+      "duration": 0.45,
+      "gainDb": -13.0,
+      "anchorWord": "jammed",
+      "sceneKey": "orin_truth",
+      "reason": "Memory echo of jamming the main gear"
+    },
+    {
+      "id": "sfx_42",
+      "t": 77.26,
+      "type": "hollow_wind_gust",
+      "duration": 1.4,
+      "gainDb": -17.0,
+      "anchorWord": "quiet",
+      "sceneKey": "look_at_city",
+      "reason": "Hushed air bed over the quiet, dreaming-less town below"
+    },
+    {
+      "id": "sfx_43",
+      "t": 82.6,
+      "type": "rope_creak",
+      "duration": 0.65,
+      "gainDb": -14.0,
+      "anchorWord": "bell",
+      "sceneKey": "choice_moment",
+      "reason": "Subtle hemp tension creak as Orin steps beside the bell rope"
+    },
+    {
+      "id": "sfx_44",
+      "t": 85.86,
+      "type": "warm_chord_hint",
+      "duration": 1.3,
+      "gainDb": -14.0,
+      "anchorWord": "brave",
+      "sceneKey": "choice_moment",
+      "reason": "Soft hopeful harmonic bloom lifting Mina's line"
+    },
+    {
+      "id": "sfx_45",
+      "t": 88.1,
+      "type": "rope_creak",
+      "duration": 0.95,
+      "gainDb": -11.0,
+      "anchorWord": "grabbed",
+      "sceneKey": "pull_rope",
+      "reason": "Taut rope fibers gripping as all three grab on"
+    },
+    {
+      "id": "sfx_46",
+      "t": 89.34,
+      "type": "rope_pull_strain",
+      "duration": 1.2,
+      "gainDb": -10.0,
+      "anchorWord": "pulled",
+      "sceneKey": "pull_rope",
+      "reason": "Heavy upward pulley strain as they heave together"
+    },
+    {
+      "id": "sfx_47",
+      "t": 90.74,
+      "type": "bell_swing_whoosh",
+      "duration": 1.65,
+      "gainDb": -9.5,
+      "anchorWord": "bell",
+      "sceneKey": "pull_rope",
+      "reason": "Massive bronze mass sweeping air into the midnight sky"
+    },
+    {
+      "id": "sfx_48",
+      "t": 93.62,
+      "type": "bell_chime",
+      "duration": 4.5,
+      "gainDb": -5.5,
+      "anchorWord": "chime",
+      "sceneKey": "midnight_chime",
+      "reason": "HERO deep bronze cathedral bell chime echoing across every rooftop"
+    },
+    {
+      "id": "sfx_49",
+      "t": 95.7,
+      "type": "clocks_snap_cascade",
+      "duration": 0.95,
+      "gainDb": -9.5,
+      "anchorWord": "snapped",
+      "sceneKey": "midnight_chime",
+      "reason": "Rapid cascading mechanical ticks as town clocks jump past 11:59"
+    },
+    {
+      "id": "sfx_50",
+      "t": 97.22,
+      "type": "golden_light_swell",
+      "duration": 2.1,
+      "gainDb": -10.0,
+      "anchorWord": "warm",
+      "sceneKey": "midnight_chime",
+      "reason": "Luminous harmonic swell as warm golden light floods the square"
+    },
+    {
+      "id": "sfx_51",
+      "t": 99.42,
+      "type": "sunrise_swell",
+      "duration": 2.8,
+      "gainDb": -10.0,
+      "anchorWord": "sunrise,",
+      "sceneKey": "tomorrow_plaza",
+      "reason": "Bright warm major sunrise pad swell opening the finale"
+    },
+    {
+      "id": "sfx_52",
+      "t": 101.76,
+      "type": "crowd_cheer",
+      "duration": 2.2,
+      "gainDb": -12.5,
+      "anchorWord": "Kids",
+      "sceneKey": "tomorrow_plaza",
+      "reason": "Warm subtle celebratory crowd/kids cheer texture in the plaza"
+    },
+    {
+      "id": "sfx_53",
+      "t": 103.08,
+      "type": "chalk_scribble",
+      "duration": 0.95,
+      "gainDb": -13.0,
+      "anchorWord": "chalk",
+      "sceneKey": "tomorrow_plaza",
+      "reason": "Playful crisp chalk strokes filling the calendar board"
+    },
+    {
+      "id": "sfx_54",
+      "t": 105.94,
+      "type": "lantern_settle",
+      "duration": 0.48,
+      "gainDb": -15.0,
+      "anchorWord": "lantern",
+      "sceneKey": "payoff_end",
+      "reason": "Warm final clink as Orin sets his lantern beside the bread basket"
+    },
+    {
+      "id": "sfx_55",
+      "t": 109.24,
+      "type": "sunrise_swell",
+      "duration": 1.75,
+      "gainDb": -12.0,
+      "anchorWord": "city",
+      "sceneKey": "payoff_end",
+      "reason": "Gentle warm closing resolution chord fading cleanly to end"
+    }
+  ],
+  "fxOverlays": [
+    {
+      "id": "fx_01",
+      "t": 2.58,
+      "duration": 0.65,
+      "type": "comic_callout",
+      "text": "?!",
+      "intensity": 0.85,
+      "anchorWord": "blank.",
+      "sceneKey": "blank_hook",
+      "reason": "Punchy hook reaction above the blank calendar board"
+    },
+    {
+      "id": "fx_02",
+      "t": 4.34,
+      "duration": 0.85,
+      "type": "comic_callout",
+      "text": "???",
+      "intensity": 0.7,
+      "anchorWord": "tomorrow.",
+      "sceneKey": "blank_hook",
+      "reason": "Mystery reinforcement when nobody remembers the word tomorrow"
+    },
+    {
+      "id": "fx_03",
+      "t": 7.54,
+      "duration": 0.35,
+      "type": "impact_shake",
+      "text": "",
+      "intensity": 0.35,
+      "anchorWord": "stopped",
+      "sceneKey": "street_signs",
+      "reason": "Subtle jolt as clocks halt at 11:59"
+    },
+    {
+      "id": "fx_04",
+      "t": 19.96,
+      "duration": 0.9,
+      "type": "speed_lines",
+      "text": "",
+      "intensity": 0.65,
+      "anchorWord": "compass",
+      "sceneKey": "courier_office",
+      "reason": "Radial comic lines drawing focus to the spinning brass compass"
+    },
+    {
+      "id": "fx_05",
+      "t": 20.6,
+      "duration": 0.55,
+      "type": "comic_callout",
+      "text": "!",
+      "intensity": 0.85,
+      "anchorWord": "spun",
+      "sceneKey": "courier_office",
+      "reason": "Discovery sting when the needle points straight at the tower"
+    },
+    {
+      "id": "fx_06",
+      "t": 23.22,
+      "duration": 0.35,
+      "type": "impact_shake",
+      "text": "",
+      "intensity": 0.45,
+      "anchorWord": "burst",
+      "sceneKey": "mina_clue",
+      "reason": "Sharp quick shake as Mina bursts through the office door"
+    },
+    {
+      "id": "fx_07",
+      "t": 30.42,
+      "duration": 0.6,
+      "type": "flash_amber",
+      "text": "",
+      "intensity": 0.5,
+      "anchorWord": "locked",
+      "sceneKey": "compare_compass",
+      "reason": "Warm amber rim pulse on needle-to-tooth lock"
+    },
+    {
+      "id": "fx_08",
+      "t": 32.94,
+      "duration": 1.3,
+      "type": "speed_lines",
+      "text": "",
+      "intensity": 0.7,
+      "anchorWord": "raced",
+      "sceneKey": "clock_bridge",
+      "reason": "Directional sprint lines across the clock bridge"
+    },
+    {
+      "id": "fx_09",
+      "t": 38.02,
+      "duration": 0.75,
+      "type": "speed_lines",
+      "text": "",
+      "intensity": 0.9,
+      "anchorWord": "huge",
+      "sceneKey": "gust_catch",
+      "reason": "Intense wind-streak lines during the bridge gust"
+    },
+    {
+      "id": "fx_10",
+      "t": 40.64,
+      "duration": 0.45,
+      "type": "comic_callout",
+      "text": "!",
+      "intensity": 0.95,
+      "anchorWord": "lunged",
+      "sceneKey": "gust_catch",
+      "reason": "High-stakes alert burst as Kite dives for the satchel"
+    },
+    {
+      "id": "fx_11",
+      "t": 41.28,
+      "duration": 0.3,
+      "type": "impact_shake",
+      "text": "",
+      "intensity": 0.5,
+      "anchorWord": "caught",
+      "sceneKey": "gust_catch",
+      "reason": "Crisp catch recoil when Kite grabs the strap"
+    },
+    {
+      "id": "fx_12",
+      "t": 45.84,
+      "duration": 0.65,
+      "type": "impact_shake",
+      "text": "",
+      "intensity": 0.4,
+      "anchorWord": "pulled",
+      "sceneKey": "tower_door",
+      "reason": "Subtle heavy rumble shake as they heave the iron bar"
+    },
+    {
+      "id": "fx_13",
+      "t": 55.84,
+      "duration": 0.45,
+      "type": "flash_amber",
+      "text": "",
+      "intensity": 0.65,
+      "anchorWord": "clicked",
+      "sceneKey": "insert_tooth",
+      "reason": "Golden spark flash as the tooth seats tightly"
+    },
+    {
+      "id": "fx_14",
+      "t": 57.16,
+      "duration": 1.15,
+      "type": "impact_shake",
+      "text": "",
+      "intensity": 0.55,
+      "anchorWord": "chamber",
+      "sceneKey": "insert_tooth",
+      "reason": "Deep low-frequency shake as the brass gear vault wakes up"
+    },
+    {
+      "id": "fx_15",
+      "t": 58.8,
+      "duration": 0.65,
+      "type": "comic_callout",
+      "text": "!",
+      "intensity": 1.0,
+      "anchorWord": "Weight,",
+      "sceneKey": "orin_stop",
+      "reason": "Bold urgent exclamation on Caretaker Orin's 'Wait!'"
+    },
+    {
+      "id": "fx_16",
+      "t": 67.9,
+      "duration": 0.65,
+      "type": "impact_shake",
+      "text": "",
+      "intensity": 0.3,
+      "anchorWord": "trembled",
+      "sceneKey": "belfry_climb",
+      "reason": "Micro-jitter syncing with the trembling clock hand"
+    },
+    {
+      "id": "fx_17",
+      "t": 89.34,
+      "duration": 0.85,
+      "type": "speed_lines",
+      "text": "",
+      "intensity": 0.8,
+      "anchorWord": "pulled",
+      "sceneKey": "pull_rope",
+      "reason": "Vertical action lines amplifying the triple rope pull"
+    },
+    {
+      "id": "fx_18",
+      "t": 93.62,
+      "duration": 0.55,
+      "type": "white_flash",
+      "text": "",
+      "intensity": 0.95,
+      "anchorWord": "chime",
+      "sceneKey": "midnight_chime",
+      "reason": "Signature bright white flash on the hero midnight bell strike"
+    },
+    {
+      "id": "fx_19",
+      "t": 93.62,
+      "duration": 0.9,
+      "type": "impact_shake",
+      "text": "",
+      "intensity": 0.75,
+      "anchorWord": "chime",
+      "sceneKey": "midnight_chime",
+      "reason": "Deep shockwave shake echoing the bronze bell strike"
+    },
+    {
+      "id": "fx_20",
+      "t": 97.22,
+      "duration": 1.8,
+      "type": "golden_bloom",
+      "text": "",
+      "intensity": 0.75,
+      "anchorWord": "warm",
+      "sceneKey": "midnight_chime",
+      "reason": "Warm expanding golden light bloom flooding the town square"
+    },
+    {
+      "id": "fx_21",
+      "t": 99.42,
+      "duration": 2.2,
+      "type": "golden_bloom",
+      "text": "",
+      "intensity": 0.65,
+      "anchorWord": "sunrise,",
+      "sceneKey": "tomorrow_plaza",
+      "reason": "Soft luminous sunrise warmth over the colorful chalk calendar"
+    }
+  ]
+}

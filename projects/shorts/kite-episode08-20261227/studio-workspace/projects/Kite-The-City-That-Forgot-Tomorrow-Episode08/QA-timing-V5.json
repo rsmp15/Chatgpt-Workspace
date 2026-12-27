@@ -1,0 +1,15 @@
+{
+  "version": "V5_autoTagged_numbersBGM",
+  "bgm": "<authorized local BGM input; not archived> (-14 dB under narration)",
+  "durationSec": 111.067,
+  "resolution": "720x1280",
+  "captureFps": 12,
+  "outputFps": 30,
+  "framesCaptured": 1333,
+  "masterSizeMB": 107.42,
+  "compactSizeMB": 36.84,
+  "blackDetectCount": 1,
+  "blackIntervals": [
+    "[Parsed_blackdetect_0 @ 000002926fe32d80] black_start:37 black_end:37.1 black_duration:0.1"
+  ]
+}

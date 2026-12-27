@@ -1,0 +1,8 @@
+[
+  { "name": "insert_asset", "arguments": { "assetId": "7022675655", "assetType": "Model", "assetName": "Medieval clock tower" } },
+  { "name": "insert_asset", "arguments": { "assetId": "114674753639058", "assetType": "Model", "assetName": "Bakery" } },
+  { "name": "insert_asset", "arguments": { "assetId": "81005446479849", "assetType": "Model", "assetName": "Corner Building" } },
+  { "name": "insert_asset", "arguments": { "assetId": "8556375773", "assetType": "Model", "assetName": "Low-Poly Oak Trees Asset Pack" } },
+  { "name": "insert_asset", "arguments": { "assetId": "1730205732", "assetType": "Model", "assetName": "Medieval Lantern Post" } },
+  { "name": "insert_asset", "arguments": { "assetId": "192901091", "assetType": "Model", "assetName": "Sparrow" } }
+]

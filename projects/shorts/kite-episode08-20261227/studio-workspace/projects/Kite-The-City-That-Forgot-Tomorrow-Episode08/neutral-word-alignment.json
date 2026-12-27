@@ -1,0 +1,2840 @@
+{
+  "text": " In this town, every morning the giant calendar wakes up completely blank. Nobody remembers the word tomorrow. Every street sign just said today. Every clock stopped at 11.59 and nobody dared to plan a single thing. At the bakery, the baker stared at empty flower sacks. He couldn't guess how many loaves to make without knowing tomorrow. I'm kite the town courier. Inside my dusty office, my old brass paper plane compass suddenly spun straight toward the clock tower. Then my friend Mina burst in carrying a cracked golden gear tooth. She whispered something inside the tower is jammed. We held the golden tooth next to my compass. It's needle locked onto the metal and glowed warm amber. We raced across the stone-clock bridge, while Blank calendar pages whipped past our boots in the cold night wind. A huge gust nearly knocked Mina's satchel over the rail. I lunged forward and caught the strap with both hands. At the tower door, a heavy iron bar blocked the entrance. Mina pulled her side while I leaned my shoulder in. Inside the gear vault, brass wheels loomed over our heads. One giant main gear sat frozen with a single missing tooth. We hoisted the golden tooth into place. It clicked in tightly and the whole brass chamber groaned awake. Weight, caretaker, orren hurried down the stairs, waving a glowing lantern. Stop the gear before the midnight bell rings. We climbed up to the open bell platform, overlooking the lanternlit city. The clock hand trembled one inch from 12. Orrin lowered his lantern inside. Years ago a terrible storm scared everyone. I jammed the gear so nobody would worry about tomorrow. I looked down at the quiet streets. Without tomorrow the baker stopped dreaming and kids stopped drawing chalk pictures. Or in step beside the bell rope, if I let it ring everyone will feel scared again, Mina said or brave enough to rebuild. All three of us grabbed the thick rope together and pulled hard, the giant bronze bell swung clear into the midnight sky. deep chime chime echoed across every rooftop, clock snapped past 1159 and warm golden light flooded the square. At sunrise, the blank calendar wasn't blank anymore. Kids covered the whole board with colorful chalk plans for town picnic. Orange set down his lantern beside a fresh basket of bread, turns out tomorrow wasn't scary, the city just missed its turn.",
+  "chunks": [
+    {
+      "text": " In",
+      "timestamp": [
+        0.0,
+        0.26
+      ]
+    },
+    {
+      "text": " this",
+      "timestamp": [
+        0.26,
+        0.44
+      ]
+    },
+    {
+      "text": " town,",
+      "timestamp": [
+        0.44,
+        0.92
+      ]
+    },
+    {
+      "text": " every",
+      "timestamp": [
+        0.92,
+        1.1
+      ]
+    },
+    {
+      "text": " morning",
+      "timestamp": [
+        1.1,
+        1.4
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        1.4,
+        1.58
+      ]
+    },
+    {
+      "text": " giant",
+      "timestamp": [
+        1.58,
+        1.88
+      ]
+    },
+    {
+      "text": " calendar",
+      "timestamp": [
+        1.88,
+        2.36
+      ]
+    },
+    {
+      "text": " wakes",
+      "timestamp": [
+        2.36,
+        2.6
+      ]
+    },
+    {
+      "text": " up",
+      "timestamp": [
+        2.6,
+        2.8
+      ]
+    },
+    {
+      "text": " completely",
+      "timestamp": [
+        2.8,
+        3.22
+      ]
+    },
+    {
+      "text": " blank.",
+      "timestamp": [
+        3.22,
+        4.06
+      ]
+    },
+    {
+      "text": " Nobody",
+      "timestamp": [
+        4.06,
+        4.4
+      ]
+    },
+    {
+      "text": " remembers",
+      "timestamp": [
+        4.4,
+        4.86
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        4.86,
+        5.12
+      ]
+    },
+    {
+      "text": " word",
+      "timestamp": [
+        5.22,
+        5.28
+      ]
+    },
+    {
+      "text": " tomorrow.",
+      "timestamp": [
+        5.28,
+        6.46
+      ]
+    },
+    {
+      "text": " Every",
+      "timestamp": [
+        6.46,
+        6.9
+      ]
+    },
+    {
+      "text": " street",
+      "timestamp": [
+        6.9,
+        7.18
+      ]
+    },
+    {
+      "text": " sign",
+      "timestamp": [
+        7.18,
+        7.5
+      ]
+    },
+    {
+      "text": " just",
+      "timestamp": [
+        7.5,
+        7.8
+      ]
+    },
+    {
+      "text": " said",
+      "timestamp": [
+        7.8,
+        8.04
+      ]
+    },
+    {
+      "text": " today.",
+      "timestamp": [
+        8.04,
+        8.88
+      ]
+    },
+    {
+      "text": " Every",
+      "timestamp": [
+        8.88,
+        9.2
+      ]
+    },
+    {
+      "text": " clock",
+      "timestamp": [
+        9.2,
+        9.44
+      ]
+    },
+    {
+      "text": " stopped",
+      "timestamp": [
+        9.44,
+        9.78
+      ]
+    },
+    {
+      "text": " at",
+      "timestamp": [
+        9.78,
+        10.04
+      ]
+    },
+    {
+      "text": " 11",
+      "timestamp": [
+        10.04,
+        10.24
+      ]
+    },
+    {
+      "text": ".59",
+      "timestamp": [
+        10.24,
+        10.8
+      ]
+    },
+    {
+      "text": " and",
+      "timestamp": [
+        10.8,
+        11.08
+      ]
+    },
+    {
+      "text": " nobody",
+      "timestamp": [
+        11.08,
+        11.4
+      ]
+    },
+    {
+      "text": " dared",
+      "timestamp": [
+        11.4,
+        11.68
+      ]
+    },
+    {
+      "text": " to",
+      "timestamp": [
+        11.68,
+        11.92
+      ]
+    },
+    {
+      "text": " plan",
+      "timestamp": [
+        12.02,
+        12.1
+      ]
+    },
+    {
+      "text": " a",
+      "timestamp": [
+        12.1,
+        12.24
+      ]
+    },
+    {
+      "text": " single",
+      "timestamp": [
+        12.24,
+        12.5
+      ]
+    },
+    {
+      "text": " thing.",
+      "timestamp": [
+        12.5,
+        13.7
+      ]
+    },
+    {
+      "text": " At",
+      "timestamp": [
+        13.7,
+        13.9
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        13.9,
+        14.0
+      ]
+    },
+    {
+      "text": " bakery,",
+      "timestamp": [
+        14.0,
+        14.56
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        14.56,
+        14.64
+      ]
+    },
+    {
+      "text": " baker",
+      "timestamp": [
+        14.64,
+        14.88
+      ]
+    },
+    {
+      "text": " stared",
+      "timestamp": [
+        14.88,
+        15.22
+      ]
+    },
+    {
+      "text": " at",
+      "timestamp": [
+        15.22,
+        15.54
+      ]
+    },
+    {
+      "text": " empty",
+      "timestamp": [
+        15.54,
+        15.74
+      ]
+    },
+    {
+      "text": " flower",
+      "timestamp": [
+        15.74,
+        16.1
+      ]
+    },
+    {
+      "text": " sacks.",
+      "timestamp": [
+        16.1,
+        17.02
+      ]
+    },
+    {
+      "text": " He",
+      "timestamp": [
+        17.02,
+        17.16
+      ]
+    },
+    {
+      "text": " couldn't",
+      "timestamp": [
+        17.16,
+        17.4
+      ]
+    },
+    {
+      "text": " guess",
+      "timestamp": [
+        17.4,
+        17.54
+      ]
+    },
+    {
+      "text": " how",
+      "timestamp": [
+        17.54,
+        17.72
+      ]
+    },
+    {
+      "text": " many",
+      "timestamp": [
+        17.74,
+        17.92
+      ]
+    },
+    {
+      "text": " loaves",
+      "timestamp": [
+        17.92,
+        18.28
+      ]
+    },
+    {
+      "text": " to",
+      "timestamp": [
+        18.28,
+        18.4
+      ]
+    },
+    {
+      "text": " make",
+      "timestamp": [
+        18.4,
+        18.56
+      ]
+    },
+    {
+      "text": " without",
+      "timestamp": [
+        18.56,
+        18.88
+      ]
+    },
+    {
+      "text": " knowing",
+      "timestamp": [
+        18.88,
+        19.18
+      ]
+    },
+    {
+      "text": " tomorrow.",
+      "timestamp": [
+        19.18,
+        20.38
+      ]
+    },
+    {
+      "text": " I'm",
+      "timestamp": [
+        20.38,
+        20.82
+      ]
+    },
+    {
+      "text": " kite",
+      "timestamp": [
+        20.82,
+        21.0
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        21.0,
+        21.2
+      ]
+    },
+    {
+      "text": " town",
+      "timestamp": [
+        21.2,
+        21.44
+      ]
+    },
+    {
+      "text": " courier.",
+      "timestamp": [
+        21.44,
+        22.42
+      ]
+    },
+    {
+      "text": " Inside",
+      "timestamp": [
+        22.44,
+        22.72
+      ]
+    },
+    {
+      "text": " my",
+      "timestamp": [
+        22.72,
+        22.94
+      ]
+    },
+    {
+      "text": " dusty",
+      "timestamp": [
+        22.94,
+        23.16
+      ]
+    },
+    {
+      "text": " office,",
+      "timestamp": [
+        23.16,
+        23.84
+      ]
+    },
+    {
+      "text": " my",
+      "timestamp": [
+        23.84,
+        23.92
+      ]
+    },
+    {
+      "text": " old",
+      "timestamp": [
+        23.92,
+        24.12
+      ]
+    },
+    {
+      "text": " brass",
+      "timestamp": [
+        24.12,
+        24.38
+      ]
+    },
+    {
+      "text": " paper",
+      "timestamp": [
+        24.38,
+        24.68
+      ]
+    },
+    {
+      "text": " plane",
+      "timestamp": [
+        24.68,
+        24.94
+      ]
+    },
+    {
+      "text": " compass",
+      "timestamp": [
+        25.32,
+        25.34
+      ]
+    },
+    {
+      "text": " suddenly",
+      "timestamp": [
+        25.34,
+        25.74
+      ]
+    },
+    {
+      "text": " spun",
+      "timestamp": [
+        25.74,
+        26.02
+      ]
+    },
+    {
+      "text": " straight",
+      "timestamp": [
+        26.02,
+        26.38
+      ]
+    },
+    {
+      "text": " toward",
+      "timestamp": [
+        26.38,
+        26.62
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        26.62,
+        26.82
+      ]
+    },
+    {
+      "text": " clock",
+      "timestamp": [
+        26.82,
+        27.0
+      ]
+    },
+    {
+      "text": " tower.",
+      "timestamp": [
+        27.0,
+        28.18
+      ]
+    },
+    {
+      "text": " Then",
+      "timestamp": [
+        28.18,
+        28.36
+      ]
+    },
+    {
+      "text": " my",
+      "timestamp": [
+        28.36,
+        28.5
+      ]
+    },
+    {
+      "text": " friend",
+      "timestamp": [
+        28.5,
+        28.78
+      ]
+    },
+    {
+      "text": " Mina",
+      "timestamp": [
+        28.78,
+        29.0
+      ]
+    },
+    {
+      "text": " burst",
+      "timestamp": [
+        29.0,
+        29.3
+      ]
+    },
+    {
+      "text": " in",
+      "timestamp": [
+        29.3,
+        29.54
+      ]
+    },
+    {
+      "text": " carrying",
+      "timestamp": [
+        29.54,
+        29.88
+      ]
+    },
+    {
+      "text": " a",
+      "timestamp": [
+        30.0,
+        30.06
+      ]
+    },
+    {
+      "text": " cracked",
+      "timestamp": [
+        30.06,
+        30.32
+      ]
+    },
+    {
+      "text": " golden",
+      "timestamp": [
+        30.32,
+        30.74
+      ]
+    },
+    {
+      "text": " gear",
+      "timestamp": [
+        30.74,
+        30.98
+      ]
+    },
+    {
+      "text": " tooth.",
+      "timestamp": [
+        30.98,
+        31.78
+      ]
+    },
+    {
+      "text": " She",
+      "timestamp": [
+        31.78,
+        31.98
+      ]
+    },
+    {
+      "text": " whispered",
+      "timestamp": [
+        31.98,
+        32.42
+      ]
+    },
+    {
+      "text": " something",
+      "timestamp": [
+        32.42,
+        32.64
+      ]
+    },
+    {
+      "text": " inside",
+      "timestamp": [
+        32.64,
+        33.04
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        33.04,
+        33.24
+      ]
+    },
+    {
+      "text": " tower",
+      "timestamp": [
+        33.24,
+        33.5
+      ]
+    },
+    {
+      "text": " is",
+      "timestamp": [
+        33.5,
+        33.72
+      ]
+    },
+    {
+      "text": " jammed.",
+      "timestamp": [
+        33.72,
+        34.5
+      ]
+    },
+    {
+      "text": " We",
+      "timestamp": [
+        34.5,
+        35.1
+      ]
+    },
+    {
+      "text": " held",
+      "timestamp": [
+        35.1,
+        35.3
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        35.3,
+        35.46
+      ]
+    },
+    {
+      "text": " golden",
+      "timestamp": [
+        35.54,
+        35.76
+      ]
+    },
+    {
+      "text": " tooth",
+      "timestamp": [
+        35.76,
+        36.04
+      ]
+    },
+    {
+      "text": " next",
+      "timestamp": [
+        36.04,
+        36.34
+      ]
+    },
+    {
+      "text": " to",
+      "timestamp": [
+        36.34,
+        36.54
+      ]
+    },
+    {
+      "text": " my",
+      "timestamp": [
+        36.54,
+        36.66
+      ]
+    },
+    {
+      "text": " compass.",
+      "timestamp": [
+        36.66,
+        37.6
+      ]
+    },
+    {
+      "text": " It's",
+      "timestamp": [
+        37.6,
+        37.82
+      ]
+    },
+    {
+      "text": " needle",
+      "timestamp": [
+        37.82,
+        38.06
+      ]
+    },
+    {
+      "text": " locked",
+      "timestamp": [
+        38.06,
+        38.4
+      ]
+    },
+    {
+      "text": " onto",
+      "timestamp": [
+        38.4,
+        38.64
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        38.64,
+        38.82
+      ]
+    },
+    {
+      "text": " metal",
+      "timestamp": [
+        38.82,
+        39.02
+      ]
+    },
+    {
+      "text": " and",
+      "timestamp": [
+        39.04,
+        39.26
+      ]
+    },
+    {
+      "text": " glowed",
+      "timestamp": [
+        39.26,
+        39.6
+      ]
+    },
+    {
+      "text": " warm",
+      "timestamp": [
+        39.6,
+        39.78
+      ]
+    },
+    {
+      "text": " amber.",
+      "timestamp": [
+        39.78,
+        40.94
+      ]
+    },
+    {
+      "text": " We",
+      "timestamp": [
+        41.12,
+        41.18
+      ]
+    },
+    {
+      "text": " raced",
+      "timestamp": [
+        41.18,
+        41.42
+      ]
+    },
+    {
+      "text": " across",
+      "timestamp": [
+        41.42,
+        41.68
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        41.68,
+        41.9
+      ]
+    },
+    {
+      "text": " stone",
+      "timestamp": [
+        41.9,
+        42.2
+      ]
+    },
+    {
+      "text": "-clock",
+      "timestamp": [
+        42.2,
+        42.42
+      ]
+    },
+    {
+      "text": " bridge,",
+      "timestamp": [
+        42.42,
+        43.14
+      ]
+    },
+    {
+      "text": " while",
+      "timestamp": [
+        43.14,
+        43.24
+      ]
+    },
+    {
+      "text": " Blank",
+      "timestamp": [
+        43.24,
+        43.5
+      ]
+    },
+    {
+      "text": " calendar",
+      "timestamp": [
+        43.5,
+        43.82
+      ]
+    },
+    {
+      "text": " pages",
+      "timestamp": [
+        43.82,
+        44.22
+      ]
+    },
+    {
+      "text": " whipped",
+      "timestamp": [
+        44.22,
+        44.56
+      ]
+    },
+    {
+      "text": " past",
+      "timestamp": [
+        44.56,
+        44.84
+      ]
+    },
+    {
+      "text": " our",
+      "timestamp": [
+        44.84,
+        45.04
+      ]
+    },
+    {
+      "text": " boots",
+      "timestamp": [
+        45.04,
+        45.26
+      ]
+    },
+    {
+      "text": " in",
+      "timestamp": [
+        45.34,
+        45.52
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        45.52,
+        45.62
+      ]
+    },
+    {
+      "text": " cold",
+      "timestamp": [
+        45.62,
+        45.86
+      ]
+    },
+    {
+      "text": " night",
+      "timestamp": [
+        45.86,
+        46.1
+      ]
+    },
+    {
+      "text": " wind.",
+      "timestamp": [
+        46.1,
+        47.38
+      ]
+    },
+    {
+      "text": " A",
+      "timestamp": [
+        47.38,
+        47.52
+      ]
+    },
+    {
+      "text": " huge",
+      "timestamp": [
+        47.52,
+        47.86
+      ]
+    },
+    {
+      "text": " gust",
+      "timestamp": [
+        47.86,
+        48.12
+      ]
+    },
+    {
+      "text": " nearly",
+      "timestamp": [
+        48.12,
+        48.5
+      ]
+    },
+    {
+      "text": " knocked",
+      "timestamp": [
+        48.5,
+        48.84
+      ]
+    },
+    {
+      "text": " Mina's",
+      "timestamp": [
+        48.84,
+        49.32
+      ]
+    },
+    {
+      "text": " satchel",
+      "timestamp": [
+        49.32,
+        49.68
+      ]
+    },
+    {
+      "text": " over",
+      "timestamp": [
+        49.68,
+        49.84
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        49.84,
+        49.96
+      ]
+    },
+    {
+      "text": " rail.",
+      "timestamp": [
+        49.96,
+        50.72
+      ]
+    },
+    {
+      "text": " I",
+      "timestamp": [
+        50.72,
+        50.82
+      ]
+    },
+    {
+      "text": " lunged",
+      "timestamp": [
+        50.82,
+        51.16
+      ]
+    },
+    {
+      "text": " forward",
+      "timestamp": [
+        51.16,
+        51.42
+      ]
+    },
+    {
+      "text": " and",
+      "timestamp": [
+        51.42,
+        51.6
+      ]
+    },
+    {
+      "text": " caught",
+      "timestamp": [
+        51.6,
+        51.78
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        51.78,
+        51.94
+      ]
+    },
+    {
+      "text": " strap",
+      "timestamp": [
+        51.94,
+        52.14
+      ]
+    },
+    {
+      "text": " with",
+      "timestamp": [
+        52.14,
+        52.36
+      ]
+    },
+    {
+      "text": " both",
+      "timestamp": [
+        52.36,
+        52.6
+      ]
+    },
+    {
+      "text": " hands.",
+      "timestamp": [
+        52.6,
+        53.94
+      ]
+    },
+    {
+      "text": " At",
+      "timestamp": [
+        53.94,
+        54.06
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        54.06,
+        54.16
+      ]
+    },
+    {
+      "text": " tower",
+      "timestamp": [
+        54.16,
+        54.38
+      ]
+    },
+    {
+      "text": " door,",
+      "timestamp": [
+        54.38,
+        54.82
+      ]
+    },
+    {
+      "text": " a",
+      "timestamp": [
+        54.82,
+        54.9
+      ]
+    },
+    {
+      "text": " heavy",
+      "timestamp": [
+        54.9,
+        55.12
+      ]
+    },
+    {
+      "text": " iron",
+      "timestamp": [
+        55.12,
+        55.46
+      ]
+    },
+    {
+      "text": " bar",
+      "timestamp": [
+        55.46,
+        55.72
+      ]
+    },
+    {
+      "text": " blocked",
+      "timestamp": [
+        55.72,
+        56.02
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        56.02,
+        56.24
+      ]
+    },
+    {
+      "text": " entrance.",
+      "timestamp": [
+        56.24,
+        57.06
+      ]
+    },
+    {
+      "text": " Mina",
+      "timestamp": [
+        57.3,
+        57.3
+      ]
+    },
+    {
+      "text": " pulled",
+      "timestamp": [
+        57.3,
+        57.54
+      ]
+    },
+    {
+      "text": " her",
+      "timestamp": [
+        57.54,
+        57.72
+      ]
+    },
+    {
+      "text": " side",
+      "timestamp": [
+        57.72,
+        58.0
+      ]
+    },
+    {
+      "text": " while",
+      "timestamp": [
+        58.0,
+        58.24
+      ]
+    },
+    {
+      "text": " I",
+      "timestamp": [
+        58.24,
+        58.38
+      ]
+    },
+    {
+      "text": " leaned",
+      "timestamp": [
+        58.38,
+        58.56
+      ]
+    },
+    {
+      "text": " my",
+      "timestamp": [
+        58.56,
+        58.78
+      ]
+    },
+    {
+      "text": " shoulder",
+      "timestamp": [
+        58.78,
+        59.08
+      ]
+    },
+    {
+      "text": " in.",
+      "timestamp": [
+        59.08,
+        60.26
+      ]
+    },
+    {
+      "text": " Inside",
+      "timestamp": [
+        60.26,
+        60.56
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        60.56,
+        60.76
+      ]
+    },
+    {
+      "text": " gear",
+      "timestamp": [
+        60.76,
+        60.9
+      ]
+    },
+    {
+      "text": " vault,",
+      "timestamp": [
+        60.9,
+        61.36
+      ]
+    },
+    {
+      "text": " brass",
+      "timestamp": [
+        61.6,
+        61.6
+      ]
+    },
+    {
+      "text": " wheels",
+      "timestamp": [
+        61.6,
+        61.84
+      ]
+    },
+    {
+      "text": " loomed",
+      "timestamp": [
+        61.84,
+        62.28
+      ]
+    },
+    {
+      "text": " over",
+      "timestamp": [
+        62.28,
+        62.46
+      ]
+    },
+    {
+      "text": " our",
+      "timestamp": [
+        62.46,
+        62.6
+      ]
+    },
+    {
+      "text": " heads.",
+      "timestamp": [
+        62.6,
+        63.38
+      ]
+    },
+    {
+      "text": " One",
+      "timestamp": [
+        63.38,
+        63.6
+      ]
+    },
+    {
+      "text": " giant",
+      "timestamp": [
+        63.6,
+        63.94
+      ]
+    },
+    {
+      "text": " main",
+      "timestamp": [
+        63.94,
+        64.18
+      ]
+    },
+    {
+      "text": " gear",
+      "timestamp": [
+        64.18,
+        64.44
+      ]
+    },
+    {
+      "text": " sat",
+      "timestamp": [
+        64.44,
+        64.68
+      ]
+    },
+    {
+      "text": " frozen",
+      "timestamp": [
+        64.68,
+        65.14
+      ]
+    },
+    {
+      "text": " with",
+      "timestamp": [
+        65.14,
+        65.38
+      ]
+    },
+    {
+      "text": " a",
+      "timestamp": [
+        65.38,
+        65.5
+      ]
+    },
+    {
+      "text": " single",
+      "timestamp": [
+        65.5,
+        65.78
+      ]
+    },
+    {
+      "text": " missing",
+      "timestamp": [
+        65.78,
+        66.04
+      ]
+    },
+    {
+      "text": " tooth.",
+      "timestamp": [
+        66.04,
+        67.32
+      ]
+    },
+    {
+      "text": " We",
+      "timestamp": [
+        67.42,
+        67.54
+      ]
+    },
+    {
+      "text": " hoisted",
+      "timestamp": [
+        67.54,
+        67.84
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        67.84,
+        68.02
+      ]
+    },
+    {
+      "text": " golden",
+      "timestamp": [
+        68.02,
+        68.3
+      ]
+    },
+    {
+      "text": " tooth",
+      "timestamp": [
+        68.3,
+        68.6
+      ]
+    },
+    {
+      "text": " into",
+      "timestamp": [
+        68.6,
+        68.84
+      ]
+    },
+    {
+      "text": " place.",
+      "timestamp": [
+        68.84,
+        69.7
+      ]
+    },
+    {
+      "text": " It",
+      "timestamp": [
+        69.7,
+        69.8
+      ]
+    },
+    {
+      "text": " clicked",
+      "timestamp": [
+        69.8,
+        70.02
+      ]
+    },
+    {
+      "text": " in",
+      "timestamp": [
+        70.02,
+        70.24
+      ]
+    },
+    {
+      "text": " tightly",
+      "timestamp": [
+        70.24,
+        70.58
+      ]
+    },
+    {
+      "text": " and",
+      "timestamp": [
+        70.58,
+        70.86
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        70.86,
+        70.98
+      ]
+    },
+    {
+      "text": " whole",
+      "timestamp": [
+        70.98,
+        71.16
+      ]
+    },
+    {
+      "text": " brass",
+      "timestamp": [
+        71.16,
+        71.44
+      ]
+    },
+    {
+      "text": " chamber",
+      "timestamp": [
+        71.44,
+        71.88
+      ]
+    },
+    {
+      "text": " groaned",
+      "timestamp": [
+        72.08,
+        72.28
+      ]
+    },
+    {
+      "text": " awake.",
+      "timestamp": [
+        72.28,
+        73.42
+      ]
+    },
+    {
+      "text": " Weight,",
+      "timestamp": [
+        73.42,
+        73.88
+      ]
+    },
+    {
+      "text": " caretaker,",
+      "timestamp": [
+        73.88,
+        74.4
+      ]
+    },
+    {
+      "text": " orren",
+      "timestamp": [
+        74.4,
+        74.62
+      ]
+    },
+    {
+      "text": " hurried",
+      "timestamp": [
+        74.62,
+        74.94
+      ]
+    },
+    {
+      "text": " down",
+      "timestamp": [
+        74.94,
+        75.14
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        75.14,
+        75.28
+      ]
+    },
+    {
+      "text": " stairs,",
+      "timestamp": [
+        75.28,
+        75.76
+      ]
+    },
+    {
+      "text": " waving",
+      "timestamp": [
+        75.76,
+        75.92
+      ]
+    },
+    {
+      "text": " a",
+      "timestamp": [
+        75.92,
+        76.1
+      ]
+    },
+    {
+      "text": " glowing",
+      "timestamp": [
+        76.1,
+        76.38
+      ]
+    },
+    {
+      "text": " lantern.",
+      "timestamp": [
+        76.38,
+        77.36
+      ]
+    },
+    {
+      "text": " Stop",
+      "timestamp": [
+        77.56,
+        77.64
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        77.64,
+        77.82
+      ]
+    },
+    {
+      "text": " gear",
+      "timestamp": [
+        77.82,
+        78.0
+      ]
+    },
+    {
+      "text": " before",
+      "timestamp": [
+        78.0,
+        78.28
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        78.3,
+        78.42
+      ]
+    },
+    {
+      "text": " midnight",
+      "timestamp": [
+        78.42,
+        78.64
+      ]
+    },
+    {
+      "text": " bell",
+      "timestamp": [
+        78.64,
+        78.94
+      ]
+    },
+    {
+      "text": " rings.",
+      "timestamp": [
+        78.94,
+        80.2
+      ]
+    },
+    {
+      "text": " We",
+      "timestamp": [
+        80.36,
+        80.4
+      ]
+    },
+    {
+      "text": " climbed",
+      "timestamp": [
+        80.4,
+        80.68
+      ]
+    },
+    {
+      "text": " up",
+      "timestamp": [
+        80.68,
+        80.86
+      ]
+    },
+    {
+      "text": " to",
+      "timestamp": [
+        80.86,
+        81.0
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        81.0,
+        81.12
+      ]
+    },
+    {
+      "text": " open",
+      "timestamp": [
+        81.12,
+        81.4
+      ]
+    },
+    {
+      "text": " bell",
+      "timestamp": [
+        81.4,
+        81.62
+      ]
+    },
+    {
+      "text": " platform,",
+      "timestamp": [
+        81.62,
+        82.38
+      ]
+    },
+    {
+      "text": " overlooking",
+      "timestamp": [
+        82.38,
+        82.74
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        82.74,
+        82.92
+      ]
+    },
+    {
+      "text": " lanternlit",
+      "timestamp": [
+        82.92,
+        83.36
+      ]
+    },
+    {
+      "text": " city.",
+      "timestamp": [
+        83.36,
+        84.22
+      ]
+    },
+    {
+      "text": " The",
+      "timestamp": [
+        84.3,
+        84.3
+      ]
+    },
+    {
+      "text": " clock",
+      "timestamp": [
+        84.3,
+        84.48
+      ]
+    },
+    {
+      "text": " hand",
+      "timestamp": [
+        84.48,
+        84.9
+      ]
+    },
+    {
+      "text": " trembled",
+      "timestamp": [
+        84.9,
+        85.3
+      ]
+    },
+    {
+      "text": " one",
+      "timestamp": [
+        85.3,
+        85.56
+      ]
+    },
+    {
+      "text": " inch",
+      "timestamp": [
+        85.56,
+        85.8
+      ]
+    },
+    {
+      "text": " from",
+      "timestamp": [
+        85.8,
+        86.0
+      ]
+    },
+    {
+      "text": " 12.",
+      "timestamp": [
+        86.0,
+        87.2
+      ]
+    },
+    {
+      "text": " Orrin",
+      "timestamp": [
+        87.52,
+        87.7
+      ]
+    },
+    {
+      "text": " lowered",
+      "timestamp": [
+        87.7,
+        87.98
+      ]
+    },
+    {
+      "text": " his",
+      "timestamp": [
+        87.98,
+        88.2
+      ]
+    },
+    {
+      "text": " lantern",
+      "timestamp": [
+        88.2,
+        88.56
+      ]
+    },
+    {
+      "text": " inside.",
+      "timestamp": [
+        88.56,
+        89.68
+      ]
+    },
+    {
+      "text": " Years",
+      "timestamp": [
+        89.94,
+        89.94
+      ]
+    },
+    {
+      "text": " ago",
+      "timestamp": [
+        89.94,
+        90.16
+      ]
+    },
+    {
+      "text": " a",
+      "timestamp": [
+        90.16,
+        90.34
+      ]
+    },
+    {
+      "text": " terrible",
+      "timestamp": [
+        90.34,
+        90.62
+      ]
+    },
+    {
+      "text": " storm",
+      "timestamp": [
+        90.62,
+        90.96
+      ]
+    },
+    {
+      "text": " scared",
+      "timestamp": [
+        90.96,
+        91.36
+      ]
+    },
+    {
+      "text": " everyone.",
+      "timestamp": [
+        91.36,
+        92.38
+      ]
+    },
+    {
+      "text": " I",
+      "timestamp": [
+        92.38,
+        92.44
+      ]
+    },
+    {
+      "text": " jammed",
+      "timestamp": [
+        92.44,
+        92.82
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        92.82,
+        92.86
+      ]
+    },
+    {
+      "text": " gear",
+      "timestamp": [
+        92.86,
+        93.04
+      ]
+    },
+    {
+      "text": " so",
+      "timestamp": [
+        93.04,
+        93.26
+      ]
+    },
+    {
+      "text": " nobody",
+      "timestamp": [
+        93.26,
+        93.6
+      ]
+    },
+    {
+      "text": " would",
+      "timestamp": [
+        93.6,
+        93.84
+      ]
+    },
+    {
+      "text": " worry",
+      "timestamp": [
+        93.84,
+        94.1
+      ]
+    },
+    {
+      "text": " about",
+      "timestamp": [
+        94.1,
+        94.32
+      ]
+    },
+    {
+      "text": " tomorrow.",
+      "timestamp": [
+        94.32,
+        95.58
+      ]
+    },
+    {
+      "text": " I",
+      "timestamp": [
+        95.58,
+        95.92
+      ]
+    },
+    {
+      "text": " looked",
+      "timestamp": [
+        95.92,
+        96.08
+      ]
+    },
+    {
+      "text": " down",
+      "timestamp": [
+        96.08,
+        96.34
+      ]
+    },
+    {
+      "text": " at",
+      "timestamp": [
+        96.34,
+        96.46
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        96.46,
+        96.56
+      ]
+    },
+    {
+      "text": " quiet",
+      "timestamp": [
+        96.56,
+        96.8
+      ]
+    },
+    {
+      "text": " streets.",
+      "timestamp": [
+        96.8,
+        97.76
+      ]
+    },
+    {
+      "text": " Without",
+      "timestamp": [
+        97.78,
+        97.92
+      ]
+    },
+    {
+      "text": " tomorrow",
+      "timestamp": [
+        97.92,
+        98.38
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        98.38,
+        98.56
+      ]
+    },
+    {
+      "text": " baker",
+      "timestamp": [
+        98.56,
+        98.78
+      ]
+    },
+    {
+      "text": " stopped",
+      "timestamp": [
+        98.78,
+        99.04
+      ]
+    },
+    {
+      "text": " dreaming",
+      "timestamp": [
+        99.04,
+        99.42
+      ]
+    },
+    {
+      "text": " and",
+      "timestamp": [
+        99.4,
+        99.68
+      ]
+    },
+    {
+      "text": " kids",
+      "timestamp": [
+        99.68,
+        99.9
+      ]
+    },
+    {
+      "text": " stopped",
+      "timestamp": [
+        100.1,
+        100.22
+      ]
+    },
+    {
+      "text": " drawing",
+      "timestamp": [
+        100.22,
+        100.5
+      ]
+    },
+    {
+      "text": " chalk",
+      "timestamp": [
+        100.5,
+        100.8
+      ]
+    },
+    {
+      "text": " pictures.",
+      "timestamp": [
+        100.8,
+        102.08
+      ]
+    },
+    {
+      "text": " Or",
+      "timestamp": [
+        102.3,
+        102.36
+      ]
+    },
+    {
+      "text": " in",
+      "timestamp": [
+        102.36,
+        102.48
+      ]
+    },
+    {
+      "text": " step",
+      "timestamp": [
+        102.48,
+        102.72
+      ]
+    },
+    {
+      "text": " beside",
+      "timestamp": [
+        102.72,
+        103.08
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        103.08,
+        103.26
+      ]
+    },
+    {
+      "text": " bell",
+      "timestamp": [
+        103.26,
+        103.42
+      ]
+    },
+    {
+      "text": " rope,",
+      "timestamp": [
+        103.42,
+        103.98
+      ]
+    },
+    {
+      "text": " if",
+      "timestamp": [
+        103.98,
+        104.14
+      ]
+    },
+    {
+      "text": " I",
+      "timestamp": [
+        104.14,
+        104.22
+      ]
+    },
+    {
+      "text": " let",
+      "timestamp": [
+        104.22,
+        104.36
+      ]
+    },
+    {
+      "text": " it",
+      "timestamp": [
+        104.36,
+        104.46
+      ]
+    },
+    {
+      "text": " ring",
+      "timestamp": [
+        104.46,
+        104.62
+      ]
+    },
+    {
+      "text": " everyone",
+      "timestamp": [
+        104.62,
+        105.08
+      ]
+    },
+    {
+      "text": " will",
+      "timestamp": [
+        105.08,
+        105.28
+      ]
+    },
+    {
+      "text": " feel",
+      "timestamp": [
+        105.28,
+        105.48
+      ]
+    },
+    {
+      "text": " scared",
+      "timestamp": [
+        105.48,
+        105.78
+      ]
+    },
+    {
+      "text": " again,",
+      "timestamp": [
+        105.78,
+        106.64
+      ]
+    },
+    {
+      "text": " Mina",
+      "timestamp": [
+        106.64,
+        106.8
+      ]
+    },
+    {
+      "text": " said",
+      "timestamp": [
+        107.0,
+        107.14
+      ]
+    },
+    {
+      "text": " or",
+      "timestamp": [
+        107.14,
+        107.34
+      ]
+    },
+    {
+      "text": " brave",
+      "timestamp": [
+        107.34,
+        107.56
+      ]
+    },
+    {
+      "text": " enough",
+      "timestamp": [
+        107.56,
+        107.84
+      ]
+    },
+    {
+      "text": " to",
+      "timestamp": [
+        107.84,
+        108.06
+      ]
+    },
+    {
+      "text": " rebuild.",
+      "timestamp": [
+        108.06,
+        109.42
+      ]
+    },
+    {
+      "text": " All",
+      "timestamp": [
+        109.48,
+        109.58
+      ]
+    },
+    {
+      "text": " three",
+      "timestamp": [
+        109.58,
+        109.86
+      ]
+    },
+    {
+      "text": " of",
+      "timestamp": [
+        109.86,
+        109.96
+      ]
+    },
+    {
+      "text": " us",
+      "timestamp": [
+        109.96,
+        110.12
+      ]
+    },
+    {
+      "text": " grabbed",
+      "timestamp": [
+        110.12,
+        110.38
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        110.38,
+        110.62
+      ]
+    },
+    {
+      "text": " thick",
+      "timestamp": [
+        110.62,
+        110.84
+      ]
+    },
+    {
+      "text": " rope",
+      "timestamp": [
+        110.84,
+        111.04
+      ]
+    },
+    {
+      "text": " together",
+      "timestamp": [
+        111.04,
+        111.38
+      ]
+    },
+    {
+      "text": " and",
+      "timestamp": [
+        111.38,
+        111.66
+      ]
+    },
+    {
+      "text": " pulled",
+      "timestamp": [
+        111.66,
+        111.82
+      ]
+    },
+    {
+      "text": " hard,",
+      "timestamp": [
+        111.82,
+        112.74
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        112.74,
+        112.86
+      ]
+    },
+    {
+      "text": " giant",
+      "timestamp": [
+        112.86,
+        113.16
+      ]
+    },
+    {
+      "text": " bronze",
+      "timestamp": [
+        113.16,
+        113.44
+      ]
+    },
+    {
+      "text": " bell",
+      "timestamp": [
+        113.44,
+        113.84
+      ]
+    },
+    {
+      "text": " swung",
+      "timestamp": [
+        113.84,
+        114.2
+      ]
+    },
+    {
+      "text": " clear",
+      "timestamp": [
+        114.36,
+        114.52
+      ]
+    },
+    {
+      "text": " into",
+      "timestamp": [
+        114.52,
+        114.74
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        114.74,
+        114.86
+      ]
+    },
+    {
+      "text": " midnight",
+      "timestamp": [
+        114.86,
+        115.08
+      ]
+    },
+    {
+      "text": " sky.",
+      "timestamp": [
+        115.08,
+        116.58
+      ]
+    },
+    {
+      "text": " deep",
+      "timestamp": [
+        116.8,
+        117.02
+      ]
+    },
+    {
+      "text": " chime",
+      "timestamp": [
+        117.02,
+        117.36
+      ]
+    },
+    {
+      "text": " chime",
+      "timestamp": [
+        117.0,
+        117.36
+      ]
+    },
+    {
+      "text": " echoed",
+      "timestamp": [
+        117.36,
+        117.88
+      ]
+    },
+    {
+      "text": " across",
+      "timestamp": [
+        117.88,
+        118.06
+      ]
+    },
+    {
+      "text": " every",
+      "timestamp": [
+        118.06,
+        118.46
+      ]
+    },
+    {
+      "text": " rooftop,",
+      "timestamp": [
+        118.46,
+        119.46
+      ]
+    },
+    {
+      "text": " clock",
+      "timestamp": [
+        119.46,
+        119.64
+      ]
+    },
+    {
+      "text": " snapped",
+      "timestamp": [
+        119.64,
+        120.0
+      ]
+    },
+    {
+      "text": " past",
+      "timestamp": [
+        120.0,
+        120.36
+      ]
+    },
+    {
+      "text": " 1159",
+      "timestamp": [
+        120.58,
+        121.22
+      ]
+    },
+    {
+      "text": " and",
+      "timestamp": [
+        121.22,
+        121.56
+      ]
+    },
+    {
+      "text": " warm",
+      "timestamp": [
+        121.56,
+        121.72
+      ]
+    },
+    {
+      "text": " golden",
+      "timestamp": [
+        121.72,
+        122.1
+      ]
+    },
+    {
+      "text": " light",
+      "timestamp": [
+        122.1,
+        122.36
+      ]
+    },
+    {
+      "text": " flooded",
+      "timestamp": [
+        122.36,
+        122.7
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        122.7,
+        122.88
+      ]
+    },
+    {
+      "text": " square.",
+      "timestamp": [
+        122.88,
+        124.06
+      ]
+    },
+    {
+      "text": " At",
+      "timestamp": [
+        124.06,
+        124.28
+      ]
+    },
+    {
+      "text": " sunrise,",
+      "timestamp": [
+        124.28,
+        124.94
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        124.94,
+        125.02
+      ]
+    },
+    {
+      "text": " blank",
+      "timestamp": [
+        125.02,
+        125.2
+      ]
+    },
+    {
+      "text": " calendar",
+      "timestamp": [
+        125.2,
+        125.66
+      ]
+    },
+    {
+      "text": " wasn't",
+      "timestamp": [
+        125.66,
+        126.0
+      ]
+    },
+    {
+      "text": " blank",
+      "timestamp": [
+        126.0,
+        126.22
+      ]
+    },
+    {
+      "text": " anymore.",
+      "timestamp": [
+        126.36,
+        127.28
+      ]
+    },
+    {
+      "text": " Kids",
+      "timestamp": [
+        127.28,
+        127.48
+      ]
+    },
+    {
+      "text": " covered",
+      "timestamp": [
+        127.48,
+        127.72
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        127.72,
+        127.9
+      ]
+    },
+    {
+      "text": " whole",
+      "timestamp": [
+        127.9,
+        128.04
+      ]
+    },
+    {
+      "text": " board",
+      "timestamp": [
+        128.04,
+        128.34
+      ]
+    },
+    {
+      "text": " with",
+      "timestamp": [
+        128.34,
+        128.56
+      ]
+    },
+    {
+      "text": " colorful",
+      "timestamp": [
+        128.56,
+        128.88
+      ]
+    },
+    {
+      "text": " chalk",
+      "timestamp": [
+        128.88,
+        129.22
+      ]
+    },
+    {
+      "text": " plans",
+      "timestamp": [
+        129.22,
+        129.62
+      ]
+    },
+    {
+      "text": " for",
+      "timestamp": [
+        129.62,
+        129.9
+      ]
+    },
+    {
+      "text": " town",
+      "timestamp": [
+        129.9,
+        130.18
+      ]
+    },
+    {
+      "text": " picnic.",
+      "timestamp": [
+        130.18,
+        131.42
+      ]
+    },
+    {
+      "text": " Orange",
+      "timestamp": [
+        131.58,
+        131.78
+      ]
+    },
+    {
+      "text": " set",
+      "timestamp": [
+        131.78,
+        132.02
+      ]
+    },
+    {
+      "text": " down",
+      "timestamp": [
+        132.02,
+        132.22
+      ]
+    },
+    {
+      "text": " his",
+      "timestamp": [
+        132.22,
+        132.44
+      ]
+    },
+    {
+      "text": " lantern",
+      "timestamp": [
+        132.44,
+        132.72
+      ]
+    },
+    {
+      "text": " beside",
+      "timestamp": [
+        132.72,
+        133.02
+      ]
+    },
+    {
+      "text": " a",
+      "timestamp": [
+        133.02,
+        133.2
+      ]
+    },
+    {
+      "text": " fresh",
+      "timestamp": [
+        133.2,
+        133.42
+      ]
+    },
+    {
+      "text": " basket",
+      "timestamp": [
+        133.42,
+        133.84
+      ]
+    },
+    {
+      "text": " of",
+      "timestamp": [
+        133.84,
+        133.98
+      ]
+    },
+    {
+      "text": " bread,",
+      "timestamp": [
+        133.98,
+        134.6
+      ]
+    },
+    {
+      "text": " turns",
+      "timestamp": [
+        134.6,
+        134.76
+      ]
+    },
+    {
+      "text": " out",
+      "timestamp": [
+        134.76,
+        135.0
+      ]
+    },
+    {
+      "text": " tomorrow",
+      "timestamp": [
+        135.0,
+        135.32
+      ]
+    },
+    {
+      "text": " wasn't",
+      "timestamp": [
+        135.32,
+        135.74
+      ]
+    },
+    {
+      "text": " scary,",
+      "timestamp": [
+        135.74,
+        136.44
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        136.5,
+        136.56
+      ]
+    },
+    {
+      "text": " city",
+      "timestamp": [
+        136.56,
+        136.78
+      ]
+    },
+    {
+      "text": " just",
+      "timestamp": [
+        136.78,
+        137.04
+      ]
+    },
+    {
+      "text": " missed",
+      "timestamp": [
+        137.04,
+        137.22
+      ]
+    },
+    {
+      "text": " its",
+      "timestamp": [
+        137.22,
+        137.44
+      ]
+    },
+    {
+      "text": " turn.",
+      "timestamp": [
+        137.44,
+        138.1
+      ]
+    }
+  ]
+}

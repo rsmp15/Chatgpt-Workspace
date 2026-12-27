@@ -1,0 +1,8 @@
+[
+  { "name": "search_asset", "arguments": { "query": "low poly clock tower", "scope": "creator_store", "assetType": "Model", "priceFilter": "free" } },
+  { "name": "search_asset", "arguments": { "query": "low poly town house", "scope": "creator_store", "assetType": "Model", "priceFilter": "free" } },
+  { "name": "search_asset", "arguments": { "query": "low poly tree pack", "scope": "creator_store", "assetType": "Model", "priceFilter": "free" } },
+  { "name": "search_asset", "arguments": { "query": "low poly bakery shop", "scope": "creator_store", "assetType": "Model", "priceFilter": "free" } },
+  { "name": "search_asset", "arguments": { "query": "medieval lantern", "scope": "creator_store", "assetType": "Model", "priceFilter": "free" } },
+  { "name": "search_asset", "arguments": { "query": "low poly bird", "scope": "creator_store", "assetType": "Model", "priceFilter": "free" } }
+]

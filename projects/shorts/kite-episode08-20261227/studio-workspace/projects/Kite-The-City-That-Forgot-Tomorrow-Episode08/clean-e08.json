@@ -1,0 +1,13 @@
+[
+  {
+    "name": "execute_luau",
+    "arguments": {
+      "datamodel_type": "Edit",
+      "code": "local rs = game:GetService('ReplicatedStorage')\nlocal ws = game:GetService('Workspace')\n-- Keep Kite & supporting rig, hide old E06 Cart/prop meshes inside GravityUmbrella folder\nlocal gu = ws:FindFirstChild('GravityUmbrella')\nlocal hidden = {}\nif gu then\n  for _, ch in ipairs(gu:GetChildren()) do\n    if ch.Name:match('Cart') or ch.Name:match('Trophy') or ch.Name:match('Wheel') or ch.Name:match('Cover') or ch.Name:match('Star') or ch.Name:match('Umbrella') or ch.Name:match('Museum') then\n      table.insert(hidden, ch.Name)\n      ch:Destroy()\n    end\n  end\nend\n-- Add crisp double-sided text to BlankCalendar & TodaySign\nlocal s1 = rs:FindFirstChild('Episode08Sets') and rs.Episode08Sets:FindFirstChild('Set01_BlankSquare')\nif s1 then\n  local bc = s1:FindFirstChild('BlankCalendar')\n  if bc and bc:IsA('BasePart') then\n    bc.Color = Color3.fromRGB(48, 62, 58)\n    for _, old in ipairs(bc:GetChildren()) do if old:IsA('SurfaceGui') then old:Destroy() end end\n    for _, face in ipairs({Enum.NormalId.Front, Enum.NormalId.Back}) do\n      local sg = Instance.new('SurfaceGui', bc)\n      sg.Face = face\n      local lbl = Instance.new('TextLabel', sg)\n      lbl.Size = UDim2.fromScale(1, 1)\n      lbl.BackgroundTransparency = 1\n      lbl.Text = 'TOMORROW: ?'\n      lbl.TextScaled = true\n      lbl.Font = Enum.Font.GothamBlack\n      lbl.TextColor3 = Color3.fromRGB(240, 244, 232)\n    end\n  end\n  local ts = s1:FindFirstChild('TodaySign')\n  if ts and ts:IsA('BasePart') then\n    for _, old in ipairs(ts:GetChildren()) do if old:IsA('SurfaceGui') then old:Destroy() end end\n    for _, face in ipairs({Enum.NormalId.Front, Enum.NormalId.Back}) do\n      local sg = Instance.new('SurfaceGui', ts)\n      sg.Face = face\n      local lbl = Instance.new('TextLabel', sg)\n      lbl.Size = UDim2.fromScale(1, 1)\n      lbl.BackgroundTransparency = 1\n      lbl.Text = 'TODAY'\n      lbl.TextScaled = true\n      lbl.Font = Enum.Font.GothamBlack\n      lbl.TextColor3 = Color3.fromRGB(28, 32, 38)\n    end\n  end\nend\nreturn 'CLEANED: ' .. table.concat(hidden, ', ')"
+    }
+  },
+  {
+    "name": "save_place",
+    "arguments": {}
+  }
+]

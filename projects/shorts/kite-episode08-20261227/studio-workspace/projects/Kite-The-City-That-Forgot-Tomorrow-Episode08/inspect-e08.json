@@ -1,0 +1,9 @@
+[
+  {
+    "name": "execute_luau",
+    "arguments": {
+      "datamodel_type": "Edit",
+      "code": "local ws=game:GetService('Workspace')\nlocal rs=game:GetService('ReplicatedStorage')\nlocal sp=game:GetService('StarterPlayer').StarterPlayerScripts\nlocal pg=game:GetService('StarterGui')\nlocal out={ws={},gu={},sp={},pg={}}\nfor _,c in ipairs(ws:GetChildren()) do table.insert(out.ws, c.Name..' ('..c.ClassName..')') end\nlocal gu=ws:FindFirstChild('GravityUmbrella')\nif gu then for _,c in ipairs(gu:GetChildren()) do table.insert(out.gu, c.Name..' ('..c.ClassName..')') end end\nfor _,c in ipairs(sp:GetChildren()) do table.insert(out.sp, c.Name..' ('..c.ClassName..')') end\nfor _,c in ipairs(pg:GetChildren()) do table.insert(out.pg, c.Name..' ('..c.ClassName..')') end\nreturn game:GetService('HttpService'):JSONEncode(out)"
+    }
+  }
+]

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151820">
+<title>Kite shot review</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#151820;color:#f8fafc;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box} body{margin:0;padding:clamp(1rem,3vw,2.5rem)} main{max-width:1050px;margin:auto}
+h1,h2{text-wrap:balance;scroll-margin-top:1em} p{line-height:1.6;color:#c1cbd9}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem}
+.panel{padding:1.25rem;background:#222936;border:1px solid #475569;border-radius:12px;min-width:0;overflow-wrap:anywhere}
+video{display:block;width:100%;aspect-ratio:9/16;max-height:75vh;background:#000;border-radius:8px}
+input,select,button{font:inherit;color:#fff;max-width:100%;padding:.6rem;background:#30394b;border:1px solid #7c899e;border-radius:7px}
+input[type=checkbox]{accent-color:#88d0ff;margin-right:.5em} select{width:100%}
+button{cursor:pointer;touch-action:manipulation}button:hover:not(:disabled){background:#475f7b}button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #88d0ff;outline-offset:3px}
+label{display:block;margin:.8em 0}.row{display:flex;flex-wrap:wrap;gap:.6em}.skip{position:absolute;left:1rem;top:-6rem}.skip:focus{top:1rem}
+#status{color:#dbeafe;min-height:2em}.hint{font-size:.9em} @media(max-width:740px){.layout{grid-template-columns:1fr}}
+</style>
+</head>
+<body><a class="skip" href="#main">Skip to shot review</a>
+<main id="main"><h1>Kite: Shot Review</h1><p>Review local preview footage before the final render. Files stay in your browser. This is a manual review receipt, not a physics certification.</p>
+<div class="layout">
+<section class="panel" aria-labelledby="preview"><h2 id="preview">Preview</h2><label for="videoFile">Local video</label><input id="videoFile" name="videoFile" type="file" accept="video/*">
+<video id="video" controls preload="metadata" playsinline aria-label="Kite preview footage"></video><p class="hint">Use the native player controls. Watch the motion, not just still frames. Refer to the episode script or captions for narration context.</p></section>
+<section class="panel" aria-labelledby="review"><h2 id="review">Review Each Shot</h2><label for="shotsFile">Shot timeline JSON (label, t0, t1)</label><input id="shotsFile" name="shotsFile" type="file" accept=".json,application/json">
+<label for="shot">Shot</label><select id="shot" name="shot" disabled><option>Load a timeline first</option></select>
+<div class="row"><button id="prev" disabled>Previous</button><button id="start" disabled>Start</button><button id="middle" disabled>Middle</button><button id="end" disabled>End</button><button id="next" disabled>Next</button></div>
+<fieldset><legend>Review after watching this shot and its cut</legend>
+<label><input type="checkbox" id="limbs" disabled>Limbs stay natural and clear of torso, props and shoulders.</label>
+<label><input type="checkbox" id="travel" disabled>Running and walking face actual movement; no unintended reversal.</label>
+<label><input type="checkbox" id="camera" disabled>Camera shows the action, keeps faces clear and maintains direction.</label>
+<label><input type="checkbox" id="cut" disabled>Cut and motion continuity are visually correct.</label>
+</fieldset>
+<p id="status" role="status" aria-live="polite">Load the preview and shot timeline to start.</p>
+<button id="export" disabled>Export Manual Review Receipt</button>
+</section></div></main>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const video=byId('video'), shot=byId('shot'), status=byId('status');
+const keys=['limbs','travel','camera','cut'],nav=['prev','start','middle','end','next'];
+let shots=[], reviews=[], selected=0, mediaURL=null, videoFile=null, ready=false, dirty=false, timelineName=null;
+const count=()=>reviews.filter(r=>keys.every(k=>r[k])).length;
+function display(){
+  const enabled=ready&&shots.length>0;
+  shot.disabled=!enabled;
+  for(const id of nav)byId(id).disabled=!enabled||(id==='prev'&&selected===0)||(id==='next'&&selected===shots.length-1);
+  for(const k of keys){byId(k).disabled=!enabled;byId(k).checked=!!reviews[selected]?.[k]}
+  byId('export').disabled=!enabled;
+  if(enabled)status.textContent=count()+' / '+shots.length+' shots manually reviewed. Shot '+(selected+1)+': '+shots[selected].label;
+}
+function seek(time){if(ready&&shots.length){video.pause();video.currentTime=Math.min(Math.max(0,time),Math.max(0,video.duration-.02))}}
+function move(index){if(index<0||index>=shots.length)return;selected=index;shot.value=String(index);display();seek(shots[index].t0)}
+function clearReview(){reviews=shots.map(()=>Object.fromEntries(keys.map(k=>[k,false])));dirty=false;selected=0;shot.value='0'}
+byId('videoFile').addEventListener('change',e=>{
+ const f=e.target.files[0];if(!f)return;
+ if(dirty&&!confirm('Replace the video and discard this unsaved review?')){e.target.value='';return}
+ if(mediaURL)URL.revokeObjectURL(mediaURL);
+ ready=false;videoFile=f;mediaURL=URL.createObjectURL(f);video.src=mediaURL;clearReview();display();status.textContent='Loading preview.';
+});
+video.addEventListener('loadedmetadata',()=>{
+ ready=Number.isFinite(video.duration)&&video.duration>0;
+ if(shots.length&&shots[shots.length-1].t1>video.duration+.25){ready=false;status.textContent='Timeline extends beyond this video. Choose matching files.'}
+ display();
+});
+video.addEventListener('error',()=>{ready=false;display();status.textContent='Cannot open this video. Choose a supported MP4 or WebM file.'});
+byId('shotsFile').addEventListener('change',async e=>{
+ const f=e.target.files[0];if(!f)return;
+ if(dirty&&!confirm('Replace the timeline and discard this unsaved review?')){e.target.value='';return}
+ try{
+ const parsed=JSON.parse((await f.text()).replace(/^\uFEFF/,"")); const data=Array.isArray(parsed)?parsed:parsed?.shots;
+ if(!Array.isArray(data)||!data.length||data.some((s,i)=>!s||typeof s.label!=='string'||!Number.isFinite(s.t0)||!Number.isFinite(s.t1)||s.t0<0||s.t1<=s.t0||(i&&Math.abs(data[i-1].t1-s.t0)>.002)))throw Error('Invalid or non-contiguous timeline');
+ if(video.duration&&data[data.length-1].t1>video.duration+.25)throw Error('Timeline extends beyond video');
+ shots=data;timelineName=f.name;shot.replaceChildren(...shots.map((s,i)=>new Option((i+1)+'. '+s.label+' ('+s.t0.toFixed(2)+' s)',String(i))));
+ ready=Number.isFinite(video.duration)&&video.duration>0;clearReview();display();if(!ready)status.textContent='Timeline loaded. Choose the matching local video.';
+ }catch(err){status.textContent=err.message+'. Choose a valid matching shots.json.'}
+});
+shot.addEventListener('change',()=>move(Number(shot.value)));
+byId('prev').onclick=()=>move(selected-1);byId('next').onclick=()=>move(selected+1);
+byId('start').onclick=()=>seek(shots[selected].t0);
+byId('middle').onclick=()=>seek((shots[selected].t0+shots[selected].t1)/2);
+byId('end').onclick=()=>seek(Math.max(shots[selected].t0,shots[selected].t1-1/30));
+for(const k of keys)byId(k).addEventListener('change',e=>{reviews[selected][k]=e.target.checked;dirty=true;display()});
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+byId('export').onclick=()=>{
+ const receipt={kind:'manual-visual-review',created:new Date().toISOString(),video:{name:videoFile.name,size:videoFile.size,lastModified:videoFile.lastModified},timeline:timelineName,reviewed:count(),total:shots.length,complete:count()===shots.length,shots:shots.map((s,i)=>({label:s.label,t0:s.t0,t1:s.t1,...reviews[i]}))};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(receipt,null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='kite-manual-review.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);dirty=false;status.textContent='Manual review receipt exported. '+count()+' / '+shots.length+' reviewed.';
+};
+</script></body></html>
+

@@ -1,0 +1,1 @@
+{"warningCount":1,"shots":60,"samples":540,"warnings":[{"issue":"focus obstructed","t":11.72295,"shot":"bakery_0","focus":"TownBaker"}]}

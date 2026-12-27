@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "fingerprint": "ba8d2f6ea09ece0bc1370e02edce3ebcf4efbcdb5a218910716b6e59e94da1d0",
+  "cases": [
+    {
+      "case": "baker_neck",
+      "t": 13.73,
+      "label": "bakery_1",
+      "maxTransformDelta": 0,
+      "physics": {
+        "adjusted": 1,
+        "unresolved": []
+      }
+    },
+    {
+      "case": "bridge_crossing",
+      "t": 35.34,
+      "label": "bridge_1",
+      "maxTransformDelta": 0,
+      "physics": {
+        "adjusted": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "case": "door_neck",
+      "t": 45.67,
+      "label": "door_1",
+      "maxTransformDelta": 0,
+      "physics": {
+        "adjusted": 0,
+        "unresolved": []
+      }
+    },
+    {
+      "case": "stair",
+      "t": 61.46,
+      "label": "orin_1",
+      "maxTransformDelta": 0,
+      "physics": {
+        "adjusted": 1,
+        "unresolved": []
+      }
+    },
+    {
+      "case": "belfry_cast",
+      "t": 82.71,
+      "label": "choice_0",
+      "maxTransformDelta": 0,
+      "physics": {
+        "adjusted": 0,
+        "unresolved": []
+      }
+    }
+  ]
+}

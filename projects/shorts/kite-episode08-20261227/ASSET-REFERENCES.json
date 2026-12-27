@@ -1,0 +1,65 @@
+{
+  "notice": "References extracted from retained asset import commands. Rights are not verified. Obtain the same authorized assets in Roblox Studio; do not publish externally or substitute without approval.",
+  "creator_store_model_ids": {
+    "7022675655": {
+      "name": "Medieval clock tower",
+      "type": "Model"
+    },
+    "114674753639058": {
+      "name": "Bakery",
+      "type": "Model"
+    },
+    "81005446479849": {
+      "name": "Corner Building",
+      "type": "Model"
+    },
+    "8556375773": {
+      "name": "Low-Poly Oak Trees Asset Pack",
+      "type": "Model"
+    },
+    "1730205732": {
+      "name": "Medieval Lantern Post",
+      "type": "Model"
+    },
+    "192901091": {
+      "name": "Sparrow",
+      "type": "Model"
+    },
+    "6293824475": {
+      "name": "Medieval Village : Country Cottage House",
+      "type": "Model"
+    },
+    "5295911429": {
+      "name": "Sack",
+      "type": "Model"
+    },
+    "11686154113": {
+      "name": "Basket of Bread",
+      "type": "Model"
+    },
+    "169615604": {
+      "name": "Gear 1",
+      "type": "Model"
+    },
+    "466438261": {
+      "name": "Arched Stone Bridge",
+      "type": "Model"
+    },
+    "344077907": {
+      "name": "EMD Bronze Bell",
+      "type": "Model"
+    },
+    "18224914749": {
+      "name": "Wooden Desk",
+      "type": "Model"
+    },
+    "51569014": {
+      "name": "Legendary compass",
+      "type": "Model"
+    },
+    "86311252190175": {
+      "name": "Market stall",
+      "type": "Model"
+    }
+  }
+}

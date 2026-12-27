@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "name": "KiteR6RunForward",
+  "rig": "R6",
+  "loop": true,
+  "priority": "Movement",
+  "duration": 0.6666666666666666,
+  "keyframes": 5,
+  "poses": 30,
+  "markers": 0,
+  "markerTimeline": [],
+  "inBetweens": 0,
+  "failing": [],
+  "waived": [],
+  "checks": [
+    {
+      "id": "jointLimits",
+      "status": "pass",
+      "detail": "every joint stays within its range"
+    },
+    {
+      "id": "velocity",
+      "status": "pass",
+      "detail": "fastest for its limit: LeftHip at 499┬░/s around 0.42 s; limit 2500┬░/s"
+    },
+    {
+      "id": "rootDrift",
+      "status": "pass",
+      "detail": "the body stays within 0 studs of the HumanoidRootPart and returns within 0"
+    },
+    {
+      "id": "loopContinuity",
+      "status": "pass",
+      "detail": "the last pose meets the first"
+    },
+    {
+      "id": "groundContact",
+      "status": "pass",
+      "detail": "a foot is on the ground for 73% of the gait"
+    },
+    {
+      "id": "footSliding",
+      "status": "skipped",
+      "detail": "not checked: R6 legs are single blocks, and the foot-sliding limit is calibrated for R15 only"
+    },
+    {
+      "id": "gaitSymmetry",
+      "status": "pass",
+      "detail": "the legs swing evenly, 0.5 of a cycle apart"
+    }
+  ],
+  "sheet": {
+    "path": "scripts/kite-next-part/KiteR6RunForward.png",
+    "times": [
+      0,
+      0.075,
+      0.13333333333333333,
+      0.26666666666666666,
+      0.4,
+      0.5333333333333333
+    ],
+    "labels": [
+      "",
+      "fastest",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "luau": "scripts/kite-next-part/KiteR6RunForward.luau"
+}

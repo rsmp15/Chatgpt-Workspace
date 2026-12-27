@@ -1,0 +1,50 @@
+{
+  "durationSec": 111.067,
+  "resolution": "720x1280",
+  "fps": 30,
+  "segments": [
+    {
+      "segment": "a",
+      "rawDuration": 20.714,
+      "rawFrames": 576,
+      "sliceDur": 20.0
+    },
+    {
+      "segment": "b",
+      "rawDuration": 20.806,
+      "rawFrames": 572,
+      "sliceDur": 20.0
+    },
+    {
+      "segment": "c",
+      "rawDuration": 20.785,
+      "rawFrames": 582,
+      "sliceDur": 20.0
+    },
+    {
+      "segment": "d",
+      "rawDuration": 20.846,
+      "rawFrames": 606,
+      "sliceDur": 20.0
+    },
+    {
+      "segment": "e",
+      "rawDuration": 20.734,
+      "rawFrames": 588,
+      "sliceDur": 20.0
+    },
+    {
+      "segment": "f",
+      "rawDuration": 11.845,
+      "rawFrames": 340,
+      "sliceDur": 11.067
+    }
+  ],
+  "masterSizeMB": 53.5,
+  "compactSizeMB": 19.25,
+  "blackDetectCount": 2,
+  "blackIntervals": [
+    "[Parsed_blackdetect_0 @ 00000277240a5e80] black_start:24.766667 black_end:25.733333 black_duration:0.966667",
+    "[Parsed_blackdetect_0 @ 00000277240a5e80] black_start:70.166667 black_end:71.6 black_duration:1.433333"
+  ]
+}

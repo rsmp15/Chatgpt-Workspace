@@ -1,0 +1,14 @@
+{
+  "maxHeadTilt": 2.385647052219104,
+  "materials": {
+    "solid": 5831,
+    "properties": 5841,
+    "decorative": 10
+  },
+  "unresolvedCount": 0,
+  "unresolved": [],
+  "samples": 420,
+  "maxJointGap": 2.15791860682657e-05,
+  "adjustments": 439,
+  "fingerprint": "ba8d2f6ea09ece0bc1370e02edce3ebcf4efbcdb5a218910716b6e59e94da1d0"
+}

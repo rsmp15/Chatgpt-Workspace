@@ -1,0 +1,17 @@
+[
+  {
+    "name": "execute_luau",
+    "arguments": {
+      "datamodel_type": "Edit",
+      "code": "local Lighting = game:GetService(\"Lighting\")\nlocal Workspace = game:GetService(\"Workspace\")\nlocal StarterPlayer = game:GetService(\"StarterPlayer\")\nlocal HttpService = game:GetService(\"HttpService\")\n\nlocal info = {\n  lighting = {\n    clockTime = Lighting.ClockTime,\n    brightness = Lighting.Brightness,\n    shadowSoftness = Lighting.ShadowSoftness,\n    ambient = {Lighting.Ambient.R, Lighting.Ambient.G, Lighting.Ambient.B},\n    outdoorAmbient = {Lighting.OutdoorAmbient.R, Lighting.OutdoorAmbient.G, Lighting.OutdoorAmbient.B},\n  },\n  postEffects = {},\n  atmospheres = 0,\n  worldItems = {},\n  cast = {},\n  camType = tostring(Workspace.CurrentCamera.CameraType),\n  viewport = {Workspace.CurrentCamera.ViewportSize.X, Workspace.CurrentCamera.ViewportSize.Y},\n}\n\nfor _, root in ipairs({Lighting, Workspace.CurrentCamera}) do\n  for _, e in ipairs(root:GetDescendants()) do\n    if e:IsA(\"PostEffect\") then\n      table.insert(info.postEffects, {name = e.Name, class = e.ClassName, enabled = e.Enabled, parent = e.Parent.Name})\n    elseif e:IsA(\"Atmosphere\") then\n      info.atmospheres += 1\n    end\n  end\nend\n\nlocal world = Workspace:FindFirstChild(\"V3RealWorld\")\nif world then\n  for _, ch in ipairs(world:GetChildren()) do\n    local p = ch:IsA(\"Model\") and ch:GetPivot().Position or (ch:IsA(\"BasePart\") and ch.Position or Vector3.zero)\n    local sz = Vector3.zero\n    if ch:IsA(\"Model\") then\n      local _, s = ch:GetBoundingBox()\n      sz = s\n    elseif ch:IsA(\"BasePart\") then\n      sz = ch.Size\n    end\n    table.insert(info.worldItems, {\n      name = ch.Name,\n      class = ch.ClassName,\n      pos = {math.floor(p.X*10)/10, math.floor(p.Y*10)/10, math.floor(p.Z*10)/10},\n      size = {math.floor(sz.X*10)/10, math.floor(sz.Y*10)/10, math.floor(sz.Z*10)/10},\n    })\n  end\nend\n\nlocal gu = Workspace:FindFirstChild(\"GravityUmbrella\")\nif gu then\n  for _, ch in ipairs(gu:GetChildren()) do\n    if ch:IsA(\"Model\") then\n      local cf, s = ch:GetBoundingBox()\n      table.insert(info.cast, {\n        name = ch.Name,\n        pos = {math.floor(ch:GetPivot().Position.X*10)/10, math.floor(ch:GetPivot().Position.Y*10)/10, math.floor(ch:GetPivot().Position.Z*10)/10},\n        size = {math.floor(s.X*10)/10, math.floor(s.Y*10)/10, math.floor(s.Z*10)/10},\n        hasHumanoid = ch:FindFirstChildOfClass(\"Humanoid\") ~= nil,\n        rigType = ch:FindFirstChildOfClass(\"Humanoid\") and tostring(ch:FindFirstChildOfClass(\"Humanoid\").RigType) or \"none\",\n      })\n    end\n  end\nend\n\nreturn HttpService:JSONEncode(info)\n"
+    }
+  },
+  {
+    "name": "screen_capture",
+    "arguments": {
+      "datamodel_type": "Edit",
+      "capture_id": "v4_audit_vp"
+    },
+    "image_path": "./v4_laSenu\\audit_vp.jpg"
+  }
+]
