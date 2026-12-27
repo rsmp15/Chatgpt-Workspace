@@ -1,0 +1,87 @@
+{
+  "voice": "am_eric",
+  "duration": 13.2,
+  "words": 36,
+  "exactRecipe": {
+    "baseVoice": "am_eric",
+    "nativeSpeed": 1.0,
+    "filter": "aresample=44100,asetrate=44100*1.36,aresample=44100,atempo=0.9191,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "pitchMultiplier": 1.36,
+    "speedMultiplier": 1.25,
+    "atempo": 0.9191,
+    "neutralDuration": 16.5,
+    "processedDuration": 13.17424036281179,
+    "measuredDurationRatio": 1.2524441292703414,
+    "neutral": {
+      "voicedFrames": 791,
+      "medianF0": 156.9,
+      "p10": 118.8,
+      "p90": 201.7,
+      "stdHz": 34.5
+    },
+    "processed": {
+      "voicedFrames": 672,
+      "medianF0": 215.1,
+      "p10": 159.3,
+      "p90": 273.9,
+      "stdHz": 47.2
+    },
+    "measuredMedianPitchRatio": 1.3709369024856595,
+    "baseSpokenSeconds": 11.093333333333334,
+    "estimatedProcessedSpokenSeconds": 8.874666666666666,
+    "estimatedProcessedWPM": 243.3894230769231,
+    "source": "User-supplied Episode 4 kit references/roblox/R6_VOICE_SOUND.md and code/src/engine/tools/voice_roblox.sh; exact defaults, applied once to complete final neutral narration"
+  },
+  "neutralLines": [
+    {
+      "key": "jam",
+      "text": "I pushed. He pulled. The station door stayed shut.",
+      "start": 0.15,
+      "end": 2.902
+    },
+    {
+      "key": "rule",
+      "text": "Then a sign flashed: agree on a destination.",
+      "start": 3.3,
+      "end": 5.8387
+    },
+    {
+      "key": "choice",
+      "text": "We both pointed at platform two. The panel turned green.",
+      "start": 6.44,
+      "end": 9.512
+    },
+    {
+      "key": "payoff",
+      "text": "The doors opened. Finally, we could catch our train.",
+      "start": 11.275,
+      "end": 14.0057
+    }
+  ],
+  "lines": [
+    {
+      "key": "jam",
+      "text": "I pushed. He pulled. The station door stayed shut.",
+      "start": 0.12,
+      "end": 2.3216
+    },
+    {
+      "key": "rule",
+      "text": "Then a sign flashed: agree on a destination.",
+      "start": 2.64,
+      "end": 4.671
+    },
+    {
+      "key": "choice",
+      "text": "We both pointed at platform two. The panel turned green.",
+      "start": 5.152,
+      "end": 7.6096
+    },
+    {
+      "key": "payoff",
+      "text": "The doors opened. Finally, we could catch our train.",
+      "start": 9.02,
+      "end": 11.2046
+    }
+  ]
+}

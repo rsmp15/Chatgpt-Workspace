@@ -1,0 +1,294 @@
+{
+  "source": "Whisper-base actual processed guide WAV; neutral ASR corroborates platform; exact authored spelling corrected; A SIGN fused, FLASHED and PLATFORM use merged measured ASR intervals; line tails constrained with voice-energy measurement",
+  "units": [
+    {
+      "text": "I",
+      "start": 0.12,
+      "end": 0.22,
+      "asrUnits": [
+        0
+      ]
+    },
+    {
+      "text": "PUSHED",
+      "start": 0.22,
+      "end": 0.46,
+      "asrUnits": [
+        1
+      ]
+    },
+    {
+      "text": "HE",
+      "start": 0.46,
+      "end": 0.6,
+      "asrUnits": [
+        2
+      ]
+    },
+    {
+      "text": "PULLED",
+      "start": 0.6,
+      "end": 0.82,
+      "asrUnits": [
+        3
+      ]
+    },
+    {
+      "text": "THE",
+      "start": 0.82,
+      "end": 1.04,
+      "asrUnits": [
+        4
+      ]
+    },
+    {
+      "text": "STATION",
+      "start": 1.04,
+      "end": 1.3,
+      "asrUnits": [
+        5
+      ]
+    },
+    {
+      "text": "DOOR",
+      "start": 1.3,
+      "end": 1.52,
+      "asrUnits": [
+        6
+      ]
+    },
+    {
+      "text": "STAYED",
+      "start": 1.52,
+      "end": 1.76,
+      "asrUnits": [
+        7
+      ]
+    },
+    {
+      "text": "SHUT",
+      "start": 1.76,
+      "end": 2.111609977324263,
+      "asrUnits": [
+        8
+      ]
+    },
+    {
+      "text": "THEN",
+      "start": 2.64,
+      "end": 2.74,
+      "asrUnits": [
+        9
+      ]
+    },
+    {
+      "text": "A SIGN",
+      "start": 2.74,
+      "end": 2.96,
+      "asrUnits": [
+        10
+      ]
+    },
+    {
+      "text": "FLASHED",
+      "start": 2.96,
+      "end": 3.5,
+      "asrUnits": [
+        11,
+        12
+      ]
+    },
+    {
+      "text": "AGREE",
+      "start": 3.5,
+      "end": 3.68,
+      "asrUnits": [
+        13
+      ]
+    },
+    {
+      "text": "ON",
+      "start": 3.68,
+      "end": 3.82,
+      "asrUnits": [
+        14
+      ]
+    },
+    {
+      "text": "A",
+      "start": 3.82,
+      "end": 3.88,
+      "asrUnits": [
+        15
+      ]
+    },
+    {
+      "text": "DESTINATION",
+      "start": 3.88,
+      "end": 4.5009977324263035,
+      "asrUnits": [
+        16
+      ]
+    },
+    {
+      "text": "WE",
+      "start": 5.152,
+      "end": 5.22,
+      "asrUnits": [
+        17
+      ]
+    },
+    {
+      "text": "BOTH",
+      "start": 5.22,
+      "end": 5.38,
+      "asrUnits": [
+        18
+      ]
+    },
+    {
+      "text": "POINTED",
+      "start": 5.38,
+      "end": 5.7,
+      "asrUnits": [
+        19
+      ]
+    },
+    {
+      "text": "AT",
+      "start": 5.7,
+      "end": 5.8,
+      "asrUnits": [
+        20
+      ]
+    },
+    {
+      "text": "PLATFORM",
+      "start": 5.8,
+      "end": 6.12,
+      "asrUnits": [
+        21,
+        22
+      ]
+    },
+    {
+      "text": "TWO",
+      "start": 6.12,
+      "end": 6.54,
+      "asrUnits": [
+        23
+      ]
+    },
+    {
+      "text": "THE",
+      "start": 6.54,
+      "end": 6.62,
+      "asrUnits": [
+        24
+      ]
+    },
+    {
+      "text": "PANEL",
+      "start": 6.62,
+      "end": 6.82,
+      "asrUnits": [
+        25
+      ]
+    },
+    {
+      "text": "TURNED",
+      "start": 6.82,
+      "end": 7.1,
+      "asrUnits": [
+        26
+      ]
+    },
+    {
+      "text": "GREEN",
+      "start": 7.1,
+      "end": 7.529591836734694,
+      "asrUnits": [
+        27
+      ]
+    },
+    {
+      "text": "THE",
+      "start": 9.02,
+      "end": 9.1,
+      "asrUnits": [
+        28
+      ]
+    },
+    {
+      "text": "DOORS",
+      "start": 9.1,
+      "end": 9.26,
+      "asrUnits": [
+        29
+      ]
+    },
+    {
+      "text": "OPENED",
+      "start": 9.26,
+      "end": 9.62,
+      "asrUnits": [
+        30
+      ]
+    },
+    {
+      "text": "FINALLY",
+      "start": 9.62,
+      "end": 10.06,
+      "asrUnits": [
+        31
+      ]
+    },
+    {
+      "text": "WE",
+      "start": 10.06,
+      "end": 10.28,
+      "asrUnits": [
+        32
+      ]
+    },
+    {
+      "text": "COULD",
+      "start": 10.28,
+      "end": 10.38,
+      "asrUnits": [
+        33
+      ]
+    },
+    {
+      "text": "CATCH",
+      "start": 10.38,
+      "end": 10.56,
+      "asrUnits": [
+        34
+      ]
+    },
+    {
+      "text": "OUR",
+      "start": 10.56,
+      "end": 10.74,
+      "asrUnits": [
+        35
+      ]
+    },
+    {
+      "text": "TRAIN",
+      "start": 10.74,
+      "end": 11.134603174603175,
+      "asrUnits": [
+        36
+      ]
+    }
+  ],
+  "captionMode": "one actual word/unit at a time; key words yellow, white ordinary text",
+  "measuredLineCaptionEnds": [
+    2.1116,
+    4.501,
+    7.5296,
+    11.1346
+  ]
+}
