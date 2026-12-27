@@ -1,0 +1,59 @@
+[terminal_countdown]
+The last train was leaving, and our magic door refused to open. We were both stuck!
+
+[two_destinations]
+In this town, every shortcut needs two people to agree. I picked the station; my rival picked the market.
+
+[kitten_ticket]
+A kitten with a blue collar stole a ticket off the counter, and slipped through another family's market gate.
+
+[agree_market]
+We couldn't leave it alone. My rival pressed market, I pressed market, and the gate finally opened.
+
+[market_cart]
+We landed in a market full of moving carts. The kitten ran underneath a runaway fruit trolley.
+
+[stop_cart]
+My rival braced the trolley while I caught its handle. The oranges stopped rolling, but the kitten escaped!
+
+[flower_basket]
+It hid inside a flower basket. We lifted the basket and the kitten sprang toward the park gate.
+
+[park_fountain]
+This time, we chose the park together. There, it slipped across the fountain's wet stone edge and got stuck.
+
+[plank_rescue]
+I reached too early and almost fell. My rival stretched a plank over the water; I held it still.
+
+[paws_cross]
+The kitten walked across, paws trembling. We finally had it, until a gust snatched the blue ticket away.
+
+[rooftop_vane]
+The kitten chased the ticket into a rooftop shortcut. Up there, windmills were whirling and the ticket was pinned to a vane.
+
+[reach_vane]
+I tried to grab it. The vane rose out of reach. My rival kept the kitten away from the edge.
+
+[ticket_clue]
+We waited for the vane to turn, caught the ticket, and wiped away the dirt. A tiny train symbol appeared!
+
+[canal_bridge]
+The ticket glowed canal bridge. Our shortcut opened, but ahead the little bridge was raised, and the kitten was stranded.
+
+[rescue_rope]
+The kitten jumped into a floating crate. We grabbed the rescue rope and pulled the crate all the way back.
+
+[choose_help]
+The last train whistle sounded. I pointed at the station, then at the kitten. My rival nodded and lifted it.
+
+[platform_return]
+Together we pressed station. The gate took us onto the platform, but the train had started to move.
+
+[conductor_stops]
+We waved the blue ticket. The conductor saw the kitten's collar, slammed the brake, and opened the carriage door!
+
+[kitten_reunion]
+The kitten leaped into his arms. That blue ticket was his spare pass. His kitten had been bringing it back!
+
+[friends_payoff]
+We got two seats, and my rival became my friend. For the first time, we were headed somewhere together.

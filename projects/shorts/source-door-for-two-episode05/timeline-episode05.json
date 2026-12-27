@@ -1,0 +1,967 @@
+{
+  "duration": 97.43333333333334,
+  "beats": [
+    {
+      "a": 0,
+      "b": 4.284,
+      "key": "terminal_countdown",
+      "text": "The last train was leaving, and our magic door refused to open. We were both stuck!"
+    },
+    {
+      "a": 4.284,
+      "b": 9.265,
+      "key": "two_destinations",
+      "text": "In this town, every shortcut needs two people to agree. I picked the station; my rival picked the market."
+    },
+    {
+      "a": 9.265,
+      "b": 13.92,
+      "key": "kitten_ticket",
+      "text": "A kitten with a blue collar stole a ticket off the counter, and slipped through another family's market gate."
+    },
+    {
+      "a": 13.92,
+      "b": 18.912,
+      "key": "agree_market",
+      "text": "We couldn't leave it alone. My rival pressed market, I pressed market, and the gate finally opened."
+    },
+    {
+      "a": 18.912,
+      "b": 23.566,
+      "key": "market_cart",
+      "text": "We landed in a market full of moving carts. The kitten ran underneath a runaway fruit trolley."
+    },
+    {
+      "a": 23.566,
+      "b": 28.376,
+      "key": "stop_cart",
+      "text": "My rival braced the trolley while I caught its handle. The oranges stopped rolling, but the kitten escaped!"
+    },
+    {
+      "a": 28.376,
+      "b": 33.217,
+      "key": "flower_basket",
+      "text": "It hid inside a flower basket. We lifted the basket and the kitten sprang toward the park gate."
+    },
+    {
+      "a": 33.217,
+      "b": 38.061,
+      "key": "park_fountain",
+      "text": "This time, we chose the park together. There, it slipped across the fountain's wet stone edge and got stuck."
+    },
+    {
+      "a": 38.061,
+      "b": 42.614,
+      "key": "plank_rescue",
+      "text": "I reached too early and almost fell. My rival stretched a plank over the water; I held it still."
+    },
+    {
+      "a": 42.614,
+      "b": 47.657,
+      "key": "paws_cross",
+      "text": "The kitten walked across, paws trembling. We finally had it, until a gust snatched the blue ticket away."
+    },
+    {
+      "a": 47.657,
+      "b": 52.994,
+      "key": "rooftop_vane",
+      "text": "The kitten chased the ticket into a rooftop shortcut. Up there, windmills were whirling and the ticket was pinned to a vane."
+    },
+    {
+      "a": 52.994,
+      "b": 57.565,
+      "key": "reach_vane",
+      "text": "I tried to grab it. The vane rose out of reach. My rival kept the kitten away from the edge."
+    },
+    {
+      "a": 57.565,
+      "b": 62.501,
+      "key": "ticket_clue",
+      "text": "We waited for the vane to turn, caught the ticket, and wiped away the dirt. A tiny train symbol appeared!"
+    },
+    {
+      "a": 62.501,
+      "b": 67.668,
+      "key": "canal_bridge",
+      "text": "The ticket glowed canal bridge. Our shortcut opened, but ahead the little bridge was raised, and the kitten was stranded."
+    },
+    {
+      "a": 67.668,
+      "b": 72.289,
+      "key": "rescue_rope",
+      "text": "The kitten jumped into a floating crate. We grabbed the rescue rope and pulled the crate all the way back."
+    },
+    {
+      "a": 72.289,
+      "b": 77.6,
+      "key": "choose_help",
+      "text": "The last train whistle sounded. I pointed at the station, then at the kitten. My rival nodded and lifted it."
+    },
+    {
+      "a": 77.6,
+      "b": 82.155,
+      "key": "platform_return",
+      "text": "Together we pressed station. The gate took us onto the platform, but the train had started to move."
+    },
+    {
+      "a": 82.155,
+      "b": 86.912,
+      "key": "conductor_stops",
+      "text": "We waved the blue ticket. The conductor saw the kitten's collar, slammed the brake, and opened the carriage door!"
+    },
+    {
+      "a": 86.912,
+      "b": 91.455,
+      "key": "kitten_reunion",
+      "text": "The kitten leaped into his arms. That blue ticket was his spare pass. His kitten had been bringing it back!"
+    },
+    {
+      "a": 91.455,
+      "b": 97.433,
+      "key": "friends_payoff",
+      "text": "We got two seats, and my rival became my friend. For the first time, we were headed somewhere together."
+    }
+  ],
+  "shots": [
+    {
+      "name": "01-01-front",
+      "mode": "front",
+      "a": 0,
+      "b": 0.857,
+      "beat": 1,
+      "anchor": "the"
+    },
+    {
+      "name": "01-02-sign",
+      "mode": "sign",
+      "a": 0.857,
+      "b": 1.5,
+      "beat": 1,
+      "anchor": "last train"
+    },
+    {
+      "name": "01-03-contact",
+      "mode": "contact",
+      "a": 1.5,
+      "b": 2.57,
+      "beat": 1,
+      "anchor": "magic door"
+    },
+    {
+      "name": "01-04-hands",
+      "mode": "hands",
+      "a": 2.57,
+      "b": 3.22,
+      "beat": 1,
+      "anchor": "refused"
+    },
+    {
+      "name": "01-05-reverse",
+      "mode": "reverse",
+      "a": 3.22,
+      "b": 4.284,
+      "beat": 1,
+      "anchor": "both stuck"
+    },
+    {
+      "name": "02-01-establish",
+      "mode": "establish",
+      "a": 4.284,
+      "b": 5.08,
+      "beat": 2,
+      "anchor": "in this town"
+    },
+    {
+      "name": "02-02-sign",
+      "mode": "sign",
+      "a": 5.08,
+      "b": 6.82,
+      "beat": 2,
+      "anchor": "shortcut"
+    },
+    {
+      "name": "02-03-lead",
+      "mode": "lead",
+      "a": 6.82,
+      "b": 7.8,
+      "beat": 2,
+      "anchor": "i picked"
+    },
+    {
+      "name": "02-04-rival",
+      "mode": "rival",
+      "a": 7.8,
+      "b": 8.38,
+      "beat": 2,
+      "anchor": "rival"
+    },
+    {
+      "name": "02-05-reverse",
+      "mode": "reverse",
+      "a": 8.38,
+      "b": 9.265,
+      "beat": 2,
+      "anchor": "market"
+    },
+    {
+      "name": "03-01-cat",
+      "mode": "cat",
+      "a": 9.265,
+      "b": 10.68,
+      "beat": 3,
+      "anchor": "kitten"
+    },
+    {
+      "name": "03-02-ticket",
+      "mode": "ticket",
+      "a": 10.68,
+      "b": 11.127,
+      "beat": 3,
+      "anchor": "ticket"
+    },
+    {
+      "name": "03-03-catwide",
+      "mode": "catwide",
+      "a": 11.127,
+      "b": 11.74,
+      "beat": 3,
+      "anchor": "counter"
+    },
+    {
+      "name": "03-04-track",
+      "mode": "track",
+      "a": 11.74,
+      "b": 13.04,
+      "beat": 3,
+      "anchor": "slipped"
+    },
+    {
+      "name": "03-05-reverse",
+      "mode": "reverse",
+      "a": 13.04,
+      "b": 13.92,
+      "beat": 3,
+      "anchor": "market gate"
+    },
+    {
+      "name": "04-01-front",
+      "mode": "front",
+      "a": 13.92,
+      "b": 15.26,
+      "beat": 4,
+      "anchor": "we couldn"
+    },
+    {
+      "name": "04-02-rival",
+      "mode": "rival",
+      "a": 15.26,
+      "b": 15.74,
+      "beat": 4,
+      "anchor": "rival"
+    },
+    {
+      "name": "04-03-contact",
+      "mode": "contact",
+      "a": 15.74,
+      "b": 16.26,
+      "beat": 4,
+      "anchor": "pressed market"
+    },
+    {
+      "name": "04-04-hands",
+      "mode": "hands",
+      "a": 16.26,
+      "b": 17.14,
+      "beat": 4,
+      "anchor": "i pressed"
+    },
+    {
+      "name": "04-05-establish",
+      "mode": "establish",
+      "a": 17.14,
+      "b": 18.912,
+      "beat": 4,
+      "anchor": "gate finally"
+    },
+    {
+      "name": "05-01-establish",
+      "mode": "establish",
+      "a": 18.912,
+      "b": 19.5,
+      "beat": 5,
+      "anchor": "landed"
+    },
+    {
+      "name": "05-02-track",
+      "mode": "track",
+      "a": 19.5,
+      "b": 21.08,
+      "beat": 5,
+      "anchor": "market"
+    },
+    {
+      "name": "05-03-cat",
+      "mode": "cat",
+      "a": 21.08,
+      "b": 21.705,
+      "beat": 5,
+      "anchor": "kitten"
+    },
+    {
+      "name": "05-04-prop",
+      "mode": "prop",
+      "a": 21.705,
+      "b": 22.54,
+      "beat": 5,
+      "anchor": "underneath"
+    },
+    {
+      "name": "05-05-catwide",
+      "mode": "catwide",
+      "a": 22.54,
+      "b": 23.566,
+      "beat": 5,
+      "anchor": "fruit trolley"
+    },
+    {
+      "name": "06-01-side",
+      "mode": "side",
+      "a": 23.566,
+      "b": 24.02,
+      "beat": 6,
+      "anchor": "rival"
+    },
+    {
+      "name": "06-02-contact",
+      "mode": "contact",
+      "a": 24.02,
+      "b": 25.0,
+      "beat": 6,
+      "anchor": "braced"
+    },
+    {
+      "name": "06-03-hands",
+      "mode": "hands",
+      "a": 25.0,
+      "b": 25.96,
+      "beat": 6,
+      "anchor": "caught"
+    },
+    {
+      "name": "06-04-prop",
+      "mode": "prop",
+      "a": 25.96,
+      "b": 27.28,
+      "beat": 6,
+      "anchor": "oranges"
+    },
+    {
+      "name": "06-05-catwide",
+      "mode": "catwide",
+      "a": 27.28,
+      "b": 28.376,
+      "beat": 6,
+      "anchor": "kitten escaped"
+    },
+    {
+      "name": "07-01-cat",
+      "mode": "cat",
+      "a": 28.376,
+      "b": 29.26,
+      "beat": 7,
+      "anchor": "hid"
+    },
+    {
+      "name": "07-02-prop",
+      "mode": "prop",
+      "a": 29.26,
+      "b": 30.08,
+      "beat": 7,
+      "anchor": "flower basket"
+    },
+    {
+      "name": "07-03-hands",
+      "mode": "hands",
+      "a": 30.08,
+      "b": 31.16,
+      "beat": 7,
+      "anchor": "lifted"
+    },
+    {
+      "name": "07-04-catwide",
+      "mode": "catwide",
+      "a": 31.16,
+      "b": 31.86,
+      "beat": 7,
+      "anchor": "sprang"
+    },
+    {
+      "name": "07-05-track",
+      "mode": "track",
+      "a": 31.86,
+      "b": 32.41,
+      "beat": 7,
+      "anchor": "park gate"
+    },
+    {
+      "name": "07-06-sign",
+      "mode": "sign",
+      "a": 32.41,
+      "b": 33.217,
+      "beat": 7,
+      "anchor": "gate"
+    },
+    {
+      "name": "08-01-establish",
+      "mode": "establish",
+      "a": 33.217,
+      "b": 34.24,
+      "beat": 8,
+      "anchor": "this time"
+    },
+    {
+      "name": "08-02-front",
+      "mode": "front",
+      "a": 34.24,
+      "b": 35.92,
+      "beat": 8,
+      "anchor": "together"
+    },
+    {
+      "name": "08-03-catwide",
+      "mode": "catwide",
+      "a": 35.92,
+      "b": 36.42,
+      "beat": 8,
+      "anchor": "fountain"
+    },
+    {
+      "name": "08-04-cat",
+      "mode": "cat",
+      "a": 36.42,
+      "b": 37.12,
+      "beat": 8,
+      "anchor": "wet stone"
+    },
+    {
+      "name": "08-05-rival",
+      "mode": "rival",
+      "a": 37.12,
+      "b": 38.061,
+      "beat": 8,
+      "anchor": "got stuck"
+    },
+    {
+      "name": "09-01-side",
+      "mode": "side",
+      "a": 38.061,
+      "b": 39.02,
+      "beat": 9,
+      "anchor": "i reached"
+    },
+    {
+      "name": "09-02-low",
+      "mode": "low",
+      "a": 39.02,
+      "b": 39.98,
+      "beat": 9,
+      "anchor": "almost fell"
+    },
+    {
+      "name": "09-03-contact",
+      "mode": "contact",
+      "a": 39.98,
+      "b": 40.66,
+      "beat": 9,
+      "anchor": "rival stretched"
+    },
+    {
+      "name": "09-04-hands",
+      "mode": "hands",
+      "a": 40.66,
+      "b": 41.68,
+      "beat": 9,
+      "anchor": "plank"
+    },
+    {
+      "name": "09-05-high",
+      "mode": "high",
+      "a": 41.68,
+      "b": 42.614,
+      "beat": 9,
+      "anchor": "held it still"
+    },
+    {
+      "name": "10-01-cat",
+      "mode": "cat",
+      "a": 42.614,
+      "b": 43.48,
+      "beat": 10,
+      "anchor": "kitten walked"
+    },
+    {
+      "name": "10-02-low",
+      "mode": "low",
+      "a": 43.48,
+      "b": 44.52,
+      "beat": 10,
+      "anchor": "paws"
+    },
+    {
+      "name": "10-03-front",
+      "mode": "front",
+      "a": 44.52,
+      "b": 45.46,
+      "beat": 10,
+      "anchor": "finally"
+    },
+    {
+      "name": "10-04-ticket",
+      "mode": "ticket",
+      "a": 45.46,
+      "b": 46.16,
+      "beat": 10,
+      "anchor": "gust"
+    },
+    {
+      "name": "10-05-track",
+      "mode": "track",
+      "a": 46.16,
+      "b": 46.816,
+      "beat": 10,
+      "anchor": "ticket away"
+    },
+    {
+      "name": "10-06-sign",
+      "mode": "sign",
+      "a": 46.816,
+      "b": 47.657,
+      "beat": 10,
+      "anchor": "away"
+    },
+    {
+      "name": "11-01-establish",
+      "mode": "establish",
+      "a": 47.657,
+      "b": 49.98,
+      "beat": 11,
+      "anchor": "rooftop"
+    },
+    {
+      "name": "11-02-high",
+      "mode": "high",
+      "a": 49.98,
+      "b": 50.41,
+      "beat": 11,
+      "anchor": "up there"
+    },
+    {
+      "name": "11-03-prop",
+      "mode": "prop",
+      "a": 50.41,
+      "b": 50.859,
+      "beat": 11,
+      "anchor": "windmills"
+    },
+    {
+      "name": "11-04-catwide",
+      "mode": "catwide",
+      "a": 50.859,
+      "b": 51.64,
+      "beat": 11,
+      "anchor": "kitten"
+    },
+    {
+      "name": "11-05-ticket",
+      "mode": "ticket",
+      "a": 51.64,
+      "b": 52.994,
+      "beat": 11,
+      "anchor": "pinned"
+    },
+    {
+      "name": "12-01-side",
+      "mode": "side",
+      "a": 52.994,
+      "b": 53.46,
+      "beat": 12,
+      "anchor": "i tried"
+    },
+    {
+      "name": "12-02-hands",
+      "mode": "hands",
+      "a": 53.46,
+      "b": 54.18,
+      "beat": 12,
+      "anchor": "grab"
+    },
+    {
+      "name": "12-03-prop",
+      "mode": "prop",
+      "a": 54.18,
+      "b": 55.36,
+      "beat": 12,
+      "anchor": "vane rose"
+    },
+    {
+      "name": "12-04-rival",
+      "mode": "rival",
+      "a": 55.36,
+      "b": 56.7,
+      "beat": 12,
+      "anchor": "rival"
+    },
+    {
+      "name": "12-05-cat",
+      "mode": "cat",
+      "a": 56.7,
+      "b": 57.565,
+      "beat": 12,
+      "anchor": "away from the edge"
+    },
+    {
+      "name": "13-01-prop",
+      "mode": "prop",
+      "a": 57.565,
+      "b": 58.76,
+      "beat": 13,
+      "anchor": "waited"
+    },
+    {
+      "name": "13-02-contact",
+      "mode": "contact",
+      "a": 58.76,
+      "b": 59.32,
+      "beat": 13,
+      "anchor": "caught"
+    },
+    {
+      "name": "13-03-ticket",
+      "mode": "ticket",
+      "a": 59.32,
+      "b": 60.5,
+      "beat": 13,
+      "anchor": "wiped"
+    },
+    {
+      "name": "13-04-lead",
+      "mode": "lead",
+      "a": 60.5,
+      "b": 61.22,
+      "beat": 13,
+      "anchor": "tiny train"
+    },
+    {
+      "name": "13-05-sign",
+      "mode": "sign",
+      "a": 61.22,
+      "b": 62.501,
+      "beat": 13,
+      "anchor": "appeared"
+    },
+    {
+      "name": "14-01-establish",
+      "mode": "establish",
+      "a": 62.501,
+      "b": 64.2,
+      "beat": 14,
+      "anchor": "canal bridge"
+    },
+    {
+      "name": "14-02-sign",
+      "mode": "sign",
+      "a": 64.2,
+      "b": 65.38,
+      "beat": 14,
+      "anchor": "shortcut"
+    },
+    {
+      "name": "14-03-high",
+      "mode": "high",
+      "a": 65.38,
+      "b": 65.81,
+      "beat": 14,
+      "anchor": "bridge"
+    },
+    {
+      "name": "14-04-prop",
+      "mode": "prop",
+      "a": 65.81,
+      "b": 66.64,
+      "beat": 14,
+      "anchor": "raised"
+    },
+    {
+      "name": "14-05-catwide",
+      "mode": "catwide",
+      "a": 66.64,
+      "b": 67.668,
+      "beat": 14,
+      "anchor": "stranded"
+    },
+    {
+      "name": "15-01-cat",
+      "mode": "cat",
+      "a": 67.668,
+      "b": 68.56,
+      "beat": 15,
+      "anchor": "kitten jumped"
+    },
+    {
+      "name": "15-02-prop",
+      "mode": "prop",
+      "a": 68.56,
+      "b": 69.5,
+      "beat": 15,
+      "anchor": "floating crate"
+    },
+    {
+      "name": "15-03-contact",
+      "mode": "contact",
+      "a": 69.5,
+      "b": 70.06,
+      "beat": 15,
+      "anchor": "grabbed"
+    },
+    {
+      "name": "15-04-hands",
+      "mode": "hands",
+      "a": 70.06,
+      "b": 70.749,
+      "beat": 15,
+      "anchor": "rescue rope"
+    },
+    {
+      "name": "15-05-side",
+      "mode": "side",
+      "a": 70.749,
+      "b": 71.36,
+      "beat": 15,
+      "anchor": "pulled"
+    },
+    {
+      "name": "15-06-cat",
+      "mode": "cat",
+      "a": 71.36,
+      "b": 72.289,
+      "beat": 15,
+      "anchor": "back"
+    },
+    {
+      "name": "16-01-cat",
+      "mode": "cat",
+      "a": 72.289,
+      "b": 73.86,
+      "beat": 16,
+      "anchor": "last train"
+    },
+    {
+      "name": "16-02-lead",
+      "mode": "lead",
+      "a": 73.86,
+      "b": 75.58,
+      "beat": 16,
+      "anchor": "pointed"
+    },
+    {
+      "name": "16-03-rival",
+      "mode": "rival",
+      "a": 75.58,
+      "b": 76.36,
+      "beat": 16,
+      "anchor": "rival nodded"
+    },
+    {
+      "name": "16-04-catwide",
+      "mode": "catwide",
+      "a": 76.36,
+      "b": 76.78,
+      "beat": 16,
+      "anchor": "lifted"
+    },
+    {
+      "name": "16-05-track",
+      "mode": "track",
+      "a": 76.78,
+      "b": 77.2,
+      "beat": 16,
+      "anchor": "lifted"
+    },
+    {
+      "name": "16-06-sign",
+      "mode": "sign",
+      "a": 77.2,
+      "b": 77.6,
+      "beat": 16,
+      "anchor": "kitten"
+    },
+    {
+      "name": "17-01-establish",
+      "mode": "establish",
+      "a": 77.6,
+      "b": 78.24,
+      "beat": 17,
+      "anchor": "together"
+    },
+    {
+      "name": "17-02-front",
+      "mode": "front",
+      "a": 78.24,
+      "b": 79.86,
+      "beat": 17,
+      "anchor": "station"
+    },
+    {
+      "name": "17-03-track",
+      "mode": "track",
+      "a": 79.86,
+      "b": 80.54,
+      "beat": 17,
+      "anchor": "platform"
+    },
+    {
+      "name": "17-04-train",
+      "mode": "train",
+      "a": 80.54,
+      "b": 81.26,
+      "beat": 17,
+      "anchor": "train"
+    },
+    {
+      "name": "17-05-catwide",
+      "mode": "catwide",
+      "a": 81.26,
+      "b": 82.155,
+      "beat": 17,
+      "anchor": "move"
+    },
+    {
+      "name": "18-01-ticket",
+      "mode": "ticket",
+      "a": 82.155,
+      "b": 83.44,
+      "beat": 18,
+      "anchor": "waved"
+    },
+    {
+      "name": "18-02-conductor",
+      "mode": "conductor",
+      "a": 83.44,
+      "b": 84.08,
+      "beat": 18,
+      "anchor": "conductor"
+    },
+    {
+      "name": "18-03-cat",
+      "mode": "cat",
+      "a": 84.08,
+      "b": 85.06,
+      "beat": 18,
+      "anchor": "kitten"
+    },
+    {
+      "name": "18-04-train",
+      "mode": "train",
+      "a": 85.06,
+      "b": 85.9,
+      "beat": 18,
+      "anchor": "brake"
+    },
+    {
+      "name": "18-05-reverse",
+      "mode": "reverse",
+      "a": 85.9,
+      "b": 86.912,
+      "beat": 18,
+      "anchor": "carriage door"
+    },
+    {
+      "name": "19-01-payoff",
+      "mode": "payoff",
+      "a": 86.912,
+      "b": 87.82,
+      "beat": 19,
+      "anchor": "kitten leaped"
+    },
+    {
+      "name": "19-02-cat",
+      "mode": "cat",
+      "a": 87.82,
+      "b": 88.48,
+      "beat": 19,
+      "anchor": "arms"
+    },
+    {
+      "name": "19-03-conductor",
+      "mode": "conductor",
+      "a": 88.48,
+      "b": 89.22,
+      "beat": 19,
+      "anchor": "ticket"
+    },
+    {
+      "name": "19-04-ticket",
+      "mode": "ticket",
+      "a": 89.22,
+      "b": 90.58,
+      "beat": 19,
+      "anchor": "spare pass"
+    },
+    {
+      "name": "19-05-rival",
+      "mode": "rival",
+      "a": 90.58,
+      "b": 91.455,
+      "beat": 19,
+      "anchor": "bringing it back"
+    },
+    {
+      "name": "20-01-payoff",
+      "mode": "payoff",
+      "a": 91.455,
+      "b": 92.42,
+      "beat": 20,
+      "anchor": "two seats"
+    },
+    {
+      "name": "20-02-front",
+      "mode": "front",
+      "a": 92.42,
+      "b": 93.18,
+      "beat": 20,
+      "anchor": "rival"
+    },
+    {
+      "name": "20-03-lead",
+      "mode": "lead",
+      "a": 93.18,
+      "b": 94.2,
+      "beat": 20,
+      "anchor": "friend"
+    },
+    {
+      "name": "20-04-rival",
+      "mode": "rival",
+      "a": 94.2,
+      "b": 94.72,
+      "beat": 20,
+      "anchor": "first time"
+    },
+    {
+      "name": "20-05-cat",
+      "mode": "cat",
+      "a": 94.72,
+      "b": 96.437,
+      "beat": 20,
+      "anchor": "headed"
+    },
+    {
+      "name": "20-06-payoff",
+      "mode": "payoff",
+      "a": 96.437,
+      "b": 97.433,
+      "beat": 20,
+      "anchor": "together"
+    }
+  ]
+}

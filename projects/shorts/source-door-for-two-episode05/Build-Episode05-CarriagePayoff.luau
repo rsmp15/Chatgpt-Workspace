@@ -1,0 +1,9 @@
+local S=workspace.GravityUmbrella;local E=S.TransitProof;local train=E.Train;local V=Vector3.new;local C=Color3.fromRGB
+assert(not train:FindFirstChild("CarriagePortal"))
+local function p(parent,n,sz,pos,col,mat)local q=Instance.new("Part",parent);q.Name=n;q.Size=sz;q.Position=pos;q.Color=col;q.Material=mat or Enum.Material.SmoothPlastic;q.Anchored=true;q.CanCollide=false;q.CanQuery=false;q.CanTouch=false;return q end
+local function model(parent,n,pos)local m=Instance.new("Model",parent);m.Name=n;local r=p(m,"Root",V(.05,.05,.05),pos,C(0,0,0));r.Transparency=1;r.CastShadow=false;m.PrimaryPart=r;return m end
+local portal=model(train,"CarriagePortal",V(-7,2.65,10.64));p(portal,"DoorRecess",V(1.72,3.34,.065),V(-7,2.65,10.65),C(36,57,66),Enum.Material.Metal)
+for _,side in {-1,1}do local m=model(portal,side==-1 and"LeftPanel"or"RightPanel",V(-7+side*.405,2.65,10.58));p(m,"Door",V(.80,3.28,.065),V(-7+side*.405,2.65,10.59),C(143,174,179),Enum.Material.Metal);local g=p(m,"Window",V(.56,1.42,.025),V(-7+side*.405,3.43,10.547),C(69,109,127),Enum.Material.Glass);g.Transparency=.22;p(m,"Handle",V(.08,.33,.05),V(-7+side*.13,2.55,10.52),C(210,226,221),Enum.Material.Metal)end
+local lamp=p(portal,"DoorLamp",V(.43,.10,.04),V(-7,4.48,10.55),C(230,79,67),Enum.Material.Neon);lamp.CastShadow=false
+local brake=model(E,"ConductorBrake",V(3.10,0,9.49));p(brake,"Post",V(.20,2.9,.20),V(3.10,1.98,9.49),C(60,79,91),Enum.Material.Metal);p(brake,"Panel",V(.65,.73,.21),V(3.10,3.32,9.44),C(45,65,78),Enum.Material.Metal);p(brake,"Button",V(.30,.30,.09),V(3.10,3.44,9.29),C(231,80,62),Enum.Material.Neon);local sg=Instance.new("SurfaceGui",brake.Panel);sg.Face=Enum.NormalId.Front;sg.CanvasSize=Vector2.new(500,500);sg.LightInfluence=.15;local t=Instance.new("TextLabel",sg);t.Name="Text";t.Size=UDim2.fromScale(1,.24);t.Position=UDim2.fromScale(0,.76);t.BackgroundTransparency=1;t.Text="BRAKE";t.Font=Enum.Font.GothamBold;t.TextSize=68;t.TextColor3=C(235,239,228)
+return true

@@ -1,0 +1,352 @@
+{
+  "duration": 97.43333333333334,
+  "metrics": {
+    "baseVoice": "am_eric",
+    "nativeSpeed": 1.0,
+    "exactFilter": "aresample=44100,asetrate=44100*1.36,aresample=44100,atempo=0.9191,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "neutralDuration": 121.44133333333333,
+    "processedDuration": 97.12773242630385,
+    "measuredDurationRatio": 1.2503260428269294,
+    "neutralPitch": {
+      "voicedFrames": 7225,
+      "medianF0": 154.8,
+      "p10": 117.1,
+      "p90": 200.0,
+      "stdHz": 32.6
+    },
+    "processedPitch": {
+      "voicedFrames": 6113,
+      "medianF0": 213.0,
+      "p10": 160.9,
+      "p90": 273.9,
+      "stdHz": 44.3
+    },
+    "wordCount": 378,
+    "estimatedSpokenWPM": 272.54,
+    "duration": 97.43333333333334
+  },
+  "lines": [
+    {
+      "index": 0,
+      "key": "terminal_countdown",
+      "text": "The last train was leaving, and our magic door refused to open. We were both stuck!",
+      "start": 0.12,
+      "end": 3.704,
+      "gap": 0.64
+    },
+    {
+      "index": 1,
+      "key": "two_destinations",
+      "text": "In this town, every shortcut needs two people to agree. I picked the station; my rival picked the market.",
+      "start": 4.344,
+      "end": 8.7814,
+      "gap": 0.544
+    },
+    {
+      "index": 2,
+      "key": "kitten_ticket",
+      "text": "A kitten with a blue collar stole a ticket off the counter, and slipped through another family's market gate.",
+      "start": 9.3254,
+      "end": 13.4042,
+      "gap": 0.576
+    },
+    {
+      "index": 3,
+      "key": "agree_market",
+      "text": "We couldn't leave it alone. My rival pressed market, I pressed market, and the gate finally opened.",
+      "start": 13.9802,
+      "end": 18.0762,
+      "gap": 0.8960000000000001
+    },
+    {
+      "index": 4,
+      "key": "market_cart",
+      "text": "We landed in a market full of moving carts. The kitten ran underneath a runaway fruit trolley.",
+      "start": 18.9722,
+      "end": 23.0342,
+      "gap": 0.592
+    },
+    {
+      "index": 5,
+      "key": "stop_cart",
+      "text": "My rival braced the trolley while I caught its handle. The oranges stopped rolling, but the kitten escaped!",
+      "start": 23.6262,
+      "end": 27.8758,
+      "gap": 0.5599999999999999
+    },
+    {
+      "index": 6,
+      "key": "flower_basket",
+      "text": "It hid inside a flower basket. We lifted the basket and the kitten sprang toward the park gate.",
+      "start": 28.4358,
+      "end": 32.4294,
+      "gap": 0.8480000000000001
+    },
+    {
+      "index": 7,
+      "key": "park_fountain",
+      "text": "This time, we chose the park together. There, it slipped across the fountain's wet stone edge and got stuck.",
+      "start": 33.2774,
+      "end": 37.561,
+      "gap": 0.5599999999999999
+    },
+    {
+      "index": 8,
+      "key": "plank_rescue",
+      "text": "I reached too early and almost fell. My rival stretched a plank over the water; I held it still.",
+      "start": 38.121,
+      "end": 42.0976,
+      "gap": 0.576
+    },
+    {
+      "index": 9,
+      "key": "paws_cross",
+      "text": "The kitten walked across, paws trembling. We finally had it, until a gust snatched the blue ticket away.",
+      "start": 42.6736,
+      "end": 46.8208,
+      "gap": 0.8960000000000001
+    },
+    {
+      "index": 10,
+      "key": "rooftop_vane",
+      "text": "The kitten chased the ticket into a rooftop shortcut. Up there, windmills were whirling and the ticket was pinned to a vane.",
+      "start": 47.7168,
+      "end": 52.4784,
+      "gap": 0.576
+    },
+    {
+      "index": 11,
+      "key": "reach_vane",
+      "text": "I tried to grab it. The vane rose out of reach. My rival kept the kitten away from the edge.",
+      "start": 53.0544,
+      "end": 57.065,
+      "gap": 0.5599999999999999
+    },
+    {
+      "index": 12,
+      "key": "ticket_clue",
+      "text": "We waited for the vane to turn, caught the ticket, and wiped away the dirt. A tiny train symbol appeared!",
+      "start": 57.625,
+      "end": 61.721,
+      "gap": 0.8400000000000001
+    },
+    {
+      "index": 13,
+      "key": "canal_bridge",
+      "text": "The ticket glowed canal bridge. Our shortcut opened, but ahead the little bridge was raised, and the kitten was stranded.",
+      "start": 62.561,
+      "end": 67.152,
+      "gap": 0.576
+    },
+    {
+      "index": 14,
+      "key": "rescue_rope",
+      "text": "The kitten jumped into a floating crate. We grabbed the rescue rope and pulled the crate all the way back.",
+      "start": 67.728,
+      "end": 71.7728,
+      "gap": 0.576
+    },
+    {
+      "index": 15,
+      "key": "choose_help",
+      "text": "The last train whistle sounded. I pointed at the station, then at the kitten. My rival nodded and lifted it.",
+      "start": 72.3488,
+      "end": 76.8202,
+      "gap": 0.8400000000000001
+    },
+    {
+      "index": 16,
+      "key": "platform_return",
+      "text": "Together we pressed station. The gate took us onto the platform, but the train had started to move.",
+      "start": 77.6602,
+      "end": 81.671,
+      "gap": 0.544
+    },
+    {
+      "index": 17,
+      "key": "conductor_stops",
+      "text": "We waved the blue ticket. The conductor saw the kitten's collar, slammed the brake, and opened the carriage door!",
+      "start": 82.215,
+      "end": 86.3962,
+      "gap": 0.576
+    },
+    {
+      "index": 18,
+      "key": "kitten_reunion",
+      "text": "The kitten leaped into his arms. That blue ticket was his spare pass. His kitten had been bringing it back!",
+      "start": 86.9722,
+      "end": 90.9146,
+      "gap": 0.6
+    },
+    {
+      "index": 19,
+      "key": "friends_payoff",
+      "text": "We got two seats, and my rival became my friend. For the first time, we were headed somewhere together.",
+      "start": 91.5146,
+      "end": 95.713,
+      "gap": 1.44
+    }
+  ],
+  "neutralLines": [
+    {
+      "index": 0,
+      "key": "terminal_countdown",
+      "text": "The last train was leaving, and our magic door refused to open. We were both stuck!",
+      "start": 0.15,
+      "end": 4.63,
+      "gap": 0.8
+    },
+    {
+      "index": 1,
+      "key": "two_destinations",
+      "text": "In this town, every shortcut needs two people to agree. I picked the station; my rival picked the market.",
+      "start": 5.43,
+      "end": 10.9767,
+      "gap": 0.68
+    },
+    {
+      "index": 2,
+      "key": "kitten_ticket",
+      "text": "A kitten with a blue collar stole a ticket off the counter, and slipped through another family's market gate.",
+      "start": 11.6567,
+      "end": 16.7553,
+      "gap": 0.72
+    },
+    {
+      "index": 3,
+      "key": "agree_market",
+      "text": "We couldn't leave it alone. My rival pressed market, I pressed market, and the gate finally opened.",
+      "start": 17.4753,
+      "end": 22.5953,
+      "gap": 1.12
+    },
+    {
+      "index": 4,
+      "key": "market_cart",
+      "text": "We landed in a market full of moving carts. The kitten ran underneath a runaway fruit trolley.",
+      "start": 23.7153,
+      "end": 28.7927,
+      "gap": 0.74
+    },
+    {
+      "index": 5,
+      "key": "stop_cart",
+      "text": "My rival braced the trolley while I caught its handle. The oranges stopped rolling, but the kitten escaped!",
+      "start": 29.5327,
+      "end": 34.8447,
+      "gap": 0.7
+    },
+    {
+      "index": 6,
+      "key": "flower_basket",
+      "text": "It hid inside a flower basket. We lifted the basket and the kitten sprang toward the park gate.",
+      "start": 35.5447,
+      "end": 40.5367,
+      "gap": 1.06
+    },
+    {
+      "index": 7,
+      "key": "park_fountain",
+      "text": "This time, we chose the park together. There, it slipped across the fountain's wet stone edge and got stuck.",
+      "start": 41.5967,
+      "end": 46.9513,
+      "gap": 0.7
+    },
+    {
+      "index": 8,
+      "key": "plank_rescue",
+      "text": "I reached too early and almost fell. My rival stretched a plank over the water; I held it still.",
+      "start": 47.6513,
+      "end": 52.622,
+      "gap": 0.72
+    },
+    {
+      "index": 9,
+      "key": "paws_cross",
+      "text": "The kitten walked across, paws trembling. We finally had it, until a gust snatched the blue ticket away.",
+      "start": 53.342,
+      "end": 58.526,
+      "gap": 1.12
+    },
+    {
+      "index": 10,
+      "key": "rooftop_vane",
+      "text": "The kitten chased the ticket into a rooftop shortcut. Up there, windmills were whirling and the ticket was pinned to a vane.",
+      "start": 59.646,
+      "end": 65.598,
+      "gap": 0.72
+    },
+    {
+      "index": 11,
+      "key": "reach_vane",
+      "text": "I tried to grab it. The vane rose out of reach. My rival kept the kitten away from the edge.",
+      "start": 66.318,
+      "end": 71.3313,
+      "gap": 0.7
+    },
+    {
+      "index": 12,
+      "key": "ticket_clue",
+      "text": "We waited for the vane to turn, caught the ticket, and wiped away the dirt. A tiny train symbol appeared!",
+      "start": 72.0313,
+      "end": 77.1513,
+      "gap": 1.05
+    },
+    {
+      "index": 13,
+      "key": "canal_bridge",
+      "text": "The ticket glowed canal bridge. Our shortcut opened, but ahead the little bridge was raised, and the kitten was stranded.",
+      "start": 78.2013,
+      "end": 83.94,
+      "gap": 0.72
+    },
+    {
+      "index": 14,
+      "key": "rescue_rope",
+      "text": "The kitten jumped into a floating crate. We grabbed the rescue rope and pulled the crate all the way back.",
+      "start": 84.66,
+      "end": 89.716,
+      "gap": 0.72
+    },
+    {
+      "index": 15,
+      "key": "choose_help",
+      "text": "The last train whistle sounded. I pointed at the station, then at the kitten. My rival nodded and lifted it.",
+      "start": 90.436,
+      "end": 96.0253,
+      "gap": 1.05
+    },
+    {
+      "index": 16,
+      "key": "platform_return",
+      "text": "Together we pressed station. The gate took us onto the platform, but the train had started to move.",
+      "start": 97.0753,
+      "end": 102.0887,
+      "gap": 0.68
+    },
+    {
+      "index": 17,
+      "key": "conductor_stops",
+      "text": "We waved the blue ticket. The conductor saw the kitten's collar, slammed the brake, and opened the carriage door!",
+      "start": 102.7687,
+      "end": 107.9953,
+      "gap": 0.72
+    },
+    {
+      "index": 18,
+      "key": "kitten_reunion",
+      "text": "The kitten leaped into his arms. That blue ticket was his spare pass. His kitten had been bringing it back!",
+      "start": 108.7153,
+      "end": 113.6433,
+      "gap": 0.75
+    },
+    {
+      "index": 19,
+      "key": "friends_payoff",
+      "text": "We got two seats, and my rival became my friend. For the first time, we were headed somewhere together.",
+      "start": 114.3933,
+      "end": 119.6413,
+      "gap": 1.8
+    }
+  ]
+}

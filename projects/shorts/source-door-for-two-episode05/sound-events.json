@@ -1,0 +1,366 @@
+[
+  {
+    "beat": 1,
+    "physicalPhase": 0.16,
+    "time": 0.685,
+    "name": "lead pushes locked gate",
+    "kind": "hit"
+  },
+  {
+    "beat": 1,
+    "physicalPhase": 0.25,
+    "time": 1.071,
+    "name": "rival grips latch",
+    "kind": "hit"
+  },
+  {
+    "beat": 1,
+    "physicalPhase": 0.72,
+    "time": 3.084,
+    "name": "door rattle and denial",
+    "kind": "sweep"
+  },
+  {
+    "beat": 2,
+    "physicalPhase": 0.2,
+    "time": 5.28,
+    "name": "station selection",
+    "kind": "hit"
+  },
+  {
+    "beat": 2,
+    "physicalPhase": 0.35,
+    "time": 6.027,
+    "name": "conflicting market selection",
+    "kind": "hit"
+  },
+  {
+    "beat": 3,
+    "physicalPhase": 0.16,
+    "time": 10.01,
+    "name": "ticket paper slides",
+    "kind": "puff"
+  },
+  {
+    "beat": 3,
+    "physicalPhase": 0.6,
+    "time": 12.058,
+    "name": "kitten lands",
+    "kind": "hit"
+  },
+  {
+    "beat": 3,
+    "physicalPhase": 0.72,
+    "time": 12.617,
+    "name": "market door slide",
+    "kind": "sweep"
+  },
+  {
+    "beat": 4,
+    "physicalPhase": 0.2,
+    "time": 14.918,
+    "name": "rival touches market",
+    "kind": "hit"
+  },
+  {
+    "beat": 4,
+    "physicalPhase": 0.25,
+    "time": 15.168,
+    "name": "Kite touches market",
+    "kind": "hit"
+  },
+  {
+    "beat": 4,
+    "physicalPhase": 0.64,
+    "time": 17.115,
+    "name": "gate opening",
+    "kind": "sweep"
+  },
+  {
+    "beat": 5,
+    "physicalPhase": 0.24,
+    "time": 20.029,
+    "name": "trolley wheels roll",
+    "kind": "sweep"
+  },
+  {
+    "beat": 5,
+    "physicalPhase": 0.57,
+    "time": 21.565,
+    "name": "kitten scrambles",
+    "kind": "puff"
+  },
+  {
+    "beat": 6,
+    "physicalPhase": 0.22,
+    "time": 24.624,
+    "name": "two-character trolley brace",
+    "kind": "hit"
+  },
+  {
+    "beat": 6,
+    "physicalPhase": 0.32,
+    "time": 25.105,
+    "name": "cart slows",
+    "kind": "sweep"
+  },
+  {
+    "beat": 6,
+    "physicalPhase": 0.32,
+    "time": 25.105,
+    "name": "orange drops",
+    "kind": "hit"
+  },
+  {
+    "beat": 6,
+    "physicalPhase": 0.38,
+    "time": 25.394,
+    "name": "orange drops",
+    "kind": "hit"
+  },
+  {
+    "beat": 6,
+    "physicalPhase": 0.44,
+    "time": 25.682,
+    "name": "orange drops",
+    "kind": "hit"
+  },
+  {
+    "beat": 6,
+    "physicalPhase": 0.5,
+    "time": 25.971,
+    "name": "orange drops",
+    "kind": "hit"
+  },
+  {
+    "beat": 7,
+    "physicalPhase": 0.46,
+    "time": 30.603,
+    "name": "basket lift",
+    "kind": "puff"
+  },
+  {
+    "beat": 7,
+    "physicalPhase": 0.68,
+    "time": 31.668,
+    "name": "kitten springs away",
+    "kind": "hit"
+  },
+  {
+    "beat": 7,
+    "physicalPhase": 0.91,
+    "time": 32.781,
+    "name": "park gate opens",
+    "kind": "sweep"
+  },
+  {
+    "beat": 8,
+    "physicalPhase": 0.5,
+    "time": 35.639,
+    "name": "fountain splash",
+    "kind": "puff"
+  },
+  {
+    "beat": 8,
+    "physicalPhase": 0.87,
+    "time": 37.431,
+    "name": "tiny paw hits ledge",
+    "kind": "hit"
+  },
+  {
+    "beat": 9,
+    "physicalPhase": 0.18,
+    "time": 38.881,
+    "name": "Kite slips on stone",
+    "kind": "hit"
+  },
+  {
+    "beat": 9,
+    "physicalPhase": 0.6,
+    "time": 40.793,
+    "name": "wood plank slides",
+    "kind": "sweep"
+  },
+  {
+    "beat": 10,
+    "physicalPhase": 0.12,
+    "time": 43.219,
+    "name": "kitten paw on plank",
+    "kind": "hit"
+  },
+  {
+    "beat": 10,
+    "physicalPhase": 0.24,
+    "time": 43.824,
+    "name": "kitten paw on plank",
+    "kind": "hit"
+  },
+  {
+    "beat": 10,
+    "physicalPhase": 0.36,
+    "time": 44.429,
+    "name": "kitten paw on plank",
+    "kind": "hit"
+  },
+  {
+    "beat": 10,
+    "physicalPhase": 0.48,
+    "time": 45.035,
+    "name": "kitten paw on plank",
+    "kind": "hit"
+  },
+  {
+    "beat": 10,
+    "physicalPhase": 0.57,
+    "time": 45.489,
+    "name": "gust takes paper",
+    "kind": "puff"
+  },
+  {
+    "beat": 10,
+    "physicalPhase": 0.91,
+    "time": 47.203,
+    "name": "roof shortcut",
+    "kind": "sweep"
+  },
+  {
+    "beat": 11,
+    "physicalPhase": 0.25,
+    "time": 48.991,
+    "name": "wind vane creak",
+    "kind": "sweep"
+  },
+  {
+    "beat": 12,
+    "physicalPhase": 0.35,
+    "time": 54.594,
+    "name": "metal vane brush",
+    "kind": "hit"
+  },
+  {
+    "beat": 13,
+    "physicalPhase": 0.44,
+    "time": 59.737,
+    "name": "catch spare ticket",
+    "kind": "puff"
+  },
+  {
+    "beat": 13,
+    "physicalPhase": 0.6,
+    "time": 60.527,
+    "name": "wipe dirt",
+    "kind": "puff"
+  },
+  {
+    "beat": 13,
+    "physicalPhase": 0.93,
+    "time": 62.155,
+    "name": "canal shortcut",
+    "kind": "sweep"
+  },
+  {
+    "beat": 14,
+    "physicalPhase": 0.38,
+    "time": 64.464,
+    "name": "drawbridge clank",
+    "kind": "hit"
+  },
+  {
+    "beat": 14,
+    "physicalPhase": 0.63,
+    "time": 65.756,
+    "name": "kitten steps onto beam",
+    "kind": "hit"
+  },
+  {
+    "beat": 15,
+    "physicalPhase": 0.22,
+    "time": 68.685,
+    "name": "crate splash",
+    "kind": "puff"
+  },
+  {
+    "beat": 15,
+    "physicalPhase": 0.32,
+    "time": 69.147,
+    "name": "rope pulls",
+    "kind": "sweep"
+  },
+  {
+    "beat": 15,
+    "physicalPhase": 0.86,
+    "time": 71.642,
+    "name": "crate docks",
+    "kind": "hit"
+  },
+  {
+    "beat": 16,
+    "physicalPhase": 0.34,
+    "time": 74.095,
+    "name": "lift kitten",
+    "kind": "puff"
+  },
+  {
+    "beat": 16,
+    "physicalPhase": 0.88,
+    "time": 76.963,
+    "name": "station pads",
+    "kind": "hit"
+  },
+  {
+    "beat": 16,
+    "physicalPhase": 0.95,
+    "time": 77.334,
+    "name": "station gate slide",
+    "kind": "sweep"
+  },
+  {
+    "beat": 17,
+    "physicalPhase": 0.25,
+    "time": 78.739,
+    "name": "train rolling",
+    "kind": "sweep"
+  },
+  {
+    "beat": 17,
+    "physicalPhase": 0.62,
+    "time": 80.424,
+    "name": "running footsteps",
+    "kind": "hit"
+  },
+  {
+    "beat": 18,
+    "physicalPhase": 0.22,
+    "time": 83.202,
+    "name": "ticket wave",
+    "kind": "puff"
+  },
+  {
+    "beat": 18,
+    "physicalPhase": 0.36,
+    "time": 83.868,
+    "name": "train brake",
+    "kind": "sweep"
+  },
+  {
+    "beat": 18,
+    "physicalPhase": 0.73,
+    "time": 85.628,
+    "name": "carriage opens",
+    "kind": "sweep"
+  },
+  {
+    "beat": 19,
+    "physicalPhase": 0.65,
+    "time": 89.865,
+    "name": "kitten reunites",
+    "kind": "puff"
+  },
+  {
+    "beat": 20,
+    "physicalPhase": 0.55,
+    "time": 94.743,
+    "name": "sit in seats",
+    "kind": "hit"
+  }
+]

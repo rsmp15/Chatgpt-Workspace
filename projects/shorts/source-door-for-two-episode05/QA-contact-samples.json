@@ -1,0 +1,3768 @@
+{
+  "segments": [
+    {
+      "segment": "a",
+      "stats": "frames=628 avgFPS=31.33 maxFrame=0.050 lag=1",
+      "n": 81
+    },
+    {
+      "segment": "b",
+      "stats": "frames=764 avgFPS=37.71 maxFrame=0.046 lag=0",
+      "n": 81
+    },
+    {
+      "segment": "c",
+      "stats": "frames=773 avgFPS=38.19 maxFrame=0.042 lag=0",
+      "n": 81
+    },
+    {
+      "segment": "d",
+      "stats": "frames=772 avgFPS=38.15 maxFrame=0.041 lag=0",
+      "n": 81
+    },
+    {
+      "segment": "e",
+      "stats": "frames=628 avgFPS=35.54 maxFrame=0.044 lag=0",
+      "n": 71
+    }
+  ],
+  "beats": [
+    {
+      "beat": 1,
+      "samples": 18,
+      "leadTargetSamples": 18,
+      "leadNearContact": 10,
+      "leadNearContactMaxShoulder": 0.007709503173828125,
+      "rivalRightTargetSamples": 18,
+      "rivalNearContact": 15
+    },
+    {
+      "beat": 2,
+      "samples": 19,
+      "leadTargetSamples": 19,
+      "leadNearContact": 9,
+      "leadNearContactMaxShoulder": 0,
+      "rivalRightTargetSamples": 0,
+      "rivalNearContact": 0
+    },
+    {
+      "beat": 3,
+      "samples": 19,
+      "leadTargetSamples": 0,
+      "leadNearContact": 0,
+      "leadNearContactMaxShoulder": 0,
+      "rivalRightTargetSamples": 0,
+      "rivalNearContact": 0
+    },
+    {
+      "beat": 4,
+      "samples": 20,
+      "leadTargetSamples": 20,
+      "leadNearContact": 10,
+      "leadNearContactMaxShoulder": 1.1920928955078125e-07,
+      "rivalRightTargetSamples": 0,
+      "rivalNearContact": 0
+    },
+    {
+      "beat": 5,
+      "samples": 21,
+      "leadTargetSamples": 0,
+      "leadNearContact": 0,
+      "leadNearContactMaxShoulder": 0,
+      "rivalRightTargetSamples": 0,
+      "rivalNearContact": 0
+    },
+    {
+      "beat": 6,
+      "samples": 19,
+      "leadTargetSamples": 19,
+      "leadNearContact": 12,
+      "leadNearContactMaxShoulder": 3.4570693969726562e-06,
+      "rivalRightTargetSamples": 19,
+      "rivalNearContact": 17
+    },
+    {
+      "beat": 7,
+      "samples": 19,
+      "leadTargetSamples": 12,
+      "leadNearContact": 7,
+      "leadNearContactMaxShoulder": 2.2649765014648438e-06,
+      "rivalRightTargetSamples": 9,
+      "rivalNearContact": 6
+    },
+    {
+      "beat": 8,
+      "samples": 19,
+      "leadTargetSamples": 0,
+      "leadNearContact": 0,
+      "leadNearContactMaxShoulder": 0,
+      "rivalRightTargetSamples": 0,
+      "rivalNearContact": 0
+    },
+    {
+      "beat": 9,
+      "samples": 20,
+      "leadTargetSamples": 20,
+      "leadNearContact": 4,
+      "leadNearContactMaxShoulder": 1.430511474609375e-06,
+      "rivalRightTargetSamples": 0,
+      "rivalNearContact": 0
+    },
+    {
+      "beat": 10,
+      "samples": 20,
+      "leadTargetSamples": 20,
+      "leadNearContact": 12,
+      "leadNearContactMaxShoulder": 1.6689300537109375e-06,
+      "rivalRightTargetSamples": 0,
+      "rivalNearContact": 0
+    },
+    {
+      "beat": 11,
+      "samples": 21,
+      "leadTargetSamples": 0,
+      "leadNearContact": 0,
+      "leadNearContactMaxShoulder": 0,
+      "rivalRightTargetSamples": 0,
+      "rivalNearContact": 0
+    },
+    {
+      "beat": 12,
+      "samples": 18,
+      "leadTargetSamples": 18,
+      "leadNearContact": 0,
+      "leadNearContactMaxShoulder": 0,
+      "rivalRightTargetSamples": 0,
+      "rivalNearContact": 0
+    },
+    {
+      "beat": 13,
+      "samples": 21,
+      "leadTargetSamples": 21,
+      "leadNearContact": 8,
+      "leadNearContactMaxShoulder": 2.0265579223632812e-05,
+      "rivalRightTargetSamples": 0,
+      "rivalNearContact": 0
+    },
+    {
+      "beat": 14,
+      "samples": 21,
+      "leadTargetSamples": 0,
+      "leadNearContact": 0,
+      "leadNearContactMaxShoulder": 0,
+      "rivalRightTargetSamples": 0,
+      "rivalNearContact": 0
+    },
+    {
+      "beat": 15,
+      "samples": 18,
+      "leadTargetSamples": 18,
+      "leadNearContact": 13,
+      "leadNearContactMaxShoulder": 6.9141387939453125e-06,
+      "rivalRightTargetSamples": 18,
+      "rivalNearContact": 0
+    },
+    {
+      "beat": 16,
+      "samples": 21,
+      "leadTargetSamples": 2,
+      "leadNearContact": 1,
+      "leadNearContactMaxShoulder": 2.384185791015625e-07,
+      "rivalRightTargetSamples": 21,
+      "rivalNearContact": 20
+    },
+    {
+      "beat": 17,
+      "samples": 20,
+      "leadTargetSamples": 0,
+      "leadNearContact": 0,
+      "leadNearContactMaxShoulder": 0,
+      "rivalRightTargetSamples": 20,
+      "rivalNearContact": 20
+    },
+    {
+      "beat": 18,
+      "samples": 19,
+      "leadTargetSamples": 19,
+      "leadNearContact": 11,
+      "leadNearContactMaxShoulder": 5.960464477539062e-07,
+      "rivalRightTargetSamples": 19,
+      "rivalNearContact": 19
+    },
+    {
+      "beat": 19,
+      "samples": 18,
+      "leadTargetSamples": 18,
+      "leadNearContact": 18,
+      "leadNearContactMaxShoulder": 3.719329833984375e-05,
+      "rivalRightTargetSamples": 18,
+      "rivalNearContact": 7
+    },
+    {
+      "beat": 20,
+      "samples": 24,
+      "leadTargetSamples": 24,
+      "leadNearContact": 0,
+      "leadNearContactMaxShoulder": 0,
+      "rivalRightTargetSamples": 0,
+      "rivalNearContact": 0
+    }
+  ],
+  "samples": [
+    {
+      "rivalGrip": 0.5984761714935303,
+      "shot": "01-01-front",
+      "beat": 1,
+      "leadShoulder": 0.16864442825317383,
+      "leadPalm": 2.4128687381744385,
+      "stage": "Terminal",
+      "t": 0.03277269999671262
+    },
+    {
+      "rivalGrip": 0.5979037284851074,
+      "shot": "01-01-front",
+      "beat": 1,
+      "leadShoulder": 0.13004064559936523,
+      "leadPalm": 2.288205146789551,
+      "stage": "Terminal",
+      "t": 0.2945908999972744
+    },
+    {
+      "rivalGrip": 0.5544244647026062,
+      "shot": "01-01-front",
+      "beat": 1,
+      "leadShoulder": 0.003156423568725586,
+      "leadPalm": 0.4842592179775238,
+      "stage": "Terminal",
+      "t": 0.5552578999995603
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-01-front",
+      "beat": 1,
+      "leadShoulder": 0.0025186538696289062,
+      "leadPalm": 7.539457556049456e-07,
+      "stage": "Terminal",
+      "t": 0.7607508000000962
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-02-sign",
+      "beat": 1,
+      "leadShoulder": 0.0018236637115478516,
+      "leadPalm": 1.0925712103926344e-06,
+      "stage": "Terminal",
+      "t": 1.0418690000005881
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-02-sign",
+      "beat": 1,
+      "leadShoulder": 0.005890607833862305,
+      "leadPalm": 2.384185791015625e-07,
+      "stage": "Terminal",
+      "t": 1.2984949999954551
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-03-contact",
+      "beat": 1,
+      "leadShoulder": 0.007709503173828125,
+      "leadPalm": 1.5266238051481196e-06,
+      "stage": "Terminal",
+      "t": 1.562399499998719
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-03-contact",
+      "beat": 1,
+      "leadShoulder": 0.006840229034423828,
+      "leadPalm": 8.920806635615008e-07,
+      "stage": "Terminal",
+      "t": 1.7564091999956872
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-03-contact",
+      "beat": 1,
+      "leadShoulder": 0.003278017044067383,
+      "leadPalm": 0,
+      "stage": "Terminal",
+      "t": 2.0157120999938343
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-03-contact",
+      "beat": 1,
+      "leadShoulder": 0.0008058547973632812,
+      "leadPalm": 1.2157009905422456e-06,
+      "stage": "Terminal",
+      "t": 2.2558834999945248
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-03-contact",
+      "beat": 1,
+      "leadShoulder": 0.0036156177520751953,
+      "leadPalm": 7.907449912636366e-07,
+      "stage": "Terminal",
+      "t": 2.5056169999952544
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-04-hands",
+      "beat": 1,
+      "leadShoulder": 0.0031766891479492188,
+      "leadPalm": 1.0392425338068279e-06,
+      "stage": "Terminal",
+      "t": 2.7903802000000724
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-04-hands",
+      "beat": 1,
+      "leadShoulder": 0.00020885467529296875,
+      "leadPalm": 2.384185791015625e-07,
+      "stage": "Terminal",
+      "t": 3.0426630999936606
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-05-reverse",
+      "beat": 1,
+      "leadShoulder": 0.008659601211547852,
+      "leadPalm": 0.5370512008666992,
+      "stage": "Terminal",
+      "t": 3.3002813999992213
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-05-reverse",
+      "beat": 1,
+      "leadShoulder": 0.10032129287719727,
+      "leadPalm": 1.8665086030960083,
+      "stage": "Terminal",
+      "t": 3.560781699998188
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-05-reverse",
+      "beat": 1,
+      "leadShoulder": 0.14326024055480957,
+      "leadPalm": 2.390719175338745,
+      "stage": "Terminal",
+      "t": 3.752578999999969
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-05-reverse",
+      "beat": 1,
+      "leadShoulder": 0.17134904861450195,
+      "leadPalm": 2.419451951980591,
+      "stage": "Terminal",
+      "t": 4.023108899993531
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "01-05-reverse",
+      "beat": 1,
+      "leadShoulder": 0.16875767707824707,
+      "leadPalm": 2.4109532833099365,
+      "stage": "Terminal",
+      "t": 4.279216199996881
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-01-establish",
+      "beat": 2,
+      "leadShoulder": 0.30045270919799805,
+      "leadPalm": 1.9175574779510498,
+      "stage": "Terminal",
+      "t": 4.540768399994704
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-01-establish",
+      "beat": 2,
+      "leadShoulder": 0.2953838109970093,
+      "leadPalm": 1.419692039489746,
+      "stage": "Terminal",
+      "t": 4.791213299999072
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-01-establish",
+      "beat": 2,
+      "leadShoulder": 0.03473818302154541,
+      "leadPalm": 0.5077983140945435,
+      "stage": "Terminal",
+      "t": 5.045112299994798
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-02-sign",
+      "beat": 2,
+      "leadShoulder": 0,
+      "leadPalm": 2.384185791015625e-07,
+      "stage": "Terminal",
+      "t": 5.3008413999996264
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-02-sign",
+      "beat": 2,
+      "leadShoulder": 0,
+      "leadPalm": 2.384185791015625e-07,
+      "stage": "Terminal",
+      "t": 5.545403599993733
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-02-sign",
+      "beat": 2,
+      "leadShoulder": 0,
+      "leadPalm": 3.3717478231665154e-07,
+      "stage": "Terminal",
+      "t": 5.788258399996266
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-02-sign",
+      "beat": 2,
+      "leadShoulder": 0,
+      "leadPalm": 7.251218221426825e-07,
+      "stage": "Terminal",
+      "t": 6.0342753999939305
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-02-sign",
+      "beat": 2,
+      "leadShoulder": 0,
+      "leadPalm": 3.3717478231665154e-07,
+      "stage": "Terminal",
+      "t": 6.273839899993618
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-02-sign",
+      "beat": 2,
+      "leadShoulder": 0,
+      "leadPalm": 5.462856051963172e-07,
+      "stage": "Terminal",
+      "t": 6.523587499999849
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-02-sign",
+      "beat": 2,
+      "leadShoulder": 0,
+      "leadPalm": 2.384185791015625e-07,
+      "stage": "Terminal",
+      "t": 6.772828299996036
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-03-lead",
+      "beat": 2,
+      "leadShoulder": 0,
+      "leadPalm": 3.3717478231665154e-07,
+      "stage": "Terminal",
+      "t": 7.023921599997266
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-03-lead",
+      "beat": 2,
+      "leadShoulder": 0,
+      "leadPalm": 0.00046238178038038313,
+      "stage": "Terminal",
+      "t": 7.2789896999966
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-03-lead",
+      "beat": 2,
+      "leadShoulder": 0.049715280532836914,
+      "leadPalm": 0.5770108103752136,
+      "stage": "Terminal",
+      "t": 7.525663099993835
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-03-lead",
+      "beat": 2,
+      "leadShoulder": 0.31574225425720215,
+      "leadPalm": 1.4932398796081543,
+      "stage": "Terminal",
+      "t": 7.780887999993865
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-04-rival",
+      "beat": 2,
+      "leadShoulder": 0.3148235082626343,
+      "leadPalm": 1.9467304944992065,
+      "stage": "Terminal",
+      "t": 8.038378099998226
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-04-rival",
+      "beat": 2,
+      "leadShoulder": 0.31019532680511475,
+      "leadPalm": 1.922763466835022,
+      "stage": "Terminal",
+      "t": 8.28174769999896
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-05-reverse",
+      "beat": 2,
+      "leadShoulder": 0.3037489652633667,
+      "leadPalm": 1.913228988647461,
+      "stage": "Terminal",
+      "t": 8.546622800000478
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-05-reverse",
+      "beat": 2,
+      "leadShoulder": 0.30018842220306396,
+      "leadPalm": 1.9081907272338867,
+      "stage": "Terminal",
+      "t": 8.751573399997142
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "02-05-reverse",
+      "beat": 2,
+      "leadShoulder": 0.2998661994934082,
+      "leadPalm": 1.9077423810958862,
+      "stage": "Terminal",
+      "t": 9.018953200000396
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-01-cat",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 9.29205489999731
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-01-cat",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 9.532396999995399
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-01-cat",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 9.75958549999632
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-01-cat",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 10.040650399998412
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-01-cat",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 10.271824399998877
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-01-cat",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 10.553538699998171
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-02-ticket",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 10.779796599999827
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-02-ticket",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 11.038885099995241
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-03-catwide",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 11.287851799999771
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-03-catwide",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 11.541839299999992
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-04-track",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 11.808316399998148
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-04-track",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 12.015360999997938
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-04-track",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 12.278689899998426
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-04-track",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 12.54801679999946
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-04-track",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 12.80703829999402
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-05-reverse",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 13.060572799993679
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-05-reverse",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 13.2531572999942
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-05-reverse",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 13.509957499998563
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "03-05-reverse",
+      "beat": 3,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 13.762385399997584
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-01-front",
+      "beat": 4,
+      "leadShoulder": 0.3155097961425781,
+      "leadPalm": 1.931053876876831,
+      "stage": "Terminal",
+      "t": 14.017368299995724
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-01-front",
+      "beat": 4,
+      "leadShoulder": 0.31518423557281494,
+      "leadPalm": 1.9474457502365112,
+      "stage": "Terminal",
+      "t": 14.290807899997162
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-01-front",
+      "beat": 4,
+      "leadShoulder": 0.31050992012023926,
+      "leadPalm": 1.7763839960098267,
+      "stage": "Terminal",
+      "t": 14.551589399998193
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-01-front",
+      "beat": 4,
+      "leadShoulder": 0.1701667308807373,
+      "leadPalm": 0.9796353578567505,
+      "stage": "Terminal",
+      "t": 14.80652989999362
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-01-front",
+      "beat": 4,
+      "leadShoulder": 0,
+      "leadPalm": 0.1156628280878067,
+      "stage": "Terminal",
+      "t": 15.06296289999591
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-01-front",
+      "beat": 4,
+      "leadShoulder": 0,
+      "leadPalm": 3.3717478231665154e-07,
+      "stage": "Terminal",
+      "t": 15.25721060000069
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-02-rival",
+      "beat": 4,
+      "leadShoulder": 0,
+      "leadPalm": 2.384185791015625e-07,
+      "stage": "Terminal",
+      "t": 15.504046800000651
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-03-contact",
+      "beat": 4,
+      "leadShoulder": 1.1920928955078125e-07,
+      "leadPalm": 1.3328003660717513e-06,
+      "stage": "Terminal",
+      "t": 15.80755379999755
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-03-contact",
+      "beat": 4,
+      "leadShoulder": 0,
+      "leadPalm": 3.3717478231665154e-07,
+      "stage": "Terminal",
+      "t": 16.035169199996744
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-04-hands",
+      "beat": 4,
+      "leadShoulder": 0,
+      "leadPalm": 3.3717478231665154e-07,
+      "stage": "Terminal",
+      "t": 16.261403899996367
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-04-hands",
+      "beat": 4,
+      "leadShoulder": 1.1920928955078125e-07,
+      "leadPalm": 1.2672121556533966e-06,
+      "stage": "Terminal",
+      "t": 16.514864299999317
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-04-hands",
+      "beat": 4,
+      "leadShoulder": 0,
+      "leadPalm": 2.6656007889869215e-07,
+      "stage": "Terminal",
+      "t": 16.776517699996475
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-04-hands",
+      "beat": 4,
+      "leadShoulder": 0,
+      "leadPalm": 2.6656007889869215e-07,
+      "stage": "Terminal",
+      "t": 17.02713799999765
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-05-establish",
+      "beat": 4,
+      "leadShoulder": 0,
+      "leadPalm": 2.6656007889869215e-07,
+      "stage": "Terminal",
+      "t": 17.29812569999922
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-05-establish",
+      "beat": 4,
+      "leadShoulder": 0,
+      "leadPalm": 0.03165920451283455,
+      "stage": "Terminal",
+      "t": 17.56277159999445
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-05-establish",
+      "beat": 4,
+      "leadShoulder": 0.07749462127685547,
+      "leadPalm": 0.6899216175079346,
+      "stage": "Terminal",
+      "t": 17.770038099995872
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-05-establish",
+      "beat": 4,
+      "leadShoulder": 0.3135436773300171,
+      "leadPalm": 1.7524089813232422,
+      "stage": "Terminal",
+      "t": 18.057405100000324
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-05-establish",
+      "beat": 4,
+      "leadShoulder": 0.31592631340026855,
+      "leadPalm": 1.9536805152893066,
+      "stage": "Terminal",
+      "t": 18.27430959999765
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-05-establish",
+      "beat": 4,
+      "leadShoulder": 0.3143434524536133,
+      "leadPalm": 1.9291993379592896,
+      "stage": "Terminal",
+      "t": 18.54520099999354
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "04-05-establish",
+      "beat": 4,
+      "leadShoulder": 0.3087618350982666,
+      "leadPalm": 1.9205955266952515,
+      "stage": "Terminal",
+      "t": 18.81265409999469
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-01-establish",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 19.035725399997318
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-01-establish",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 19.27749209999456
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-02-track",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 19.544645599999058
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-02-track",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 19.812548299996706
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-02-track",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 20
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-02-track",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 19.832911099995545
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-02-track",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 20.08548079999746
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-02-track",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 20.3328703999985
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-02-track",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 20.571960899997794
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-02-track",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 20.855044199994882
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-02-track",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 21.07976050000143
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-03-cat",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 21.323842399998103
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-03-cat",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 21.607603299996118
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-04-prop",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 21.84672639999626
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-04-prop",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 22.057824899999833
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-04-prop",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 22.3267057999954
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-05-catwide",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 22.556796299996495
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-05-catwide",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 22.837416599996505
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-05-catwide",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 23.064688299997943
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-05-catwide",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 23.387520499997482
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "05-05-catwide",
+      "beat": 5,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 23.551411400000507
+    },
+    {
+      "rivalGrip": 1.171722173690796,
+      "shot": "06-01-side",
+      "beat": 6,
+      "leadShoulder": 0.04743814468383789,
+      "leadPalm": 1.7668170928955078,
+      "stage": "Market",
+      "t": 23.823343100001512
+    },
+    {
+      "rivalGrip": 0.2492840737104416,
+      "shot": "06-02-contact",
+      "beat": 6,
+      "leadShoulder": 0.004805803298950195,
+      "leadPalm": 1.5106531381607056,
+      "stage": "Market",
+      "t": 24.092189899999358
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-02-contact",
+      "beat": 6,
+      "leadShoulder": 0.018137693405151367,
+      "leadPalm": 1.0151422023773193,
+      "stage": "Market",
+      "t": 24.33001039999799
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-02-contact",
+      "beat": 6,
+      "leadShoulder": 0.001106858253479004,
+      "leadPalm": 0.2792733609676361,
+      "stage": "Market",
+      "t": 24.602950500001317
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-02-contact",
+      "beat": 6,
+      "leadShoulder": 1.5497207641601562e-06,
+      "leadPalm": 0.00018973872647620738,
+      "stage": "Market",
+      "t": 24.811480699999084
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-03-hands",
+      "beat": 6,
+      "leadShoulder": 3.4570693969726562e-06,
+      "leadPalm": 3.837446911347797e-06,
+      "stage": "Market",
+      "t": 25.078038099997503
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-03-hands",
+      "beat": 6,
+      "leadShoulder": 2.384185791015625e-06,
+      "leadPalm": 8.291904123325367e-06,
+      "stage": "Market",
+      "t": 25.340640899998835
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-03-hands",
+      "beat": 6,
+      "leadShoulder": 4.76837158203125e-07,
+      "leadPalm": 7.63311891205376e-06,
+      "stage": "Market",
+      "t": 25.603363499995613
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-03-hands",
+      "beat": 6,
+      "leadShoulder": 2.5033950805664062e-06,
+      "leadPalm": 2.89573699774337e-06,
+      "stage": "Market",
+      "t": 25.812081100001524
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-04-prop",
+      "beat": 6,
+      "leadShoulder": 1.5497207641601562e-06,
+      "leadPalm": 1.900818233480095e-06,
+      "stage": "Market",
+      "t": 26.08284939999867
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-04-prop",
+      "beat": 6,
+      "leadShoulder": 2.7418136596679688e-06,
+      "leadPalm": 7.866232408559881e-06,
+      "stage": "Market",
+      "t": 26.352996699996584
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-04-prop",
+      "beat": 6,
+      "leadShoulder": 7.152557373046875e-07,
+      "leadPalm": 9.578560593581642e-07,
+      "stage": "Market",
+      "t": 26.55002559999848
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-04-prop",
+      "beat": 6,
+      "leadShoulder": 1.6689300537109375e-06,
+      "leadPalm": 7.866232408559881e-06,
+      "stage": "Market",
+      "t": 26.8001837000018
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-04-prop",
+      "beat": 6,
+      "leadShoulder": 8.344650268554688e-07,
+      "leadPalm": 1.0132789611816406e-06,
+      "stage": "Market",
+      "t": 27.103214200001094
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-05-catwide",
+      "beat": 6,
+      "leadShoulder": 8.344650268554688e-07,
+      "leadPalm": 4.804371201316826e-06,
+      "stage": "Market",
+      "t": 27.3243399999963
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-05-catwide",
+      "beat": 6,
+      "leadShoulder": 1.1920928955078125e-06,
+      "leadPalm": 0.061531346291303635,
+      "stage": "Market",
+      "t": 27.58819439999643
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-05-catwide",
+      "beat": 6,
+      "leadShoulder": 0.012182235717773438,
+      "leadPalm": 0.7404638528823853,
+      "stage": "Market",
+      "t": 27.82087179999944
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-05-catwide",
+      "beat": 6,
+      "leadShoulder": 0.030437469482421875,
+      "leadPalm": 1.5358073711395264,
+      "stage": "Market",
+      "t": 28.08832020000118
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "06-05-catwide",
+      "beat": 6,
+      "leadShoulder": 0.028026819229125977,
+      "leadPalm": 1.7443841695785522,
+      "stage": "Market",
+      "t": 28.351820699998644
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "07-01-cat",
+      "beat": 7,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 28.622233099999722
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "07-01-cat",
+      "beat": 7,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 28.813409399995
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "07-01-cat",
+      "beat": 7,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 29.08056680000009
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "07-02-prop",
+      "beat": 7,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 29.308287999997265
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "07-02-prop",
+      "beat": 7,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 29.559594399998605
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "07-02-prop",
+      "beat": 7,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 29.81742849999573
+    },
+    {
+      "rivalGrip": 1.8719208240509033,
+      "shot": "07-02-prop",
+      "beat": 7,
+      "leadShoulder": 0.6428282260894775,
+      "leadPalm": 1.7663214206695557,
+      "stage": "Market",
+      "t": 30.068267899999046
+    },
+    {
+      "rivalGrip": 0.4264259934425354,
+      "shot": "07-03-hands",
+      "beat": 7,
+      "leadShoulder": 0.26255273818969727,
+      "leadPalm": 0.8531298637390137,
+      "stage": "Market",
+      "t": 30.31519169999665
+    },
+    {
+      "rivalGrip": 0.03080010414123535,
+      "shot": "07-03-hands",
+      "beat": 7,
+      "leadShoulder": 1.430511474609375e-06,
+      "leadPalm": 7.896659553807694e-06,
+      "stage": "Market",
+      "t": 30.600630400000956
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "07-03-hands",
+      "beat": 7,
+      "leadShoulder": 2.384185791015625e-07,
+      "leadPalm": 4.291534423828125e-06,
+      "stage": "Market",
+      "t": 30.816432299998997
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "07-03-hands",
+      "beat": 7,
+      "leadShoulder": 8.344650268554688e-07,
+      "leadPalm": 1.719260808386025e-06,
+      "stage": "Market",
+      "t": 31.086013699995238
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "07-04-catwide",
+      "beat": 7,
+      "leadShoulder": 2.2649765014648438e-06,
+      "leadPalm": 3.43852161677205e-06,
+      "stage": "Market",
+      "t": 31.319479199996568
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "07-04-catwide",
+      "beat": 7,
+      "leadShoulder": 2.384185791015625e-07,
+      "leadPalm": 1.430511474609375e-06,
+      "stage": "Market",
+      "t": 31.56412149999669
+    },
+    {
+      "rivalGrip": 0.019009679555892944,
+      "shot": "07-04-catwide",
+      "beat": 7,
+      "leadShoulder": 0.24940204620361328,
+      "leadPalm": 1.0565446615219116,
+      "stage": "Market",
+      "t": 31.837548599997536
+    },
+    {
+      "rivalGrip": 0.20084881782531738,
+      "shot": "07-05-track",
+      "beat": 7,
+      "leadShoulder": 0.7681701183319092,
+      "leadPalm": 2.543424606323242,
+      "stage": "Market",
+      "t": 32.057382399999184
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "07-05-track",
+      "beat": 7,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Market",
+      "t": 32.32911759999551
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "07-06-sign",
+      "beat": 7,
+      "leadShoulder": 0.17257487773895264,
+      "leadPalm": 2.102288007736206,
+      "stage": "Market",
+      "t": 32.58350610000052
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "07-06-sign",
+      "beat": 7,
+      "leadShoulder": 0,
+      "leadPalm": 7.62939453125e-06,
+      "stage": "Market",
+      "t": 32.85306279999786
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "07-06-sign",
+      "beat": 7,
+      "leadShoulder": 0,
+      "leadPalm": 0.009710784070193768,
+      "stage": "Market",
+      "t": 33.0760341999965
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-01-establish",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 33.35301229999895
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-01-establish",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 33.57010049999808
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-01-establish",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 33.83577229999791
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-01-establish",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 34.10102959999931
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-02-front",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 34.31820479999878
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-02-front",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 34.58157099999953
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-02-front",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 34.81125270000193
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-02-front",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 35.08865339999902
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-02-front",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 35.32315100000123
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-02-front",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 35.56024229999893
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-02-front",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 35.80311959999817
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-03-catwide",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 36.09934289999801
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-03-catwide",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 36.3104560999971
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-04-cat",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 36.57288489999773
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-04-cat",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 36.82353009999933
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-04-cat",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 37.07873510000063
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-05-rival",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 37.330313700000985
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-05-rival",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 37.622569299998574
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "08-05-rival",
+      "beat": 8,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Park",
+      "t": 37.83627910000068
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-01-side",
+      "beat": 9,
+      "leadShoulder": 0.8462045192718506,
+      "leadPalm": 2.377547264099121,
+      "stage": "Park",
+      "t": 38.10019239999819
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-01-side",
+      "beat": 9,
+      "leadShoulder": 0.849592924118042,
+      "leadPalm": 2.3704400062561035,
+      "stage": "Park",
+      "t": 38.33753349999897
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-01-side",
+      "beat": 9,
+      "leadShoulder": 0.8711490631103516,
+      "leadPalm": 2.295761823654175,
+      "stage": "Park",
+      "t": 38.59231069999514
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-01-side",
+      "beat": 9,
+      "leadShoulder": 0.885979413986206,
+      "leadPalm": 2.222557783126831,
+      "stage": "Park",
+      "t": 38.8002811000013
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-02-low",
+      "beat": 9,
+      "leadShoulder": 0.882871150970459,
+      "leadPalm": 2.186227321624756,
+      "stage": "Park",
+      "t": 39.0764956999963
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-02-low",
+      "beat": 9,
+      "leadShoulder": 0.8803436756134033,
+      "leadPalm": 2.1830482482910156,
+      "stage": "Park",
+      "t": 39.3255182999972
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-02-low",
+      "beat": 9,
+      "leadShoulder": 0.8342595100402832,
+      "leadPalm": 2.13181471824646,
+      "stage": "Park",
+      "t": 39.56561940000101
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-02-low",
+      "beat": 9,
+      "leadShoulder": 0.7010617256164551,
+      "leadPalm": 1.982905626296997,
+      "stage": "Park",
+      "t": 39.80555370000074
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-02-low",
+      "beat": 9,
+      "leadShoulder": 0.6829187870025635,
+      "leadPalm": 1.9625784158706665,
+      "stage": "Park",
+      "t": 39.83124480000406
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-03-contact",
+      "beat": 9,
+      "leadShoulder": 0.48392629623413086,
+      "leadPalm": 1.7387548685073853,
+      "stage": "Park",
+      "t": 40.07884289999929
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-03-contact",
+      "beat": 9,
+      "leadShoulder": 0.25957584381103516,
+      "leadPalm": 1.4924367666244507,
+      "stage": "Park",
+      "t": 40.33590970000368
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-03-contact",
+      "beat": 9,
+      "leadShoulder": 0.05746102333068848,
+      "leadPalm": 1.269113540649414,
+      "stage": "Park",
+      "t": 40.58920550000475
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-04-hands",
+      "beat": 9,
+      "leadShoulder": 0.06252825260162354,
+      "leadPalm": 0.955245316028595,
+      "stage": "Park",
+      "t": 40.82001369999925
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-04-hands",
+      "beat": 9,
+      "leadShoulder": 0.07766449451446533,
+      "leadPalm": 0.5116356015205383,
+      "stage": "Park",
+      "t": 41.0972265999997
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-04-hands",
+      "beat": 9,
+      "leadShoulder": 0.0015445947647094727,
+      "leadPalm": 0.13456031680107117,
+      "stage": "Park",
+      "t": 41.34051900000195
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-04-hands",
+      "beat": 9,
+      "leadShoulder": 7.152557373046875e-07,
+      "leadPalm": 5.960464477539062e-07,
+      "stage": "Park",
+      "t": 41.56287570000568
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-05-high",
+      "beat": 9,
+      "leadShoulder": 7.152557373046875e-07,
+      "leadPalm": 5.960464477539062e-07,
+      "stage": "Park",
+      "t": 41.84037180000159
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-05-high",
+      "beat": 9,
+      "leadShoulder": 1.430511474609375e-06,
+      "leadPalm": 1.5374764188891277e-05,
+      "stage": "Park",
+      "t": 42.05872680000611
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-05-high",
+      "beat": 9,
+      "leadShoulder": 2.384185791015625e-07,
+      "leadPalm": 1.5542989331152057e-06,
+      "stage": "Park",
+      "t": 42.332376400005884
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "09-05-high",
+      "beat": 9,
+      "leadShoulder": 0.05314028263092041,
+      "leadPalm": 1.2619960308074951,
+      "stage": "Park",
+      "t": 42.602077899999856
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-01-cat",
+      "beat": 10,
+      "leadShoulder": 0,
+      "leadPalm": 0.03198104351758957,
+      "stage": "Park",
+      "t": 42.84646290000528
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-01-cat",
+      "beat": 10,
+      "leadShoulder": 1.1920928955078125e-07,
+      "leadPalm": 1.528205393697135e-05,
+      "stage": "Park",
+      "t": 43.06351500000601
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-01-cat",
+      "beat": 10,
+      "leadShoulder": 1.1920928955078125e-07,
+      "leadPalm": 1.5313175026676618e-05,
+      "stage": "Park",
+      "t": 43.33176610000082
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-02-low",
+      "beat": 10,
+      "leadShoulder": 1.6689300537109375e-06,
+      "leadPalm": 1.8196508335677208e-06,
+      "stage": "Park",
+      "t": 43.55959610000427
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-02-low",
+      "beat": 10,
+      "leadShoulder": 2.384185791015625e-07,
+      "leadPalm": 7.152557373046875e-07,
+      "stage": "Park",
+      "t": 43.83212550000171
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-02-low",
+      "beat": 10,
+      "leadShoulder": 5.960464477539062e-07,
+      "leadPalm": 1.541537858429365e-05,
+      "stage": "Park",
+      "t": 44.09932190000545
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-02-low",
+      "beat": 10,
+      "leadShoulder": 5.960464477539062e-07,
+      "leadPalm": 9.610960205463925e-07,
+      "stage": "Park",
+      "t": 44.318863200006305
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-03-front",
+      "beat": 10,
+      "leadShoulder": 4.76837158203125e-07,
+      "leadPalm": 2.3752281776978634e-06,
+      "stage": "Park",
+      "t": 44.55262300000031
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-03-front",
+      "beat": 10,
+      "leadShoulder": 3.5762786865234375e-07,
+      "leadPalm": 2.3752281776978634e-06,
+      "stage": "Park",
+      "t": 44.825753200003234
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-03-front",
+      "beat": 10,
+      "leadShoulder": 1.1920928955078125e-06,
+      "leadPalm": 1.5384926882688887e-05,
+      "stage": "Park",
+      "t": 45.10158250000386
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-03-front",
+      "beat": 10,
+      "leadShoulder": 2.384185791015625e-07,
+      "leadPalm": 0.07473120093345642,
+      "stage": "Park",
+      "t": 45.32186310000252
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-04-ticket",
+      "beat": 10,
+      "leadShoulder": 0.08746135234832764,
+      "leadPalm": 0.7904083728790283,
+      "stage": "Park",
+      "t": 45.615833200002086
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-04-ticket",
+      "beat": 10,
+      "leadShoulder": 0.08079934120178223,
+      "leadPalm": 1.1838022470474243,
+      "stage": "Park",
+      "t": 45.848519900003154
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-04-ticket",
+      "beat": 10,
+      "leadShoulder": 0.09163737297058105,
+      "leadPalm": 1.5841038227081299,
+      "stage": "Park",
+      "t": 46.07866999999969
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-05-track",
+      "beat": 10,
+      "leadShoulder": 0.16152167320251465,
+      "leadPalm": 1.6826601028442383,
+      "stage": "Park",
+      "t": 46.35669900000066
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-05-track",
+      "beat": 10,
+      "leadShoulder": 0.9642074108123779,
+      "leadPalm": 2.6371257305145264,
+      "stage": "Park",
+      "t": 46.572789599999666
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-06-sign",
+      "beat": 10,
+      "leadShoulder": 2.566441535949707,
+      "leadPalm": 4.3601298332214355,
+      "stage": "Park",
+      "t": 46.855654700001466
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-06-sign",
+      "beat": 10,
+      "leadShoulder": 0.23969614505767822,
+      "leadPalm": 2.3521533012390137,
+      "stage": "Park",
+      "t": 47.06477449999947
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-06-sign",
+      "beat": 10,
+      "leadShoulder": 2.384185791015625e-07,
+      "leadPalm": 4.76837158203125e-07,
+      "stage": "Park",
+      "t": 47.356959900000945
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "10-06-sign",
+      "beat": 10,
+      "leadShoulder": 0.11464715003967285,
+      "leadPalm": 1.0811406373977661,
+      "stage": "Park",
+      "t": 47.55770230000489
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-01-establish",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 47.852232300004104
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-01-establish",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 48.061253399999984
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-01-establish",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 48.32228240000113
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-01-establish",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 48.57583360000426
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-01-establish",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 48.823639400002136
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-01-establish",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 49.05675050000427
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-01-establish",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 49.31634780000313
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-01-establish",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 49.566918500004974
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-01-establish",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 49.85173300000024
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-02-high",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 50.059104900003874
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-02-high",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 50.31395690000208
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-03-prop",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 50.552997300005515
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-03-prop",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 50.82400550000311
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-04-catwide",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 51.092045700000014
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-04-catwide",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 51.317879200000604
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-04-catwide",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 51.58504070000053
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-05-ticket",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 51.813381900003876
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-05-ticket",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 52.09661570000462
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-05-ticket",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 52.31262580000184
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-05-ticket",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 52.5739533999993
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "11-05-ticket",
+      "beat": 11,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Roof",
+      "t": 52.85868220000411
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-01-side",
+      "beat": 12,
+      "leadShoulder": 2.260953426361084,
+      "leadPalm": 5.063033103942871,
+      "stage": "Roof",
+      "t": 53.05668740000401
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-01-side",
+      "beat": 12,
+      "leadShoulder": 2.365628242492676,
+      "leadPalm": 5.228091716766357,
+      "stage": "Roof",
+      "t": 53.35479610000475
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-02-hands",
+      "beat": 12,
+      "leadShoulder": 2.4301605224609375,
+      "leadPalm": 4.99295711517334,
+      "stage": "Roof",
+      "t": 53.586213800005496
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-02-hands",
+      "beat": 12,
+      "leadShoulder": 2.474085807800293,
+      "leadPalm": 4.4534912109375,
+      "stage": "Roof",
+      "t": 53.8166817000063
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-02-hands",
+      "beat": 12,
+      "leadShoulder": 2.4934792518615723,
+      "leadPalm": 4.159766674041748,
+      "stage": "Roof",
+      "t": 54.08856220000307
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-03-prop",
+      "beat": 12,
+      "leadShoulder": 2.4807519912719727,
+      "leadPalm": 4.191601276397705,
+      "stage": "Roof",
+      "t": 54.31943780000147
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-03-prop",
+      "beat": 12,
+      "leadShoulder": 2.4355382919311523,
+      "leadPalm": 4.197385787963867,
+      "stage": "Roof",
+      "t": 54.595257199999466
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-03-prop",
+      "beat": 12,
+      "leadShoulder": 2.378106117248535,
+      "leadPalm": 4.18125581741333,
+      "stage": "Roof",
+      "t": 54.83476829999999
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-03-prop",
+      "beat": 12,
+      "leadShoulder": 2.302525520324707,
+      "leadPalm": 4.14933443069458,
+      "stage": "Roof",
+      "t": 55.10256120000558
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-03-prop",
+      "beat": 12,
+      "leadShoulder": 2.235759735107422,
+      "leadPalm": 4.116367340087891,
+      "stage": "Roof",
+      "t": 55.31480960000481
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-04-rival",
+      "beat": 12,
+      "leadShoulder": 2.1464738845825195,
+      "leadPalm": 4.066122055053711,
+      "stage": "Roof",
+      "t": 55.56135290000093
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-04-rival",
+      "beat": 12,
+      "leadShoulder": 2.014835834503174,
+      "leadPalm": 3.978982925415039,
+      "stage": "Roof",
+      "t": 55.850189500005214
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-04-rival",
+      "beat": 12,
+      "leadShoulder": 1.8583838939666748,
+      "leadPalm": 4.037513732910156,
+      "stage": "Roof",
+      "t": 56.11570420000207
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-04-rival",
+      "beat": 12,
+      "leadShoulder": 1.7051546573638916,
+      "leadPalm": 4.5051751136779785,
+      "stage": "Roof",
+      "t": 56.33123740000592
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-04-rival",
+      "beat": 12,
+      "leadShoulder": 1.4719359874725342,
+      "leadPalm": 4.88892936706543,
+      "stage": "Roof",
+      "t": 56.61902180000179
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-05-cat",
+      "beat": 12,
+      "leadShoulder": 1.2979304790496826,
+      "leadPalm": 4.801961898803711,
+      "stage": "Roof",
+      "t": 56.81998820000153
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-05-cat",
+      "beat": 12,
+      "leadShoulder": 1.0340955257415771,
+      "leadPalm": 4.52794075012207,
+      "stage": "Roof",
+      "t": 57.11918470000528
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "12-05-cat",
+      "beat": 12,
+      "leadShoulder": 0.8321537971496582,
+      "leadPalm": 4.316310882568359,
+      "stage": "Roof",
+      "t": 57.34743220000091
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-01-prop",
+      "beat": 13,
+      "leadShoulder": 1.6913702487945557,
+      "leadPalm": 4.1357102394104,
+      "stage": "Roof",
+      "t": 57.59563840000628
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-01-prop",
+      "beat": 13,
+      "leadShoulder": 1.6755526065826416,
+      "leadPalm": 4.103551387786865,
+      "stage": "Roof",
+      "t": 57.82259390000108
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-01-prop",
+      "beat": 13,
+      "leadShoulder": 1.574749231338501,
+      "leadPalm": 3.9542222023010254,
+      "stage": "Roof",
+      "t": 58.080973400003856
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-01-prop",
+      "beat": 13,
+      "leadShoulder": 1.4036765098571777,
+      "leadPalm": 3.7167294025421143,
+      "stage": "Roof",
+      "t": 58.33299279999919
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-01-prop",
+      "beat": 13,
+      "leadShoulder": 1.1714096069335938,
+      "leadPalm": 3.3985178470611572,
+      "stage": "Roof",
+      "t": 58.59614500000025
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-02-contact",
+      "beat": 13,
+      "leadShoulder": 0.96079421043396,
+      "leadPalm": 2.8924448490142822,
+      "stage": "Roof",
+      "t": 58.81195860000007
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-02-contact",
+      "beat": 13,
+      "leadShoulder": 0.6758325099945068,
+      "leadPalm": 1.7491979598999023,
+      "stage": "Roof",
+      "t": 59.111115100004824
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-02-contact",
+      "beat": 13,
+      "leadShoulder": 0.22234749794006348,
+      "leadPalm": 0.7584405541419983,
+      "stage": "Roof",
+      "t": 59.307645199999385
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-03-ticket",
+      "beat": 13,
+      "leadShoulder": 3.0994415283203125e-06,
+      "leadPalm": 0.09248875826597214,
+      "stage": "Roof",
+      "t": 59.55719920000119
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-03-ticket",
+      "beat": 13,
+      "leadShoulder": 1.430511474609375e-06,
+      "leadPalm": 3.0528055503964424e-05,
+      "stage": "Roof",
+      "t": 59.82265740000439
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-03-ticket",
+      "beat": 13,
+      "leadShoulder": 2.1457672119140625e-06,
+      "leadPalm": 6.664001830358757e-06,
+      "stage": "Roof",
+      "t": 59.82940139999555
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-03-ticket",
+      "beat": 13,
+      "leadShoulder": 0.32070207595825195,
+      "leadPalm": 1.0362130403518677,
+      "stage": "Roof",
+      "t": 60.07138849999755
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-03-ticket",
+      "beat": 13,
+      "leadShoulder": 2.0265579223632812e-05,
+      "leadPalm": 0.010901331901550293,
+      "stage": "Roof",
+      "t": 60.30740139999834
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-04-lead",
+      "beat": 13,
+      "leadShoulder": 9.5367431640625e-07,
+      "leadPalm": 3.059292066609487e-05,
+      "stage": "Roof",
+      "t": 60.59470510000101
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-04-lead",
+      "beat": 13,
+      "leadShoulder": 8.58306884765625e-06,
+      "leadPalm": 3.0584793421439826e-05,
+      "stage": "Roof",
+      "t": 60.83521709999768
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-04-lead",
+      "beat": 13,
+      "leadShoulder": 1.4543533325195312e-05,
+      "leadPalm": 7.133657618396683e-06,
+      "stage": "Roof",
+      "t": 61.06585899999918
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-05-sign",
+      "beat": 13,
+      "leadShoulder": 2.002716064453125e-05,
+      "leadPalm": 6.118363671703264e-05,
+      "stage": "Roof",
+      "t": 61.31168419999885
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-05-sign",
+      "beat": 13,
+      "leadShoulder": 0.8155748844146729,
+      "leadPalm": 2.290536880493164,
+      "stage": "Roof",
+      "t": 61.58197939999518
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-05-sign",
+      "beat": 13,
+      "leadShoulder": 2.3948140144348145,
+      "leadPalm": 4.763257026672363,
+      "stage": "Roof",
+      "t": 61.83888789999473
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-05-sign",
+      "beat": 13,
+      "leadShoulder": 0.17513394355773926,
+      "leadPalm": 2.103685140609741,
+      "stage": "Roof",
+      "t": 62.0556900999989
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "13-05-sign",
+      "beat": 13,
+      "leadShoulder": 0,
+      "leadPalm": 3.0518509447574615e-05,
+      "stage": "Roof",
+      "t": 62.32501810000103
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-01-establish",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 62.580569499998816
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-01-establish",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 62.862573499999414
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-01-establish",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 63.09749420000007
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-01-establish",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 63.33335589999915
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-01-establish",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 63.58904859999602
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-01-establish",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 63.82506929999799
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-01-establish",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 64.05345069999457
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-02-sign",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 64.3119784999988
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-02-sign",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 64.59601420000108
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-02-sign",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 64.8097511999993
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-02-sign",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 65.09257739999593
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-02-sign",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 65.30252639999962
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-03-high",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 65.59659549999633
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-04-prop",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 65.84883429999608
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-04-prop",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 66.06425069999823
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-04-prop",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 66.34724039999564
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-04-prop",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 66.56206670000101
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-05-catwide",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 66.82746320000005
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-05-catwide",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 67.07788090000103
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-05-catwide",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 67.36840329999977
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "14-05-catwide",
+      "beat": 14,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 67.56588179999817
+    },
+    {
+      "rivalGrip": 1.6609357595443726,
+      "shot": "15-01-cat",
+      "beat": 15,
+      "leadShoulder": 0.012203574180603027,
+      "leadPalm": 1.7039986848831177,
+      "stage": "Canal",
+      "t": 67.81298619999579
+    },
+    {
+      "rivalGrip": 1.6609357595443726,
+      "shot": "15-01-cat",
+      "beat": 15,
+      "leadShoulder": 0.021840333938598633,
+      "leadPalm": 1.6912916898727417,
+      "stage": "Canal",
+      "t": 68.0787559999997
+    },
+    {
+      "rivalGrip": 1.0915848016738892,
+      "shot": "15-01-cat",
+      "beat": 15,
+      "leadShoulder": 0.03166031837463379,
+      "leadPalm": 1.4673731327056885,
+      "stage": "Canal",
+      "t": 68.35849979999766
+    },
+    {
+      "rivalGrip": 0.2728971242904663,
+      "shot": "15-02-prop",
+      "beat": 15,
+      "leadShoulder": 0.02284097671508789,
+      "leadPalm": 0.6604697704315186,
+      "stage": "Canal",
+      "t": 68.60286999999953
+    },
+    {
+      "rivalGrip": 0.26879191398620605,
+      "shot": "15-02-prop",
+      "beat": 15,
+      "leadShoulder": 6.198883056640625e-06,
+      "leadPalm": 3.0876817618263885e-05,
+      "stage": "Canal",
+      "t": 68.86950629999482
+    },
+    {
+      "rivalGrip": 0.26880520582199097,
+      "shot": "15-02-prop",
+      "beat": 15,
+      "leadShoulder": 6.318092346191406e-06,
+      "leadPalm": 5.820539172418648e-06,
+      "stage": "Canal",
+      "t": 69.05669170000037
+    },
+    {
+      "rivalGrip": 0.26880520582199097,
+      "shot": "15-02-prop",
+      "beat": 15,
+      "leadShoulder": 2.6226043701171875e-06,
+      "leadPalm": 3.077447399846278e-05,
+      "stage": "Canal",
+      "t": 69.35205700000078
+    },
+    {
+      "rivalGrip": 0.26880520582199097,
+      "shot": "15-03-contact",
+      "beat": 15,
+      "leadShoulder": 6.794929504394531e-06,
+      "leadPalm": 3.092556289630011e-05,
+      "stage": "Canal",
+      "t": 69.59244789999939
+    },
+    {
+      "rivalGrip": 0.26880520582199097,
+      "shot": "15-03-contact",
+      "beat": 15,
+      "leadShoulder": 2.1457672119140625e-06,
+      "leadPalm": 2.0230486370564904e-06,
+      "stage": "Canal",
+      "t": 69.83973150000092
+    },
+    {
+      "rivalGrip": 0.26880520582199097,
+      "shot": "15-04-hands",
+      "beat": 15,
+      "leadShoulder": 4.5299530029296875e-06,
+      "leadPalm": 3.068475780310109e-05,
+      "stage": "Canal",
+      "t": 70.07561479999713
+    },
+    {
+      "rivalGrip": 0.26880520582199097,
+      "shot": "15-04-hands",
+      "beat": 15,
+      "leadShoulder": 6.9141387939453125e-06,
+      "leadPalm": 3.124011345789768e-05,
+      "stage": "Canal",
+      "t": 70.32764580000075
+    },
+    {
+      "rivalGrip": 0.26880520582199097,
+      "shot": "15-04-hands",
+      "beat": 15,
+      "leadShoulder": 2.2649765014648438e-06,
+      "leadPalm": 2.384185791015625e-06,
+      "stage": "Canal",
+      "t": 70.62651259999693
+    },
+    {
+      "rivalGrip": 0.26880520582199097,
+      "shot": "15-05-side",
+      "beat": 15,
+      "leadShoulder": 3.2186508178710938e-06,
+      "leadPalm": 3.0651393899461254e-05,
+      "stage": "Canal",
+      "t": 70.82776859999721
+    },
+    {
+      "rivalGrip": 0.26880520582199097,
+      "shot": "15-05-side",
+      "beat": 15,
+      "leadShoulder": 4.291534423828125e-06,
+      "leadPalm": 3.43852161677205e-06,
+      "stage": "Canal",
+      "t": 71.09606200000125
+    },
+    {
+      "rivalGrip": 0.26880520582199097,
+      "shot": "15-05-side",
+      "beat": 15,
+      "leadShoulder": 2.6226043701171875e-06,
+      "leadPalm": 2.1324806311895372e-06,
+      "stage": "Canal",
+      "t": 71.33694499999983
+    },
+    {
+      "rivalGrip": 0.26880520582199097,
+      "shot": "15-06-cat",
+      "beat": 15,
+      "leadShoulder": 4.76837158203125e-06,
+      "leadPalm": 4.720447122963378e-06,
+      "stage": "Canal",
+      "t": 71.61547639999917
+    },
+    {
+      "rivalGrip": 0.26880520582199097,
+      "shot": "15-06-cat",
+      "beat": 15,
+      "leadShoulder": 6.67572021484375e-06,
+      "leadPalm": 0.002087748609483242,
+      "stage": "Canal",
+      "t": 71.83531310000107
+    },
+    {
+      "rivalGrip": 0.2688097357749939,
+      "shot": "15-06-cat",
+      "beat": 15,
+      "leadShoulder": 0.015394806861877441,
+      "leadPalm": 1.2004656791687012,
+      "stage": "Canal",
+      "t": 72.10048449999594
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-01-cat",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 72.3126969999983
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-01-cat",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 72.58695889999653
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-01-cat",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 72.8612198000017
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-01-cat",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 73.07225489999546
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-01-cat",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 73.3483968999979
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-01-cat",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 73.55564949999534
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-01-cat",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 73.82377859999978
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-02-lead",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 74.08155719999631
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-02-lead",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 74.34975330000161
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-02-lead",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 74.55812819999555
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-02-lead",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 74.83204389999882
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-02-lead",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 75.1030379999982
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-02-lead",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 75.31916350000101
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-03-rival",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 75.60960229999618
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-03-rival",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 75.85961069999466
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-03-rival",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 76.09007759999513
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-03-rival",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 76.3036289999989
+    },
+    {
+      "rivalGrip": 0.039124488830566406,
+      "shot": "16-04-catwide",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 76.5923449000009
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-05-track",
+      "beat": 16,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Canal",
+      "t": 76.84467899999872
+    },
+    {
+      "rivalGrip": 0.14885158836841583,
+      "shot": "16-05-track",
+      "beat": 16,
+      "leadShoulder": 0.17673444747924805,
+      "leadPalm": 2.111355781555176,
+      "stage": "Canal",
+      "t": 77.05970229999802
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "16-06-sign",
+      "beat": 16,
+      "leadShoulder": 2.384185791015625e-07,
+      "leadPalm": 3.0518509447574615e-05,
+      "stage": "Canal",
+      "t": 77.3201162999947
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-01-establish",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 77.60419969999639
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-01-establish",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 77.8028841999956
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-01-establish",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 78.07574040000036
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-02-front",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 78.35250159999559
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-02-front",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 78.56698249999754
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-02-front",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 78.85889879999449
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-02-front",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 79.07990799999679
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-02-front",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 79.30710339999932
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-02-front",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 79.57925099999993
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-02-front",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 79.83516249999666
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-02-front",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 79.83484510000271
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-03-track",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 80.09572989999724
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-03-track",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 80.36391620000067
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-04-train",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 80.55295170000026
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-04-train",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 80.82279689999704
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-04-train",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 81.09201379999722
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-05-catwide",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 81.34718090000096
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-05-catwide",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 81.5956481000001
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-05-catwide",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 81.85339570000069
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "17-05-catwide",
+      "beat": 17,
+      "leadShoulder": 0,
+      "leadPalm": -1,
+      "stage": "Terminal",
+      "t": 82.05913610000134
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-01-ticket",
+      "beat": 18,
+      "leadShoulder": 0.7345635890960693,
+      "leadPalm": 2.637214422225952,
+      "stage": "Terminal",
+      "t": 82.34775009999866
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-01-ticket",
+      "beat": 18,
+      "leadShoulder": 0.7257562875747681,
+      "leadPalm": 2.4178223609924316,
+      "stage": "Terminal",
+      "t": 82.56279839999915
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-01-ticket",
+      "beat": 18,
+      "leadShoulder": 0.6601029634475708,
+      "leadPalm": 1.5042715072631836,
+      "stage": "Terminal",
+      "t": 82.83423440000188
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-01-ticket",
+      "beat": 18,
+      "leadShoulder": 0.04545247554779053,
+      "leadPalm": 0.4251028299331665,
+      "stage": "Terminal",
+      "t": 83.06063599999906
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-01-ticket",
+      "beat": 18,
+      "leadShoulder": 0,
+      "leadPalm": 9.555351425660774e-07,
+      "stage": "Terminal",
+      "t": 83.33330619999906
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-02-conductor",
+      "beat": 18,
+      "leadShoulder": 3.5762786865234375e-07,
+      "leadPalm": 8.107108442345634e-07,
+      "stage": "Terminal",
+      "t": 83.56838919999863
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-02-conductor",
+      "beat": 18,
+      "leadShoulder": 5.960464477539062e-07,
+      "leadPalm": 1.5736077330075204e-06,
+      "stage": "Terminal",
+      "t": 83.8548495999974
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-03-cat",
+      "beat": 18,
+      "leadShoulder": 1.1920928955078125e-07,
+      "leadPalm": 1.0941957953036763e-06,
+      "stage": "Terminal",
+      "t": 84.08272640000068
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-03-cat",
+      "beat": 18,
+      "leadShoulder": 4.76837158203125e-07,
+      "leadPalm": 5.364418029785156e-07,
+      "stage": "Terminal",
+      "t": 84.31507919999858
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-03-cat",
+      "beat": 18,
+      "leadShoulder": 3.5762786865234375e-07,
+      "leadPalm": 7.152557373046875e-07,
+      "stage": "Terminal",
+      "t": 84.60639389999851
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-03-cat",
+      "beat": 18,
+      "leadShoulder": 3.5762786865234375e-07,
+      "leadPalm": 1.1246181657043053e-06,
+      "stage": "Terminal",
+      "t": 84.84205389999697
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-04-train",
+      "beat": 18,
+      "leadShoulder": 3.5762786865234375e-07,
+      "leadPalm": 5.364418029785156e-07,
+      "stage": "Terminal",
+      "t": 85.07136969999992
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-04-train",
+      "beat": 18,
+      "leadShoulder": 4.76837158203125e-07,
+      "leadPalm": 2.0379211491672322e-06,
+      "stage": "Terminal",
+      "t": 85.31825039999676
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-04-train",
+      "beat": 18,
+      "leadShoulder": 3.5762786865234375e-07,
+      "leadPalm": 9.5367431640625e-07,
+      "stage": "Terminal",
+      "t": 85.57822749999904
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-04-train",
+      "beat": 18,
+      "leadShoulder": 4.76837158203125e-07,
+      "leadPalm": 1.9669532775878906e-06,
+      "stage": "Terminal",
+      "t": 85.83059360000043
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-05-reverse",
+      "beat": 18,
+      "leadShoulder": 0.10389232635498047,
+      "leadPalm": 0.5629538893699646,
+      "stage": "Terminal",
+      "t": 86.07531450000242
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-05-reverse",
+      "beat": 18,
+      "leadShoulder": 0.7362750768661499,
+      "leadPalm": 1.8997275829315186,
+      "stage": "Terminal",
+      "t": 86.35738340000243
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-05-reverse",
+      "beat": 18,
+      "leadShoulder": 0.732951283454895,
+      "leadPalm": 2.5479564666748047,
+      "stage": "Terminal",
+      "t": 86.5908208000008
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "18-05-reverse",
+      "beat": 18,
+      "leadShoulder": 0.7218582630157471,
+      "leadPalm": 2.65187668800354,
+      "stage": "Terminal",
+      "t": 86.82055119999568
+    },
+    {
+      "rivalGrip": 0.10332173109054565,
+      "shot": "19-01-payoff",
+      "beat": 19,
+      "leadShoulder": 2.3484230041503906e-05,
+      "leadPalm": 1.2308034456509631e-05,
+      "stage": "Cabin",
+      "t": 87.05714059999882
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "19-01-payoff",
+      "beat": 19,
+      "leadShoulder": 5.4836273193359375e-06,
+      "leadPalm": 7.344685400312301e-06,
+      "stage": "Cabin",
+      "t": 87.30436880000052
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "19-01-payoff",
+      "beat": 19,
+      "leadShoulder": 1.33514404296875e-05,
+      "leadPalm": 7.23670091247186e-05,
+      "stage": "Cabin",
+      "t": 87.57062049999949
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "19-02-cat",
+      "beat": 19,
+      "leadShoulder": 3.3855438232421875e-05,
+      "leadPalm": 6.368276081047952e-05,
+      "stage": "Cabin",
+      "t": 87.83243700000166
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "19-02-cat",
+      "beat": 19,
+      "leadShoulder": 1.4781951904296875e-05,
+      "leadPalm": 6.294430932030082e-06,
+      "stage": "Cabin",
+      "t": 88.08750089999812
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "19-02-cat",
+      "beat": 19,
+      "leadShoulder": 8.821487426757812e-06,
+      "leadPalm": 2.0938798115821555e-05,
+      "stage": "Cabin",
+      "t": 88.35119230000127
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "19-03-conductor",
+      "beat": 19,
+      "leadShoulder": 2.110004425048828e-05,
+      "leadPalm": 6.124944775365293e-05,
+      "stage": "Cabin",
+      "t": 88.61141059999936
+    },
+    {
+      "rivalGrip": 0,
+      "shot": "19-03-conductor",
+      "beat": 19,
+      "leadShoulder": 1.71661376953125e-05,
+      "leadPalm": 8.456300747639034e-06,
+      "stage": "Cabin",
+      "t": 88.80213359999907
+    },
+    {
+      "rivalGrip": 0.20128217339515686,
+      "shot": "19-03-conductor",
+      "beat": 19,
+      "leadShoulder": 1.1920928955078125e-06,
+      "leadPalm": 7.394820386252832e-06,
+      "stage": "Cabin",
+      "t": 89.1294190000015
+    },
+    {
+      "rivalGrip": 0.4878011643886566,
+      "shot": "19-04-ticket",
+      "beat": 19,
+      "leadShoulder": 4.291534423828125e-06,
+      "leadPalm": 2.2908043320057914e-05,
+      "stage": "Cabin",
+      "t": 89.37133130000147
+    },
+    {
+      "rivalGrip": 0.6805582642555237,
+      "shot": "19-04-ticket",
+      "beat": 19,
+      "leadShoulder": 1.6689300537109375e-05,
+      "leadPalm": 8.067571798164863e-06,
+      "stage": "Cabin",
+      "t": 89.58027819999988
+    },
+    {
+      "rivalGrip": 0.7863638997077942,
+      "shot": "19-04-ticket",
+      "beat": 19,
+      "leadShoulder": 3.719329833984375e-05,
+      "leadPalm": 6.148796092020348e-05,
+      "stage": "Cabin",
+      "t": 89.81155049999943
+    },
+    {
+      "rivalGrip": 0.7904898524284363,
+      "shot": "19-04-ticket",
+      "beat": 19,
+      "leadShoulder": 2.6345252990722656e-05,
+      "leadPalm": 2.8260397812118754e-05,
+      "stage": "Cabin",
+      "t": 90.11097099999897
+    },
+    {
+      "rivalGrip": 0.7905974388122559,
+      "shot": "19-04-ticket",
+      "beat": 19,
+      "leadShoulder": 7.748603820800781e-06,
+      "leadPalm": 2.9490749966498697e-06,
+      "stage": "Cabin",
+      "t": 90.3335763999974
+    },
+    {
+      "rivalGrip": 0.7906454801559448,
+      "shot": "19-05-rival",
+      "beat": 19,
+      "leadShoulder": 4.0531158447265625e-06,
+      "leadPalm": 4.6841819312248845e-06,
+      "stage": "Cabin",
+      "t": 90.58137869999773
+    },
+    {
+      "rivalGrip": 0.7906454801559448,
+      "shot": "19-05-rival",
+      "beat": 19,
+      "leadShoulder": 3.24249267578125e-05,
+      "leadPalm": 6.227519043022767e-05,
+      "stage": "Cabin",
+      "t": 90.83381069999886
+    },
+    {
+      "rivalGrip": 0.7906454801559448,
+      "shot": "19-05-rival",
+      "beat": 19,
+      "leadShoulder": 1.3470649719238281e-05,
+      "leadPalm": 2.5788913262658753e-06,
+      "stage": "Cabin",
+      "t": 91.0608831999969
+    },
+    {
+      "rivalGrip": 0.7906454801559448,
+      "shot": "19-05-rival",
+      "beat": 19,
+      "leadShoulder": 1.3828277587890625e-05,
+      "leadPalm": 1.60379695444135e-05,
+      "stage": "Cabin",
+      "t": 91.34399019999982
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-01-payoff",
+      "beat": 20,
+      "leadShoulder": 0.042922258377075195,
+      "leadPalm": 0.5958938598632812,
+      "stage": "Cabin",
+      "t": 91.57054800000041
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-01-payoff",
+      "beat": 20,
+      "leadShoulder": 0.04184412956237793,
+      "leadPalm": 0.5966667532920837,
+      "stage": "Cabin",
+      "t": 91.8426548999967
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-01-payoff",
+      "beat": 20,
+      "leadShoulder": 0.03876793384552002,
+      "leadPalm": 0.5989090204238892,
+      "stage": "Cabin",
+      "t": 92.05798829999985
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-01-payoff",
+      "beat": 20,
+      "leadShoulder": 0.034194111824035645,
+      "leadPalm": 0.6023505926132202,
+      "stage": "Cabin",
+      "t": 92.33383400000166
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-02-front",
+      "beat": 20,
+      "leadShoulder": 0.031807899475097656,
+      "leadPalm": 0.6041770577430725,
+      "stage": "Cabin",
+      "t": 92.5651332999958
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-02-front",
+      "beat": 20,
+      "leadShoulder": 0.03209376335144043,
+      "leadPalm": 0.6039522290229797,
+      "stage": "Cabin",
+      "t": 92.82994960000069
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-02-front",
+      "beat": 20,
+      "leadShoulder": 0.03479921817779541,
+      "leadPalm": 0.601860761642456,
+      "stage": "Cabin",
+      "t": 93.0595524999997
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-03-lead",
+      "beat": 20,
+      "leadShoulder": 0.03950846195220947,
+      "leadPalm": 0.598342776298523,
+      "stage": "Cabin",
+      "t": 93.34200159999891
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-03-lead",
+      "beat": 20,
+      "leadShoulder": 0.042714595794677734,
+      "leadPalm": 0.5960382223129272,
+      "stage": "Cabin",
+      "t": 93.61829899999866
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-03-lead",
+      "beat": 20,
+      "leadShoulder": 0.042791128158569336,
+      "leadPalm": 0.5959568023681641,
+      "stage": "Cabin",
+      "t": 93.81894650000031
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-03-lead",
+      "beat": 20,
+      "leadShoulder": 0.04018580913543701,
+      "leadPalm": 0.5978583097457886,
+      "stage": "Cabin",
+      "t": 94.06453690000198
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-04-rival",
+      "beat": 20,
+      "leadShoulder": 0.035552263259887695,
+      "leadPalm": 0.6012671589851379,
+      "stage": "Cabin",
+      "t": 94.34126449999603
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-04-rival",
+      "beat": 20,
+      "leadShoulder": 0.0321272611618042,
+      "leadPalm": 0.6039263606071472,
+      "stage": "Cabin",
+      "t": 94.61147310000233
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-05-cat",
+      "beat": 20,
+      "leadShoulder": 1.164833128452301,
+      "leadPalm": 1.0236964225769043,
+      "stage": "Cabin",
+      "t": 94.81376129999698
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-05-cat",
+      "beat": 20,
+      "leadShoulder": 1.1684964299201965,
+      "leadPalm": 1.026956558227539,
+      "stage": "Cabin",
+      "t": 95.10281989999639
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-05-cat",
+      "beat": 20,
+      "leadShoulder": 1.1742839217185974,
+      "leadPalm": 1.0320981740951538,
+      "stage": "Cabin",
+      "t": 95.35264080000051
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-05-cat",
+      "beat": 20,
+      "leadShoulder": 1.178429901599884,
+      "leadPalm": 1.0357890129089355,
+      "stage": "Cabin",
+      "t": 95.55302859999647
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-05-cat",
+      "beat": 20,
+      "leadShoulder": 1.1807371973991394,
+      "leadPalm": 1.0378497838974,
+      "stage": "Cabin",
+      "t": 95.85193059999874
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-05-cat",
+      "beat": 20,
+      "leadShoulder": 1.178943157196045,
+      "leadPalm": 1.0362380743026733,
+      "stage": "Cabin",
+      "t": 96.05189919999684
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-05-cat",
+      "beat": 20,
+      "leadShoulder": 1.1732750535011292,
+      "leadPalm": 1.031178593635559,
+      "stage": "Cabin",
+      "t": 96.32713489999587
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-06-payoff",
+      "beat": 20,
+      "leadShoulder": 1.167367696762085,
+      "leadPalm": 1.0259455442428589,
+      "stage": "Cabin",
+      "t": 96.59275980000238
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-06-payoff",
+      "beat": 20,
+      "leadShoulder": 1.1647876501083374,
+      "leadPalm": 1.0236350297927856,
+      "stage": "Cabin",
+      "t": 96.85380689999583
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-06-payoff",
+      "beat": 20,
+      "leadShoulder": 1.1661676168441772,
+      "leadPalm": 1.0248677730560303,
+      "stage": "Cabin",
+      "t": 97.06211889999831
+    },
+    {
+      "rivalGrip": -1,
+      "shot": "20-06-payoff",
+      "beat": 20,
+      "leadShoulder": 1.170842170715332,
+      "leadPalm": 1.029009461402893,
+      "stage": "Cabin",
+      "t": 97.30279500000033
+    }
+  ]
+}
