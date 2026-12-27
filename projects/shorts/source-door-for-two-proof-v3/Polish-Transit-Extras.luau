@@ -1,0 +1,1 @@
+local e=workspace.GravityUmbrella.TransitProof;local m=e.Commuters:FindFirstChild("Passenger2");if m then for _,p in m:GetDescendants()do if p:IsA("BasePart")then p.Anchored=p.Name=="HumanoidRootPart";p.CanCollide=false end end end;return true

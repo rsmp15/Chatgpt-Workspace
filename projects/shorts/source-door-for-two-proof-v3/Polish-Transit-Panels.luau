@@ -1,0 +1,2 @@
+local e=workspace.GravityUmbrella.TransitProof;local C=Color3.fromRGB;for _,m in {e.LeftPad,e.RightPad}do local q=m.Choice2:Clone();q.Name="DestinationHeader";q.Size=Vector3.new(.88,.39,.055);q.Position=Vector3.new(m:GetPivot().Position.X,4.11,1.73);q.Color=C(31,62,80);q.Parent=m;local t=q.Display.Text;t.Text="PLATFORM 02";q.Display.CanvasSize=Vector2.new(370,110);t.TextSize=40;t.TextScaled=false end
+local g=e.TerminalArchitecture.GateRim:FindFirstChildOfClass("PointLight");g.Brightness=1.0;return "destination headers and softer rival rim"

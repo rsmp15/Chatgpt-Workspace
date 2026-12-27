@@ -1,0 +1,13 @@
+# Roblox-style Shorts production playbook (Ritesh)
+1. Script a simple game-world rule, show its consequence within two seconds, escalate the problem 2–3 times, resolve by a clever action and end on a callback/twist. Keep it original, harmless and visually clear. Do not promise views or retention.
+2. A single locked cast/prop manifest per video: exact lead and supporting character identities, rigs, colors, dimensions; every bird, vehicle, prop and environment identity stays consistent. Never substitute, swap or mix models during a shot. Confirm any intentional replacement separately.
+3. Use a natural offline Kokoro voice (approved Adam or another approved speaker), time each line and word/phrase before animating; dialogue is short, voice leads, sound effects follow the beat.
+4. Native Roblox Studio MCP is the preferred animation/rendering workflow when requested; keep local assets on D:, use real free/authorized Creator Store models, and remove third-party executable scripts/sounds before testing. No paid generation or publishing without approval. Keep the existing Three.js pipeline available.
+5. Camera: mix readable wide context, medium action, detail inserts, genuine close-up reactions and decisive cuts. Avoid excessive rotations, blocked eyes, camera clipping, dead frames or random changes. Add meaningful actions, interaction animations, expressive facial acting/lip-sync, soft lighting/depth and restrained cinematic grading.
+6. Render a native portrait preview, inspect first 3 seconds and all cuts, verify motion and audio synchronization, improve any faults, then final export. Respect laptop limits (Ryzen 7 /16 GB/integrated Radeon): aim native 720x1280 at >=24 FPS; raise complexity/resolution only after measured performance.
+7. Finish original story MP4 + editable project + script/timeline + source credits. Review publication rights, honest audience setting and no logo/official endorsement.
+## Reference skills (apply useful principles together; do not run unreviewed setup or download protected music)
+- https://github.com/kuorwel/Roblox-shorts-kit — offline Kokoro, voice timing, shot craft, render/QA.
+- https://github.com/paulocoutinhox/skills/tree/main/skills/roblox-shorts — result-first hook, three escalations, two turns, loop, expressive captions and clean sound.
+- https://github.com/hackrloylord/roblox-shorts-skill-updated-v1.1/blob/main/SKILL.md — consistent cast and world, lip-sync, scene planning, self-visualization.
+- https://github.com/playlikemen/roblox-reels-skill/tree/main/skills/roblox-in-this-town — Studio MCP, voice-driven events, readable framing, place continuity, QA.

@@ -1,0 +1,230 @@
+{
+  "source": "local cached Whisper-base word timing from selected Eric audio; STAGE corrected to authored STAYED, A SIGN kept fused; per-line timestamp trimmed to synthesis boundary",
+  "units": [
+    {
+      "text": "I",
+      "start": 0.12,
+      "end": 0.22
+    },
+    {
+      "text": "PUSHED",
+      "start": 0.22,
+      "end": 0.46
+    },
+    {
+      "text": "HE",
+      "start": 0.46,
+      "end": 0.62
+    },
+    {
+      "text": "PULLED",
+      "start": 0.62,
+      "end": 0.82
+    },
+    {
+      "text": "THE",
+      "start": 0.82,
+      "end": 1.02
+    },
+    {
+      "text": "STATION",
+      "start": 1.02,
+      "end": 1.3
+    },
+    {
+      "text": "DOOR",
+      "start": 1.3,
+      "end": 1.5
+    },
+    {
+      "text": "STAYED",
+      "start": 1.5,
+      "end": 1.78
+    },
+    {
+      "text": "SHUT",
+      "start": 1.78,
+      "end": 2.3014
+    },
+    {
+      "text": "THEN",
+      "start": 2.64,
+      "end": 2.72
+    },
+    {
+      "text": "A SIGN",
+      "start": 2.72,
+      "end": 2.96
+    },
+    {
+      "text": "FLASHED",
+      "start": 2.96,
+      "end": 3.54
+    },
+    {
+      "text": "AGREE",
+      "start": 3.54,
+      "end": 3.68
+    },
+    {
+      "text": "ON",
+      "start": 3.68,
+      "end": 3.84
+    },
+    {
+      "text": "A",
+      "start": 3.84,
+      "end": 3.9
+    },
+    {
+      "text": "DESTINATION",
+      "start": 3.9,
+      "end": 4.7536
+    },
+    {
+      "text": "WE",
+      "start": 5.15,
+      "end": 5.22
+    },
+    {
+      "text": "BOTH",
+      "start": 5.22,
+      "end": 5.4
+    },
+    {
+      "text": "POINTED",
+      "start": 5.4,
+      "end": 5.74
+    },
+    {
+      "text": "AT",
+      "start": 5.74,
+      "end": 5.88
+    },
+    {
+      "text": "PLATFORM",
+      "start": 5.88,
+      "end": 6.14
+    },
+    {
+      "text": "TWO",
+      "start": 6.14,
+      "end": 6.56
+    },
+    {
+      "text": "THE",
+      "start": 6.56,
+      "end": 6.64
+    },
+    {
+      "text": "PANEL",
+      "start": 6.64,
+      "end": 6.84
+    },
+    {
+      "text": "TURNED",
+      "start": 6.84,
+      "end": 7.06
+    },
+    {
+      "text": "GREEN",
+      "start": 7.06,
+      "end": 7.5796
+    },
+    {
+      "text": "THE",
+      "start": 9.02,
+      "end": 9.1
+    },
+    {
+      "text": "DOORS",
+      "start": 9.1,
+      "end": 9.28
+    },
+    {
+      "text": "OPENED",
+      "start": 9.28,
+      "end": 9.64
+    },
+    {
+      "text": "FINALLY",
+      "start": 9.64,
+      "end": 10.1
+    },
+    {
+      "text": "WE",
+      "start": 10.1,
+      "end": 10.3
+    },
+    {
+      "text": "COULD",
+      "start": 10.3,
+      "end": 10.4
+    },
+    {
+      "text": "CATCH",
+      "start": 10.4,
+      "end": 10.58
+    },
+    {
+      "text": "OUR",
+      "start": 10.58,
+      "end": 10.76
+    },
+    {
+      "text": "TRAIN",
+      "start": 10.76,
+      "end": 11.2014
+    }
+  ],
+  "groups": [
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      12,
+      16
+    ],
+    [
+      16,
+      19
+    ],
+    [
+      19,
+      22
+    ],
+    [
+      22,
+      26
+    ],
+    [
+      26,
+      29
+    ],
+    [
+      29,
+      32
+    ],
+    [
+      32,
+      35
+    ]
+  ]
+}

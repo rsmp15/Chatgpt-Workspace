@@ -1,0 +1,69 @@
+{
+  "am_adam_v2": {
+    "voicedFrames": 555,
+    "medianF0": 118.2,
+    "p10": 97.2,
+    "p90": 142.9,
+    "stdHz": 22.1,
+    "source": "V2 actual Adam",
+    "speed": 1.09,
+    "estimatedWordsPerMinute": 190
+  },
+  "am_puck": {
+    "voicedFrames": 525,
+    "medianF0": 113.7,
+    "p10": 93.5,
+    "p90": 150.0,
+    "stdHz": 26.0,
+    "speed": 1.18,
+    "speechSeconds": 10.47,
+    "spanSeconds": 11.25,
+    "estimatedWordsPerMinute": 206.3
+  },
+  "am_michael": {
+    "voicedFrames": 530,
+    "medianF0": 114.8,
+    "p10": 90.5,
+    "p90": 147.2,
+    "stdHz": 29.1,
+    "speed": 1.22,
+    "speechSeconds": 11.69,
+    "spanSeconds": 12.47,
+    "estimatedWordsPerMinute": 184.8
+  },
+  "am_fenrir": {
+    "voicedFrames": 535,
+    "medianF0": 132.6,
+    "p10": 99.6,
+    "p90": 193.5,
+    "stdHz": 37.4,
+    "speed": 1.18,
+    "speechSeconds": 10.07,
+    "spanSeconds": 10.85,
+    "estimatedWordsPerMinute": 214.5
+  },
+  "am_eric": {
+    "voicedFrames": 678,
+    "medianF0": 158.9,
+    "p10": 124.2,
+    "p90": 203.4,
+    "stdHz": 33.0,
+    "speed": 1.2,
+    "speechSeconds": 9.77,
+    "spanSeconds": 10.55,
+    "estimatedWordsPerMinute": 221.1
+  },
+  "am_eric_v3_selected": {
+    "voicedFrames": 643,
+    "medianF0": 171.4,
+    "p10": 134.2,
+    "p90": 218.2,
+    "stdHz": 35.7,
+    "speechSeconds": 8.906,
+    "estimatedWordsPerMinute": 242.5,
+    "pitchScale": 1.08,
+    "tempoScale": 1.08,
+    "selected": "am_eric",
+    "formants": "preserved"
+  }
+}

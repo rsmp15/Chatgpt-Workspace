@@ -1,0 +1,77 @@
+[
+  {
+    "time": 0.27,
+    "stageTime": 0.38,
+    "name": "lead push contact"
+  },
+  {
+    "time": 0.68,
+    "stageTime": 0.97,
+    "name": "rival grip strain"
+  },
+  {
+    "time": 1.3,
+    "stageTime": 1.44,
+    "name": "locked door rattle"
+  },
+  {
+    "time": 2.06,
+    "stageTime": 2.42,
+    "name": "rival grip release"
+  },
+  {
+    "time": 2.2,
+    "stageTime": 2.54,
+    "name": "red lock deny"
+  },
+  {
+    "time": 3.0,
+    "stageTime": 3.54,
+    "name": "rule sign flash"
+  },
+  {
+    "time": 6.03,
+    "stageTime": 7.04,
+    "name": "left destination touch"
+  },
+  {
+    "time": 6.23,
+    "stageTime": 7.28,
+    "name": "right destination touch"
+  },
+  {
+    "time": 7.04,
+    "stageTime": 8.56,
+    "name": "both confirmed green"
+  },
+  {
+    "time": 9.04,
+    "stageTime": 9.35,
+    "name": "door slide begins"
+  },
+  {
+    "time": 9.8,
+    "stageTime": 10.4,
+    "name": "door motor settles"
+  },
+  {
+    "time": 10.198,
+    "stageTime": 10.94,
+    "name": "first crossing step"
+  },
+  {
+    "time": 10.597,
+    "stageTime": 11.4,
+    "name": "second crossing step"
+  },
+  {
+    "time": 10.996,
+    "stageTime": 11.86,
+    "name": "third crossing step"
+  },
+  {
+    "time": 11.395,
+    "stageTime": 12.32,
+    "name": "fourth crossing step"
+  }
+]

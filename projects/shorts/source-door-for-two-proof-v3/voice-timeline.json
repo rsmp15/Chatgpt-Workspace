@@ -1,0 +1,44 @@
+{
+  "voice": "am_eric",
+  "duration": 13.2,
+  "words": 36,
+  "voiceMetrics": {
+    "voicedFrames": 643,
+    "medianF0": 171.4,
+    "p10": 134.2,
+    "p90": 218.2,
+    "stdHz": 35.7,
+    "speechSeconds": 8.906,
+    "estimatedWordsPerMinute": 242.5,
+    "pitchScale": 1.08,
+    "tempoScale": 1.08,
+    "selected": "am_eric",
+    "formants": "preserved"
+  },
+  "lines": [
+    {
+      "key": "jam",
+      "text": "I pushed. He pulled. The station door stayed shut!",
+      "start": 0.12,
+      "end": 2.3014
+    },
+    {
+      "key": "rule",
+      "text": "Then a sign flashed: agree on a destination.",
+      "start": 2.64,
+      "end": 4.7536
+    },
+    {
+      "key": "choice",
+      "text": "We both pointed at platform two. The panel turned green!",
+      "start": 5.15,
+      "end": 7.5796
+    },
+    {
+      "key": "payoff",
+      "text": "The doors opened. Finally, we could catch our train!",
+      "start": 9.02,
+      "end": 11.2014
+    }
+  ]
+}

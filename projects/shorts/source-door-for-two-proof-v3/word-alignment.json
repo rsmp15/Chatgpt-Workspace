@@ -1,0 +1,250 @@
+{
+  "text": " I pushed he pulled the station door stage shut, then assigned flashed, agree on a destination. We both pointed at Platform 2, the panel turned green. The doors opened, finally we could catch our train.",
+  "chunks": [
+    {
+      "text": " I",
+      "timestamp": [
+        0.0,
+        0.22
+      ]
+    },
+    {
+      "text": " pushed",
+      "timestamp": [
+        0.22,
+        0.46
+      ]
+    },
+    {
+      "text": " he",
+      "timestamp": [
+        0.46,
+        0.62
+      ]
+    },
+    {
+      "text": " pulled",
+      "timestamp": [
+        0.62,
+        0.82
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        0.82,
+        1.02
+      ]
+    },
+    {
+      "text": " station",
+      "timestamp": [
+        1.02,
+        1.3
+      ]
+    },
+    {
+      "text": " door",
+      "timestamp": [
+        1.3,
+        1.5
+      ]
+    },
+    {
+      "text": " stage",
+      "timestamp": [
+        1.5,
+        1.78
+      ]
+    },
+    {
+      "text": " shut,",
+      "timestamp": [
+        1.78,
+        2.44
+      ]
+    },
+    {
+      "text": " then",
+      "timestamp": [
+        2.44,
+        2.72
+      ]
+    },
+    {
+      "text": " assigned",
+      "timestamp": [
+        2.72,
+        2.96
+      ]
+    },
+    {
+      "text": " flashed,",
+      "timestamp": [
+        2.96,
+        3.54
+      ]
+    },
+    {
+      "text": " agree",
+      "timestamp": [
+        3.54,
+        3.68
+      ]
+    },
+    {
+      "text": " on",
+      "timestamp": [
+        3.68,
+        3.84
+      ]
+    },
+    {
+      "text": " a",
+      "timestamp": [
+        3.84,
+        3.9
+      ]
+    },
+    {
+      "text": " destination.",
+      "timestamp": [
+        3.9,
+        4.84
+      ]
+    },
+    {
+      "text": " We",
+      "timestamp": [
+        5.14,
+        5.22
+      ]
+    },
+    {
+      "text": " both",
+      "timestamp": [
+        5.22,
+        5.4
+      ]
+    },
+    {
+      "text": " pointed",
+      "timestamp": [
+        5.4,
+        5.74
+      ]
+    },
+    {
+      "text": " at",
+      "timestamp": [
+        5.74,
+        5.88
+      ]
+    },
+    {
+      "text": " Platform",
+      "timestamp": [
+        5.88,
+        6.14
+      ]
+    },
+    {
+      "text": " 2,",
+      "timestamp": [
+        6.14,
+        6.56
+      ]
+    },
+    {
+      "text": " the",
+      "timestamp": [
+        6.56,
+        6.64
+      ]
+    },
+    {
+      "text": " panel",
+      "timestamp": [
+        6.64,
+        6.84
+      ]
+    },
+    {
+      "text": " turned",
+      "timestamp": [
+        6.84,
+        7.06
+      ]
+    },
+    {
+      "text": " green.",
+      "timestamp": [
+        7.06,
+        7.9
+      ]
+    },
+    {
+      "text": " The",
+      "timestamp": [
+        8.94,
+        9.1
+      ]
+    },
+    {
+      "text": " doors",
+      "timestamp": [
+        9.1,
+        9.28
+      ]
+    },
+    {
+      "text": " opened,",
+      "timestamp": [
+        9.28,
+        9.64
+      ]
+    },
+    {
+      "text": " finally",
+      "timestamp": [
+        9.64,
+        10.1
+      ]
+    },
+    {
+      "text": " we",
+      "timestamp": [
+        10.1,
+        10.3
+      ]
+    },
+    {
+      "text": " could",
+      "timestamp": [
+        10.3,
+        10.4
+      ]
+    },
+    {
+      "text": " catch",
+      "timestamp": [
+        10.4,
+        10.58
+      ]
+    },
+    {
+      "text": " our",
+      "timestamp": [
+        10.58,
+        10.76
+      ]
+    },
+    {
+      "text": " train.",
+      "timestamp": [
+        10.76,
+        11.8
+      ]
+    }
+  ]
+}

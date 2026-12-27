@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Main,Arial,50,&H00F8F6F3,&H00F8F6F3,&H000D1521,&H65000000,-1,0,0,0,100,100,1,0,1,3.8,1.1,2,75,75,180,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+
+Dialogue: 0,0:00:00.12,0:00:00.22,Main,,0,0,0,,{\c&HCEF1FF&}I{\c&HF3F6F8&} PUSHED
+Dialogue: 0,0:00:00.22,0:00:00.46,Main,,0,0,0,,I {\c&HCEF1FF&}PUSHED{\c&HF3F6F8&}
+Dialogue: 0,0:00:00.46,0:00:00.62,Main,,0,0,0,,{\c&HCEF1FF&}HE{\c&HF3F6F8&} PULLED
+Dialogue: 0,0:00:00.62,0:00:00.82,Main,,0,0,0,,HE {\c&HCEF1FF&}PULLED{\c&HF3F6F8&}
+Dialogue: 0,0:00:00.82,0:00:01.02,Main,,0,0,0,,{\c&HCEF1FF&}THE{\c&HF3F6F8&} STATION DOOR
+Dialogue: 0,0:00:01.02,0:00:01.30,Main,,0,0,0,,THE {\c&HCEF1FF&}STATION{\c&HF3F6F8&} DOOR
+Dialogue: 0,0:00:01.30,0:00:01.50,Main,,0,0,0,,THE STATION {\c&HCEF1FF&}DOOR{\c&HF3F6F8&}
+Dialogue: 0,0:00:01.50,0:00:01.78,Main,,0,0,0,,{\c&HCEF1FF&}STAYED{\c&HF3F6F8&} SHUT
+Dialogue: 0,0:00:01.78,0:00:02.30,Main,,0,0,0,,STAYED {\c&HCEF1FF&}SHUT{\c&HF3F6F8&}
+Dialogue: 0,0:00:02.64,0:00:02.72,Main,,0,0,0,,{\c&HCEF1FF&}THEN{\c&HF3F6F8&} A SIGN FLASHED
+Dialogue: 0,0:00:02.72,0:00:02.96,Main,,0,0,0,,THEN {\c&HCEF1FF&}A SIGN{\c&HF3F6F8&} FLASHED
+Dialogue: 0,0:00:02.96,0:00:03.54,Main,,0,0,0,,THEN A SIGN {\c&HCEF1FF&}FLASHED{\c&HF3F6F8&}
+Dialogue: 0,0:00:03.54,0:00:03.68,Main,,0,0,0,,{\c&HCEF1FF&}AGREE{\c&HF3F6F8&} ON A DESTINATION
+Dialogue: 0,0:00:03.68,0:00:03.84,Main,,0,0,0,,AGREE {\c&HCEF1FF&}ON{\c&HF3F6F8&} A DESTINATION
+Dialogue: 0,0:00:03.84,0:00:03.90,Main,,0,0,0,,AGREE ON {\c&HCEF1FF&}A{\c&HF3F6F8&} DESTINATION
+Dialogue: 0,0:00:03.90,0:00:04.75,Main,,0,0,0,,AGREE ON A {\c&HCEF1FF&}DESTINATION{\c&HF3F6F8&}
+Dialogue: 0,0:00:05.15,0:00:05.22,Main,,0,0,0,,{\c&HCEF1FF&}WE{\c&HF3F6F8&} BOTH POINTED
+Dialogue: 0,0:00:05.22,0:00:05.40,Main,,0,0,0,,WE {\c&HCEF1FF&}BOTH{\c&HF3F6F8&} POINTED
+Dialogue: 0,0:00:05.40,0:00:05.74,Main,,0,0,0,,WE BOTH {\c&HCEF1FF&}POINTED{\c&HF3F6F8&}
+Dialogue: 0,0:00:05.74,0:00:05.88,Main,,0,0,0,,{\c&HCEF1FF&}AT{\c&HF3F6F8&} PLATFORM TWO
+Dialogue: 0,0:00:05.88,0:00:06.14,Main,,0,0,0,,AT {\c&HCEF1FF&}PLATFORM{\c&HF3F6F8&} TWO
+Dialogue: 0,0:00:06.14,0:00:06.56,Main,,0,0,0,,AT PLATFORM {\c&HCEF1FF&}TWO{\c&HF3F6F8&}
+Dialogue: 0,0:00:06.56,0:00:06.64,Main,,0,0,0,,{\c&HCEF1FF&}THE{\c&HF3F6F8&} PANEL TURNED GREEN
+Dialogue: 0,0:00:06.64,0:00:06.84,Main,,0,0,0,,THE {\c&HCEF1FF&}PANEL{\c&HF3F6F8&} TURNED GREEN
+Dialogue: 0,0:00:06.84,0:00:07.06,Main,,0,0,0,,THE PANEL {\c&HCEF1FF&}TURNED{\c&HF3F6F8&} GREEN
+Dialogue: 0,0:00:07.06,0:00:07.58,Main,,0,0,0,,THE PANEL TURNED {\c&HCEF1FF&}GREEN{\c&HF3F6F8&}
+Dialogue: 0,0:00:09.02,0:00:09.10,Main,,0,0,0,,{\c&HCEF1FF&}THE{\c&HF3F6F8&} DOORS OPENED
+Dialogue: 0,0:00:09.10,0:00:09.28,Main,,0,0,0,,THE {\c&HCEF1FF&}DOORS{\c&HF3F6F8&} OPENED
+Dialogue: 0,0:00:09.28,0:00:09.64,Main,,0,0,0,,THE DOORS {\c&HCEF1FF&}OPENED{\c&HF3F6F8&}
+Dialogue: 0,0:00:09.64,0:00:10.10,Main,,0,0,0,,{\c&HCEF1FF&}FINALLY{\c&HF3F6F8&} WE COULD
+Dialogue: 0,0:00:10.10,0:00:10.30,Main,,0,0,0,,FINALLY {\c&HCEF1FF&}WE{\c&HF3F6F8&} COULD
+Dialogue: 0,0:00:10.30,0:00:10.40,Main,,0,0,0,,FINALLY WE {\c&HCEF1FF&}COULD{\c&HF3F6F8&}
+Dialogue: 0,0:00:10.40,0:00:10.58,Main,,0,0,0,,{\c&HCEF1FF&}CATCH{\c&HF3F6F8&} OUR TRAIN
+Dialogue: 0,0:00:10.58,0:00:10.76,Main,,0,0,0,,CATCH {\c&HCEF1FF&}OUR{\c&HF3F6F8&} TRAIN
+Dialogue: 0,0:00:10.76,0:00:11.20,Main,,0,0,0,,CATCH OUR {\c&HCEF1FF&}TRAIN{\c&HF3F6F8&}
