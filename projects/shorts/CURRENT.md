@@ -2,6 +2,10 @@
 
 Owner wants continuous, iterative original stories and finished videos without routine clarification. Reuse proven production process; do not publish or spend money without explicit authorization. Keep two Roblox Studio windows maximum, only one active render, laptop Ryzen 7 7730U / 16GB / integrated Radeon; 720x1280 at 30fps has been verified native, not horizontal crop. All actual projects and outputs on D:\03_STARTUP\Make Money\tools\roblox-kits\studio-workspace. Roblox Studio installed at normal C: app location; preserve local Studio sessions, save old work before closing.
 
+## Latest direction — 27 Dec 08:46 IST
+
+The owner watched the previous native clips and found major creative gaps. Agreed to a single 12–15-second Door for Two quality pilot before further full episodes. Read [CREATIVE-QUALITY-RESET.md](CREATIVE-QUALITY-RESET.md) first. No completed pilot as of this update.
+
 ## Current production
 V5 Gravity Umbrella Native Faces is complete (32s, 960 frames at 30fps; full decode, zero capture health warnings or black intervals; -14.8 LUFS / -1.4 dBTP). Folder projects\Gravity-Umbrella-Native-Faces-V5, master Gravity-Umbrella-Native-Faces-V5-Master.mp4, editable ZIP with source place/captures/voice and QA locally (52MB), separate Kokoro-Adam-32s.wav. Preview was delivered. See source-v5/ READ-ME-FIRST.md, ASSETS.md, checks and source. Source place, raw captures, media, asset meshes, and reference image aren't copied to GitHub; use authorized local original or fetch Creator Store assets where rights allow. New longer episode is IN PROGRESS as of 01:44 IST, not verified finished. Owner approved no routine clarification and wants clothing enhanced against latest supplied image. Inspect local/user-provided reference where available.
 
