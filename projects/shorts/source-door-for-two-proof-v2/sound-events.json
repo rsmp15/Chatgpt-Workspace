@@ -1,0 +1,62 @@
+[
+  {
+    "time": 0.38,
+    "name": "lead push contact"
+  },
+  {
+    "time": 0.97,
+    "name": "rival grip strain"
+  },
+  {
+    "time": 1.44,
+    "name": "locked door rattle"
+  },
+  {
+    "time": 2.42,
+    "name": "rival grip release"
+  },
+  {
+    "time": 2.54,
+    "name": "red lock deny"
+  },
+  {
+    "time": 3.54,
+    "name": "rule sign flash"
+  },
+  {
+    "time": 7.04,
+    "name": "left destination touch"
+  },
+  {
+    "time": 7.28,
+    "name": "right destination touch"
+  },
+  {
+    "time": 8.53,
+    "name": "both confirmed green"
+  },
+  {
+    "time": 9.35,
+    "name": "door slide begins"
+  },
+  {
+    "time": 10.4,
+    "name": "door motor settles"
+  },
+  {
+    "time": 10.94,
+    "name": "first crossing step"
+  },
+  {
+    "time": 11.4,
+    "name": "second crossing step"
+  },
+  {
+    "time": 11.86,
+    "name": "third crossing step"
+  },
+  {
+    "time": 12.32,
+    "name": "fourth crossing step"
+  }
+]

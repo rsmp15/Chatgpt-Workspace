@@ -4,7 +4,7 @@ Owner wants continuous, iterative original stories and finished videos without r
 
 ## Latest direction — 27 Dec 08:46 IST
 
-The owner watched the previous native clips and found major creative gaps. Agreed to a single 12–15-second Door for Two quality pilot before further full episodes. Read [CREATIVE-QUALITY-RESET.md](CREATIVE-QUALITY-RESET.md) first. No completed pilot as of this update.
+The owner watched the previous native clips and found major creative gaps. Agreed to a single 12–15-second Door for Two quality pilot before further full episodes. Read [CREATIVE-QUALITY-RESET.md](CREATIVE-QUALITY-RESET.md) first. V2 14.4-second pilot is technically verified and ready for owner assessment. See [Door for Two V2](source-door-for-two-proof-v2/QA-REPORT.md). No full episode yet.
 
 ## Current production
 V5 Gravity Umbrella Native Faces is complete (32s, 960 frames at 30fps; full decode, zero capture health warnings or black intervals; -14.8 LUFS / -1.4 dBTP). Folder projects\Gravity-Umbrella-Native-Faces-V5, master Gravity-Umbrella-Native-Faces-V5-Master.mp4, editable ZIP with source place/captures/voice and QA locally (52MB), separate Kokoro-Adam-32s.wav. Preview was delivered. See source-v5/ READ-ME-FIRST.md, ASSETS.md, checks and source. Source place, raw captures, media, asset meshes, and reference image aren't copied to GitHub; use authorized local original or fetch Creator Store assets where rights allow. New longer episode is IN PROGRESS as of 01:44 IST, not verified finished. Owner approved no routine clarification and wants clothing enhanced against latest supplied image. Inspect local/user-provided reference where available.
@@ -29,3 +29,8 @@ Local folder D:\03_STARTUP\Make Money\tools\roblox-kits\studio-workspace\project
 
 ## Account-independent prior episode backup
 The older five full master videos and corresponding source archives (both Bubbles bundles included) now have verified local copies. See [local archive](../../LOCAL-ARCHIVE.md) and the SHA-256 manifest. The new native projects remain in the original D: Studio workspace. New-account continuation must re-establish authorized PC, GitHub and approved model access; old automation/session is not portable.
+
+## Door for Two — 14.4-second quality pilot V2
+- Same authorized source lead, original static face/hair/body and navy courier clothes; dynamic supporting actor. One scene only. V1 preserved locally: `projects/Kite-Door-For-Two-Proof`; revised V2 `projects/Kite-Door-For-Two-Proof-V2`. V2 master 5,877,455 bytes, source ZIP 21,878,823 bytes and clean voice 691,244 bytes. Native media/model files kept local, not on GitHub.
+- V2 review improved opening from backs to readable face/gate interaction, front two-choice shot, and clear raised 02 READY to 02 MATCHED green panels. 12 angle setups, real Whisper word times; 432 decoded frames, 720x1280@30, 14.400 s. Native average 30.95 FPS, zero capture drops and warnings. One visually obstructed native frame substituted with next clean adjacent same-shot frame, recorded honestly. 416 exact clock matches; max one-frame offset. -14.8 LUFS/-1.1 dBTP. Actual continuous contact proof retained from V1. Geometry/timing/ordered visual QA checked, audio listening remains unverified.
+- Lead facial texture permission denied; no bypass or detached overlay. Fixed original grin remains a creative constraint. User feedback on the isolated pilot determines whether to continue a full episode or address that limitation first. Previous masters retained, no publishing or spending.

@@ -1,0 +1,31 @@
+{
+  "voice": "am_adam",
+  "duration": 14.4,
+  "words": 36,
+  "lines": [
+    {
+      "key": "jam",
+      "text": "I pushed. He pulled. The station door stayed shut.",
+      "start": 0.18,
+      "end": 2.9107
+    },
+    {
+      "key": "rule",
+      "text": "Then a sign flashed: agree on a destination.",
+      "start": 3.1507,
+      "end": 5.6893
+    },
+    {
+      "key": "choice",
+      "text": "We both pointed at platform two. The panel turned green.",
+      "start": 5.9093,
+      "end": 9.1307
+    },
+    {
+      "key": "payoff",
+      "text": "The doors opened. Finally, we could catch our train.",
+      "start": 9.3107,
+      "end": 12.148
+    }
+  ]
+}

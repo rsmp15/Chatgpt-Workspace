@@ -1,0 +1,234 @@
+{
+  "source": "local cached Whisper-base word timestamps; script spelling corrected; A SIGN is one fused ASR unit; final silence clipped using measured synthesis end",
+  "units": [
+    {
+      "text": "I",
+      "start": 0.18,
+      "end": 0.3
+    },
+    {
+      "text": "PUSHED",
+      "start": 0.3,
+      "end": 0.68
+    },
+    {
+      "text": "HE",
+      "start": 0.68,
+      "end": 0.76
+    },
+    {
+      "text": "PULLED",
+      "start": 0.76,
+      "end": 1.38
+    },
+    {
+      "text": "THE",
+      "start": 1.38,
+      "end": 1.5
+    },
+    {
+      "text": "STATION",
+      "start": 1.5,
+      "end": 1.82
+    },
+    {
+      "text": "DOOR",
+      "start": 1.82,
+      "end": 2.08
+    },
+    {
+      "text": "STAYED",
+      "start": 2.08,
+      "end": 2.38
+    },
+    {
+      "text": "SHUT",
+      "start": 2.38,
+      "end": 3.06
+    },
+    {
+      "text": "THEN",
+      "start": 3.06,
+      "end": 3.24
+    },
+    {
+      "text": "A SIGN",
+      "start": 3.24,
+      "end": 3.54
+    },
+    {
+      "text": "FLASHED",
+      "start": 3.54,
+      "end": 4.38
+    },
+    {
+      "text": "AGREE",
+      "start": 4.5,
+      "end": 4.6
+    },
+    {
+      "text": "ON",
+      "start": 4.6,
+      "end": 4.8
+    },
+    {
+      "text": "A",
+      "start": 4.8,
+      "end": 4.88
+    },
+    {
+      "text": "DESTINATION",
+      "start": 4.88,
+      "end": 5.82
+    },
+    {
+      "text": "WE",
+      "start": 5.82,
+      "end": 5.98
+    },
+    {
+      "text": "BOTH",
+      "start": 5.98,
+      "end": 6.18
+    },
+    {
+      "text": "POINTED",
+      "start": 6.18,
+      "end": 6.56
+    },
+    {
+      "text": "AT",
+      "start": 6.56,
+      "end": 6.7
+    },
+    {
+      "text": "PLATFORM",
+      "start": 6.7,
+      "end": 7.04
+    },
+    {
+      "text": "TWO",
+      "start": 7.04,
+      "end": 7.78
+    },
+    {
+      "text": "THE",
+      "start": 7.78,
+      "end": 7.88
+    },
+    {
+      "text": "PANEL",
+      "start": 7.88,
+      "end": 8.12
+    },
+    {
+      "text": "TURNED",
+      "start": 8.12,
+      "end": 8.5
+    },
+    {
+      "text": "GREEN",
+      "start": 8.5,
+      "end": 9.3
+    },
+    {
+      "text": "THE",
+      "start": 9.38,
+      "end": 9.4
+    },
+    {
+      "text": "DOORS",
+      "start": 9.4,
+      "end": 9.62
+    },
+    {
+      "text": "OPENED",
+      "start": 9.62,
+      "end": 10.42
+    },
+    {
+      "text": "FINALLY",
+      "start": 10.42,
+      "end": 10.82
+    },
+    {
+      "text": "WE",
+      "start": 10.82,
+      "end": 11.06
+    },
+    {
+      "text": "COULD",
+      "start": 11.06,
+      "end": 11.16
+    },
+    {
+      "text": "CATCH",
+      "start": 11.16,
+      "end": 11.4
+    },
+    {
+      "text": "OUR",
+      "start": 11.4,
+      "end": 11.6
+    },
+    {
+      "text": "TRAIN",
+      "start": 11.6,
+      "end": 12.148
+    }
+  ],
+  "groups": [
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      12,
+      14
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      16,
+      19
+    ],
+    [
+      19,
+      22
+    ],
+    [
+      22,
+      26
+    ],
+    [
+      26,
+      29
+    ],
+    [
+      29,
+      32
+    ],
+    [
+      32,
+      35
+    ]
+  ]
+}
