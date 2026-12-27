@@ -1,0 +1,74 @@
+diff --git a/src/components/dashboard/productAdBrief.tsx b/src/components/dashboard/productAdBrief.tsx
+index cd79706cd4feab927f1c36706eac87edb9337b55..03a9f34bcfd32957db07634ce099899660b15dac 100644
+--- a/src/components/dashboard/productAdBrief.tsx
++++ b/src/components/dashboard/productAdBrief.tsx
+@@ -31,6 +31,13 @@ export function productAdScope(userId?: string | null, sessionId?: string | null
+   return 'selene:product-ad:1:' + JSON.stringify([userId, sessionId, workspace, role])
+ }
+ 
++// An empty composer can still belong to a selected thread or an explicit New chat.
++export function productAdRetention(value: Composer) {
++  if (value.text.trim() || value.attachments.length) return 'session'
++  if (value.conversation?.threadId || value.conversation?.fresh || value.skillId || value.reference) return 'memory'
++  return null
++}
++
+ export function productAdParts(items: PickedMedia[]) {
+   const images = items.filter(item => item.kind === 'image')
+   const product = images.find(item => item.group === 'products' && item.productId) ?? images.find(item => item.group === 'products') ?? null
+@@ -72,13 +79,14 @@ export function ProductAdBridge({ scope, children }: { scope: string | null; chi
+     if (scope) try { window.sessionStorage.removeItem(scope) } catch { /* unavailable */ }
+   }, [scope])
+   const save: Bridge['save'] = (from, value) => {
+-    if (!scope || (!value.text.trim() && !value.attachments.length)) { clear(); return }
++    const retention = productAdRetention(value)
++    if (!scope || !retention) { clear(); return }
+     const next = { ...value, ticket: crypto.randomUUID(), from, expires: Date.now() + lifetime }
+     setPending(next)
+     try {
+       window.sessionStorage.removeItem(scope)
+       // A strict field list keeps signed media links and source ads out of storage.
+-      window.sessionStorage.setItem(scope, JSON.stringify(record.parse(next)))
++      if (retention === 'session') window.sessionStorage.setItem(scope, JSON.stringify(record.parse(next)))
+     } catch { /* retain next only in this mounted dashboard */ }
+     return { homeProductAd: next.ticket }
+   }
+diff --git a/src/test/productAdBrief.test.ts b/src/test/productAdBrief.test.ts
+index 99826cb264d58650e9e36cfc9eb3fa998f47286e..d74f04bfaf0ccdedfa00c1b7ca5b241c06fcfdb4 100644
+--- a/src/test/productAdBrief.test.ts
++++ b/src/test/productAdBrief.test.ts
+@@ -1,6 +1,6 @@
+ import { afterEach, describe, expect, it, vi } from 'vitest'
+ import type { Id } from '../../convex/_generated/dataModel'
+-import { productAdParts, productAdScope, readProductAd } from '../components/dashboard/productAdBrief'
++import { productAdParts, productAdRetention, productAdScope, readProductAd } from '../components/dashboard/productAdBrief'
+ import type { PickedMedia } from '../components/dashboard/studio/MediaPicker'
+ 
+ const media = (id: string, kind: PickedMedia['kind'] = 'image'): PickedMedia =>
+@@ -30,6 +30,17 @@ describe('Create Product Ads from Home', () => {
+     expect(productAdParts([other])).toEqual({ product: other, references: [], remaining: 0 })
+   })
+ 
++  it('keeps an empty selected thread or New chat in memory without storing a blank draft', () => {
++    const empty = { text: '', attachments: [] }
++    const conversation = { threadId: 'older' as Id<'chat_threads'>, fresh: false }
++    expect(productAdRetention({ ...empty, conversation })).toBe('memory')
++    expect(productAdRetention({ ...empty, conversation: { threadId: null, fresh: true } })).toBe('memory')
++    expect(productAdRetention({ ...empty, text: '  ', skillId: 'ads' })).toBe('memory')
++    expect(productAdRetention({ ...empty, conversation: { threadId: null, fresh: false } })).toBeNull()
++    expect(productAdRetention({ ...empty, text: 'New idea', conversation })).toBe('session')
++    expect(productAdRetention({ ...empty, attachments: [product], conversation })).toBe('session')
++  })
++
+   it('isolates by user, login session, workspace and editing role', () => {
+     store({ ...draft, expires: Date.now() + 10000 })
+     expect(readProductAd(scope)?.text).toBe('Text')
+@@ -44,7 +55,7 @@ describe('Create Product Ads from Home', () => {
+ 
+   it('drops other fields, reference ads and temporary media links on restore', () => {
+     const expires = Date.now() + 15000
+-    store({ ...draft, expires, reference: { body: 'not retained' }, attachments: [{ ...product, signedUrl: 'not retained' }] })
++    store({ ...draft, expires, conversation: { threadId: 'private', fresh: false }, reference: { body: 'not retained' }, attachments: [{ ...product, signedUrl: 'not retained' }] })
+     expect(readProductAd(scope)).toEqual({ ...draft, expires })
+   })
+ 

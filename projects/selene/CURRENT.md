@@ -1,6 +1,8 @@
 # Selene / Rafael — RC5 recovery and continuation
 **27 December 2026, 12:27 IST — recovery confirmed, release QA incomplete**
 
+**Newer local checkpoint:** [13:15 IST Ultra + Fast continuation, verified portable RC4 delta and local fixes](LOCAL-CHECKPOINT-20261227-1315.md). All four paused at credit limit; exact RC5 unavailable locally; no deployment.
+
 Selene is an AI marketing platform for businesses. Match verified HeyOz onboarding and shared workflows (Fastlane and Relay Studio secondary) while preserving Campaigns and other Selene-specific capabilities. This is a continuity record, not a new task or a release approval.
 
 ## Latest position

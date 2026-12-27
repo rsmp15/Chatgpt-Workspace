@@ -1,0 +1,149 @@
+diff --git a/internal/no-spend/check-brand.mjs b/internal/no-spend/check-brand.mjs
+index 8ad2501200a46539cdbbc840ecdd420f3bfbe855..9e2c2b052c73c095d339ba7e829a48b434d2afa8 100644
+--- a/internal/no-spend/check-brand.mjs
++++ b/internal/no-spend/check-brand.mjs
+@@ -111,8 +111,24 @@ async function radar({ inSession,pass }) {
+     await page.getByRole('alert').filter({hasText:offline}).waitFor()
+     await click('Dismiss')
+     const search = page.getByLabel('Search for a brand')
++    const searches = () => actor.events.filter(event => event === 'blocked ingest/adLibraryActions:search').length
++    await search.fill('Pa')
++    assert.ok(await button(page,'Search Meta').isDisabled())
+     await search.fill('Paper house')
++    await click('Add a brand by name')
++    // The old input handler issued a paid request 700 ms after any edit.
++    await page.waitForTimeout(850)
++    assert.equal(searches(),0)
++    await click('Add a brand by name')
++    await search.evaluate(input => {
++      input.form.requestSubmit()
++      input.form.requestSubmit()
++    })
++    await page.getByText(offline).waitFor()
++    assert.equal(searches(),1)
++    await click('Retry search')
+     await page.getByText(offline).waitFor()
++    assert.equal(searches(),2)
+     await search.fill('')
+     await click('Add a brand by name')
+     assert.ok(await button(page,'Add and track').isDisabled())
+diff --git a/src/components/dashboard/radar/BrandPicker.tsx b/src/components/dashboard/radar/BrandPicker.tsx
+index 944551d511681c8d9bbf02b2dec51787b4ede6b0..b59087d72f9733b9e230dd504ee75d4fbbc39507 100644
+--- a/src/components/dashboard/radar/BrandPicker.tsx
++++ b/src/components/dashboard/radar/BrandPicker.tsx
+@@ -1,8 +1,8 @@
+ /**
+  * Choosing which brands to watch: the ones Selene suggests plus any Meta advertiser found by name,
+- * up to five. Nothing is saved until "Start tracking".
++ * up to five. Looking up a Meta advertiser is separate from adding a brand or tracking its ads.
+  */
+-import React, { useEffect, useRef, useState } from 'react'
++import React, { useRef, useState } from 'react'
+ import { useAction, useMutation } from 'convex/react'
+ import { Check, Loader2, Search } from '@/components/icons'
+ import { api } from '../../../../convex/_generated/api'
+@@ -60,7 +60,9 @@ export const BrandPicker: React.FC<{
+   const add = useMutation(api.competitors.add)
+ 
+   const [query, setQuery] = useState('')
+-  const [found, setFound] = useState<{ query: string; available: boolean; brands: Brand[]; error?: string } | null>(null)
++  const [searches, setSearches] = useState<Map<string, { available: boolean; brands: Brand[]; error?: string }>>(() => new Map())
++  const [pendingKey, setPendingKey] = useState('')
++  const searching = useRef(false)
+   const [picked, setPicked] = useState<Id<'competitors'>[]>([])
+   const [brands, setBrands] = useState<Brand[]>([])
+   const submitting = useRef(false)
+@@ -69,28 +71,41 @@ export const BrandPicker: React.FC<{
+   const [manual, setManual] = useState(false)
+   const [form, setForm] = useState({ name: '', website: '', tiktokHandle: '', instagramHandle: '' })
+ 
+-  const wanted = query.trim()
+-  useEffect(() => {
+-    if (wanted.length < 3) return
+-    let current = true
+-    // Each search is a paid request, so wait for the typing to stop.
+-    const timer = window.setTimeout(() => {
+-      search({ workspaceId, query: wanted })
+-        .then((r) => current && setFound({ query: wanted, ...r }))
+-        .catch((e) => current && setFound({ query: wanted, available: true, brands: [], error: plainError(e, 'Brand search failed') }))
+-    }, 700)
+-    return () => {
+-      current = false
+-      window.clearTimeout(timer)
++  const wanted = query.trim().replace(/\s+/g, ' ')
++  const searchKey = wanted.toLowerCase()
++  const results = searches.get(searchKey)
++  const canSearch = wanted.length >= 3 && !pendingKey && !busy && (!results || !!results.error)
++
++  // One explicit submit per provider request. The picker is scoped to the workspace
++  // and role by WorkspaceRadar, so switching either also clears these results.
++  const findBrand = async (event: React.FormEvent<HTMLFormElement>) => {
++    event.preventDefault()
++    if (!canSearch || searching.current) return
++    searching.current = true
++    setPendingKey(searchKey)
++    const remember = (found: { available: boolean; brands: Brand[]; error?: string }) => {
++      setSearches(previous => {
++        const next = new Map(previous)
++        next.set(searchKey, found)
++        return new Map([...next].slice(-8))
++      })
++    }
++    try {
++      remember(await search({ workspaceId, query: wanted }))
++    } catch (error) {
++      const message = plainError(error, 'Brand search failed. Try again or add a brand by name.')
++      remember({ available: true, brands: [], error: message })
++    } finally {
++      searching.current = false
++      setPendingKey('')
+     }
+-  }, [wanted, workspaceId, search])
++  }
+ 
+   // Discovery or another editor can replace suggestions while the picker is open.
+   const available = picked.filter(id => suggestions.some(row => row._id === id))
+   const changed = available.length !== picked.length
+   const count = available.length + brands.length
+   const room = MAX_TRACKED - trackedCount - count
+-  const results = wanted.length >= 3 && found?.query === wanted ? found : null
+ 
+   const toggle = (id: Id<'competitors'>) => setPicked((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id]))
+   const toggleBrand = (b: Brand) => setBrands((p) => (p.some((x) => x.pageId === b.pageId) ? p.filter((x) => x.pageId !== b.pageId) : [...p, b]))
+@@ -124,10 +139,20 @@ export const BrandPicker: React.FC<{
+           : `Select up to ${MAX_TRACKED} to start tracking their ads.${trackedCount ? ` You are tracking ${trackedCount}.` : ''}`}
+       </p>
+ 
+-      <label className="relative mt-8 block">
+-        <Search size={15} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-v2-dim" />
+-        <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Search for a brand" placeholder="Search for a brand…" className={cn(field, 'min-h-11 pl-9')} />
+-      </label>
++      <form className="mt-8 flex flex-wrap items-center gap-2" onSubmit={findBrand}>
++        <label className="relative min-w-0 flex-[1_1_185px]">
++          <Search size={15} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-v2-dim" />
++          <input type="search" value={query} maxLength={80} onChange={(e) => setQuery(e.target.value)}
++            aria-label="Search for a brand" aria-describedby="radar-search-help" placeholder="Search for a brand…"
++            className={cn(field, 'min-h-11 pl-9 focus-visible:ring-2 focus-visible:ring-v2-accent')} />
++        </label>
++        <Button type="submit" variant="secondary" disabled={!canSearch} loading={!!pendingKey}>
++          {results?.error ? 'Retry search' : 'Search Meta'}
++        </Button>
++        <p id="radar-search-help" className="w-full text-v2-xs text-v2-dim">
++          Enter at least 3 characters. Search Meta sends the name to the ad library provider.
++        </p>
++      </form>
+ 
+       {/* Brands picked from an earlier search stay visible after the search changes. */}
+       <div className="mt-3 space-y-2">
+@@ -138,9 +163,9 @@ export const BrandPicker: React.FC<{
+           ))}
+       </div>
+ 
+-      {wanted.length >= 3 && (
++      {(results || (pendingKey && pendingKey === searchKey)) && (
+         <div className="space-y-2" aria-live="polite">
+-          {!results ? (
++          {!results || pendingKey === searchKey ? (
+             <p className="flex items-center gap-2 py-2 text-v2-sm text-v2-dim">
+               <Loader2 size={13} className="animate-spin" /> Searching Meta pages…
+             </p>
