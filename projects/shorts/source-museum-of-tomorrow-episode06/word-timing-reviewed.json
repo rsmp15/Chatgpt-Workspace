@@ -1,0 +1,4052 @@
+{
+  "coverage": {
+    "exact": 399,
+    "corrected": 3,
+    "grouped": 3,
+    "estimated": 0
+  },
+  "source": "actual processed Whisper word intervals aligned to authored script; neutral corroboration saved separately. Corrections mapped to actual intervals, grouped or estimated marked explicitly.",
+  "units": [
+    {
+      "word": "MY",
+      "start": 0.065,
+      "end": 0.24,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        0
+      ]
+    },
+    {
+      "word": "TROPHY",
+      "start": 0.24,
+      "end": 0.5,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        1
+      ]
+    },
+    {
+      "word": "WAS",
+      "start": 0.5,
+      "end": 0.7,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        2
+      ]
+    },
+    {
+      "word": "ALREADY",
+      "start": 0.7,
+      "end": 0.96,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        3
+      ]
+    },
+    {
+      "word": "SMASHED",
+      "start": 0.96,
+      "end": 1.22,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        4
+      ]
+    },
+    {
+      "word": "AND",
+      "start": 1.22,
+      "end": 1.58,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        5
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 1.58,
+      "end": 1.68,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        6
+      ]
+    },
+    {
+      "word": "COMPETITION",
+      "start": 1.68,
+      "end": 2.1,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        7
+      ]
+    },
+    {
+      "word": "HADN'T",
+      "start": 2.1,
+      "end": 2.42,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        8
+      ]
+    },
+    {
+      "word": "EVEN",
+      "start": 2.42,
+      "end": 2.6,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        9
+      ]
+    },
+    {
+      "word": "STARTED",
+      "start": 2.6,
+      "end": 3.32,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        10
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 3.42,
+      "end": 3.465,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        11
+      ]
+    },
+    {
+      "word": "STRANGE",
+      "start": 3.46,
+      "end": 3.72,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        12
+      ]
+    },
+    {
+      "word": "MUSEUM",
+      "start": 3.72,
+      "end": 4.08,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        13
+      ]
+    },
+    {
+      "word": "WAS",
+      "start": 4.08,
+      "end": 4.24,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        14
+      ]
+    },
+    {
+      "word": "SHOWING",
+      "start": 4.24,
+      "end": 4.46,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        15
+      ]
+    },
+    {
+      "word": "ME",
+      "start": 4.46,
+      "end": 4.64,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        16
+      ]
+    },
+    {
+      "word": "TOMORROW'S",
+      "start": 4.64,
+      "end": 5.1,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        17
+      ]
+    },
+    {
+      "word": "DISASTER",
+      "start": 5.1,
+      "end": 5.743,
+      "owner": 0,
+      "quality": "actual",
+      "indices": [
+        18
+      ]
+    },
+    {
+      "word": "IN",
+      "start": 6.287,
+      "end": 6.42,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        19
+      ]
+    },
+    {
+      "word": "OUR",
+      "start": 6.42,
+      "end": 6.5,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        20
+      ]
+    },
+    {
+      "word": "TOWN",
+      "start": 6.5,
+      "end": 6.82,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        21
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 6.82,
+      "end": 6.9,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        22
+      ]
+    },
+    {
+      "word": "MUSEUM",
+      "start": 6.9,
+      "end": 7.16,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        23
+      ]
+    },
+    {
+      "word": "OF",
+      "start": 7.16,
+      "end": 7.28,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        24
+      ]
+    },
+    {
+      "word": "TOMORROW",
+      "start": 7.28,
+      "end": 7.52,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        25
+      ]
+    },
+    {
+      "word": "DISPLAYS",
+      "start": 7.52,
+      "end": 7.92,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        26
+      ]
+    },
+    {
+      "word": "ONE",
+      "start": 7.92,
+      "end": 8.2,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        27
+      ]
+    },
+    {
+      "word": "OBJECT",
+      "start": 8.2,
+      "end": 8.54,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        28
+      ]
+    },
+    {
+      "word": "FROM",
+      "start": 8.54,
+      "end": 8.74,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        29
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 8.74,
+      "end": 8.86,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        30
+      ]
+    },
+    {
+      "word": "NEXT",
+      "start": 8.86,
+      "end": 9.02,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        31
+      ]
+    },
+    {
+      "word": "DAY",
+      "start": 9.02,
+      "end": 9.56,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        32
+      ]
+    },
+    {
+      "word": "YOU",
+      "start": 9.66,
+      "end": 9.72,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        33
+      ]
+    },
+    {
+      "word": "CAN",
+      "start": 9.72,
+      "end": 9.84,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        34
+      ]
+    },
+    {
+      "word": "STILL",
+      "start": 9.84,
+      "end": 10.02,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        35
+      ]
+    },
+    {
+      "word": "CHANGE",
+      "start": 10.02,
+      "end": 10.32,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        36
+      ]
+    },
+    {
+      "word": "WHAT",
+      "start": 10.32,
+      "end": 10.44,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        37
+      ]
+    },
+    {
+      "word": "HAPPENS",
+      "start": 10.44,
+      "end": 10.992,
+      "owner": 1,
+      "quality": "actual",
+      "indices": [
+        38
+      ]
+    },
+    {
+      "word": "UNDER",
+      "start": 11.52,
+      "end": 11.58,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        39
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 11.58,
+      "end": 11.7,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        40
+      ]
+    },
+    {
+      "word": "CRACKED",
+      "start": 11.7,
+      "end": 11.8,
+      "owner": 2,
+      "quality": "corrected actual ASR interval",
+      "indices": [
+        41
+      ]
+    },
+    {
+      "word": "TROPHY",
+      "start": 11.8,
+      "end": 12.32,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        42
+      ]
+    },
+    {
+      "word": "MY",
+      "start": 12.32,
+      "end": 12.42,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        43
+      ]
+    },
+    {
+      "word": "RIVAL",
+      "start": 12.42,
+      "end": 12.58,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        44
+      ]
+    },
+    {
+      "word": "SPOTTED",
+      "start": 12.58,
+      "end": 12.96,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        45
+      ]
+    },
+    {
+      "word": "A",
+      "start": 12.96,
+      "end": 13.14,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        46
+      ]
+    },
+    {
+      "word": "TINY",
+      "start": 13.14,
+      "end": 13.4,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        47
+      ]
+    },
+    {
+      "word": "RED",
+      "start": 13.4,
+      "end": 13.58,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        48
+      ]
+    },
+    {
+      "word": "WHEEL",
+      "start": 13.58,
+      "end": 14.16,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        49
+      ]
+    },
+    {
+      "word": "IT",
+      "start": 14.26,
+      "end": 14.32,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        50
+      ]
+    },
+    {
+      "word": "MATCHED",
+      "start": 14.32,
+      "end": 14.46,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        51
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 14.46,
+      "end": 14.66,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        52
+      ]
+    },
+    {
+      "word": "NEWEST",
+      "start": 14.66,
+      "end": 14.86,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        53
+      ]
+    },
+    {
+      "word": "INVENTION",
+      "start": 14.86,
+      "end": 15.22,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        54
+      ]
+    },
+    {
+      "word": "IN",
+      "start": 15.22,
+      "end": 15.4,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        55
+      ]
+    },
+    {
+      "word": "OUR",
+      "start": 15.4,
+      "end": 15.48,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        56
+      ]
+    },
+    {
+      "word": "SCHOOL'S",
+      "start": 15.48,
+      "end": 15.82,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        57
+      ]
+    },
+    {
+      "word": "PARADE",
+      "start": 15.82,
+      "end": 16.301,
+      "owner": 2,
+      "quality": "actual",
+      "indices": [
+        58
+      ]
+    },
+    {
+      "word": "WE",
+      "start": 16.88,
+      "end": 17.0,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        59
+      ]
+    },
+    {
+      "word": "RAN",
+      "start": 17.0,
+      "end": 17.16,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        60
+      ]
+    },
+    {
+      "word": "TO",
+      "start": 17.16,
+      "end": 17.3,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        61
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 17.3,
+      "end": 17.38,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        62
+      ]
+    },
+    {
+      "word": "WORKSHOP",
+      "start": 17.38,
+      "end": 18.1,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        63
+      ]
+    },
+    {
+      "word": "OUR",
+      "start": 18.22,
+      "end": 18.265,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        64
+      ]
+    },
+    {
+      "word": "FESTIVAL",
+      "start": 18.24,
+      "end": 18.56,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        65
+      ]
+    },
+    {
+      "word": "CART",
+      "start": 18.56,
+      "end": 18.78,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        66
+      ]
+    },
+    {
+      "word": "HAD",
+      "start": 18.78,
+      "end": 18.98,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        67
+      ]
+    },
+    {
+      "word": "THREE",
+      "start": 18.98,
+      "end": 19.2,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        68
+      ]
+    },
+    {
+      "word": "WHEELS",
+      "start": 19.2,
+      "end": 19.56,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        69
+      ]
+    },
+    {
+      "word": "AND",
+      "start": 19.56,
+      "end": 19.64,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        70
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 19.64,
+      "end": 19.72,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        71
+      ]
+    },
+    {
+      "word": "FOURTH",
+      "start": 19.72,
+      "end": 19.9,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        72
+      ]
+    },
+    {
+      "word": "ONE",
+      "start": 19.9,
+      "end": 20.04,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        73
+      ]
+    },
+    {
+      "word": "WAS",
+      "start": 20.04,
+      "end": 20.18,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        74
+      ]
+    },
+    {
+      "word": "RATTLING",
+      "start": 20.18,
+      "end": 20.4,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        75
+      ]
+    },
+    {
+      "word": "BESIDE",
+      "start": 20.4,
+      "end": 20.7,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        76
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 20.7,
+      "end": 20.88,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        77
+      ]
+    },
+    {
+      "word": "WORKBENCH",
+      "start": 20.88,
+      "end": 21.446,
+      "owner": 3,
+      "quality": "actual",
+      "indices": [
+        78
+      ]
+    },
+    {
+      "word": "I",
+      "start": 21.94,
+      "end": 22.08,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        79
+      ]
+    },
+    {
+      "word": "HELD",
+      "start": 22.08,
+      "end": 22.22,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        80
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 22.22,
+      "end": 22.36,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        81
+      ]
+    },
+    {
+      "word": "CART",
+      "start": 22.36,
+      "end": 22.48,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        82
+      ]
+    },
+    {
+      "word": "STEADY",
+      "start": 22.48,
+      "end": 22.76,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        83
+      ]
+    },
+    {
+      "word": "WHILE",
+      "start": 22.76,
+      "end": 22.94,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        84
+      ]
+    },
+    {
+      "word": "MY",
+      "start": 23.0,
+      "end": 23.08,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        85
+      ]
+    },
+    {
+      "word": "RIVAL",
+      "start": 23.08,
+      "end": 23.32,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        86
+      ]
+    },
+    {
+      "word": "PUSHED",
+      "start": 23.32,
+      "end": 23.58,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        87
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 23.58,
+      "end": 23.74,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        88
+      ]
+    },
+    {
+      "word": "RED",
+      "start": 23.74,
+      "end": 23.86,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        89
+      ]
+    },
+    {
+      "word": "WHEEL",
+      "start": 23.86,
+      "end": 24.06,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        90
+      ]
+    },
+    {
+      "word": "ONTO",
+      "start": 24.06,
+      "end": 24.28,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        91
+      ]
+    },
+    {
+      "word": "ITS",
+      "start": 24.28,
+      "end": 24.42,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        92
+      ]
+    },
+    {
+      "word": "AXLE",
+      "start": 24.42,
+      "end": 25.02,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        93
+      ]
+    },
+    {
+      "word": "IT",
+      "start": 25.02,
+      "end": 25.12,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        94
+      ]
+    },
+    {
+      "word": "CLICKED",
+      "start": 25.12,
+      "end": 25.3,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        95
+      ]
+    },
+    {
+      "word": "INTO",
+      "start": 25.3,
+      "end": 25.48,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        96
+      ]
+    },
+    {
+      "word": "PLACE",
+      "start": 25.48,
+      "end": 25.966,
+      "owner": 4,
+      "quality": "actual",
+      "indices": [
+        97
+      ]
+    },
+    {
+      "word": "BUT",
+      "start": 26.486,
+      "end": 26.6,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        98
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 26.6,
+      "end": 26.7,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        99
+      ]
+    },
+    {
+      "word": "CART",
+      "start": 26.7,
+      "end": 26.88,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        100
+      ]
+    },
+    {
+      "word": "ROLLED",
+      "start": 26.88,
+      "end": 27.1,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        101
+      ]
+    },
+    {
+      "word": "DOWNHILL",
+      "start": 27.1,
+      "end": 27.8,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        102
+      ]
+    },
+    {
+      "word": "WE",
+      "start": 27.96,
+      "end": 28.005,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        103
+      ]
+    },
+    {
+      "word": "GRABBED",
+      "start": 28.0,
+      "end": 28.18,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        104
+      ]
+    },
+    {
+      "word": "BOTH",
+      "start": 28.18,
+      "end": 28.46,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        105
+      ]
+    },
+    {
+      "word": "HANDLES",
+      "start": 28.46,
+      "end": 28.74,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        106
+      ]
+    },
+    {
+      "word": "AND",
+      "start": 28.74,
+      "end": 28.94,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        107
+      ]
+    },
+    {
+      "word": "PULLED",
+      "start": 28.94,
+      "end": 29.06,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        108
+      ]
+    },
+    {
+      "word": "IT",
+      "start": 29.06,
+      "end": 29.2,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        109
+      ]
+    },
+    {
+      "word": "BACK",
+      "start": 29.2,
+      "end": 29.34,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        110
+      ]
+    },
+    {
+      "word": "JUST",
+      "start": 29.34,
+      "end": 29.56,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        111
+      ]
+    },
+    {
+      "word": "BEFORE",
+      "start": 29.56,
+      "end": 29.8,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        112
+      ]
+    },
+    {
+      "word": "IT",
+      "start": 29.8,
+      "end": 29.94,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        113
+      ]
+    },
+    {
+      "word": "REACHED",
+      "start": 29.94,
+      "end": 30.06,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        114
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 30.06,
+      "end": 30.22,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        115
+      ]
+    },
+    {
+      "word": "SCHOOLYARD",
+      "start": 30.22,
+      "end": 30.798,
+      "owner": 5,
+      "quality": "actual",
+      "indices": [
+        116
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 31.46,
+      "end": 31.52,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        117
+      ]
+    },
+    {
+      "word": "SCHOOL",
+      "start": 31.52,
+      "end": 31.7,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        118
+      ]
+    },
+    {
+      "word": "DANCERS",
+      "start": 31.7,
+      "end": 32.0,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        119
+      ]
+    },
+    {
+      "word": "COLORFUL",
+      "start": 32.0,
+      "end": 32.44,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        120
+      ]
+    },
+    {
+      "word": "RIBBONS",
+      "start": 32.44,
+      "end": 32.84,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        121
+      ]
+    },
+    {
+      "word": "WERE",
+      "start": 32.84,
+      "end": 32.98,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        122
+      ]
+    },
+    {
+      "word": "TANGLED",
+      "start": 32.98,
+      "end": 33.24,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        123
+      ]
+    },
+    {
+      "word": "ACROSS",
+      "start": 33.24,
+      "end": 33.5,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        124
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 33.5,
+      "end": 33.7,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        125
+      ]
+    },
+    {
+      "word": "PATH",
+      "start": 33.7,
+      "end": 34.34,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        126
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 34.34,
+      "end": 34.44,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        127
+      ]
+    },
+    {
+      "word": "CART",
+      "start": 34.44,
+      "end": 34.58,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        128
+      ]
+    },
+    {
+      "word": "COULDN'T",
+      "start": 34.58,
+      "end": 34.82,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        129
+      ]
+    },
+    {
+      "word": "PASS",
+      "start": 34.82,
+      "end": 35.02,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        130
+      ]
+    },
+    {
+      "word": "AND",
+      "start": 35.02,
+      "end": 35.24,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        131
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 35.24,
+      "end": 35.32,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        132
+      ]
+    },
+    {
+      "word": "MUSIC",
+      "start": 35.42,
+      "end": 35.52,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        133
+      ]
+    },
+    {
+      "word": "WAS",
+      "start": 35.52,
+      "end": 35.7,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        134
+      ]
+    },
+    {
+      "word": "ABOUT",
+      "start": 35.7,
+      "end": 35.84,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        135
+      ]
+    },
+    {
+      "word": "TO",
+      "start": 35.84,
+      "end": 35.98,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        136
+      ]
+    },
+    {
+      "word": "START",
+      "start": 35.98,
+      "end": 36.445,
+      "owner": 6,
+      "quality": "actual",
+      "indices": [
+        137
+      ]
+    },
+    {
+      "word": "MY",
+      "start": 36.925,
+      "end": 37.08,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        138
+      ]
+    },
+    {
+      "word": "RIVAL",
+      "start": 37.08,
+      "end": 37.36,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        139
+      ]
+    },
+    {
+      "word": "HELD",
+      "start": 37.36,
+      "end": 37.58,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        140
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 37.58,
+      "end": 37.74,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        141
+      ]
+    },
+    {
+      "word": "POLE",
+      "start": 37.74,
+      "end": 37.88,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        142
+      ]
+    },
+    {
+      "word": "WHILE",
+      "start": 37.88,
+      "end": 38.08,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        143
+      ]
+    },
+    {
+      "word": "I",
+      "start": 38.08,
+      "end": 38.2,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        144
+      ]
+    },
+    {
+      "word": "UNWRAPPED",
+      "start": 38.2,
+      "end": 38.54,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        145
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 38.54,
+      "end": 38.64,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        146
+      ]
+    },
+    {
+      "word": "RIBBON",
+      "start": 38.64,
+      "end": 39.22,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        147
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 39.22,
+      "end": 39.32,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        148
+      ]
+    },
+    {
+      "word": "DANCERS",
+      "start": 39.32,
+      "end": 39.6,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        149
+      ]
+    },
+    {
+      "word": "LIFTED",
+      "start": 39.6,
+      "end": 39.88,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        150
+      ]
+    },
+    {
+      "word": "THEIR",
+      "start": 39.88,
+      "end": 40.12,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        151
+      ]
+    },
+    {
+      "word": "FLAGS",
+      "start": 40.12,
+      "end": 40.36,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        152
+      ]
+    },
+    {
+      "word": "AND",
+      "start": 40.36,
+      "end": 40.56,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        153
+      ]
+    },
+    {
+      "word": "OUR",
+      "start": 40.56,
+      "end": 40.66,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        154
+      ]
+    },
+    {
+      "word": "CART",
+      "start": 40.66,
+      "end": 40.84,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        155
+      ]
+    },
+    {
+      "word": "FINALLY",
+      "start": 40.84,
+      "end": 41.28,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        156
+      ]
+    },
+    {
+      "word": "SLIPPED",
+      "start": 41.28,
+      "end": 41.44,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        157
+      ]
+    },
+    {
+      "word": "THROUGH",
+      "start": 41.44,
+      "end": 41.903,
+      "owner": 7,
+      "quality": "actual",
+      "indices": [
+        158
+      ]
+    },
+    {
+      "word": "THEN",
+      "start": 42.46,
+      "end": 42.56,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        159
+      ]
+    },
+    {
+      "word": "A",
+      "start": 42.56,
+      "end": 42.66,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        160
+      ]
+    },
+    {
+      "word": "GOLDEN",
+      "start": 42.66,
+      "end": 42.88,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        161
+      ]
+    },
+    {
+      "word": "STAR",
+      "start": 42.88,
+      "end": 43.14,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        162
+      ]
+    },
+    {
+      "word": "FELL",
+      "start": 43.14,
+      "end": 43.36,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        163
+      ]
+    },
+    {
+      "word": "FROM",
+      "start": 43.36,
+      "end": 43.56,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        164
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 43.56,
+      "end": 43.68,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        165
+      ]
+    },
+    {
+      "word": "CART",
+      "start": 43.68,
+      "end": 43.88,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        166
+      ]
+    },
+    {
+      "word": "AND",
+      "start": 43.88,
+      "end": 44.06,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        167
+      ]
+    },
+    {
+      "word": "BOUNCED",
+      "start": 44.06,
+      "end": 44.28,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        168
+      ]
+    },
+    {
+      "word": "INTO",
+      "start": 44.28,
+      "end": 44.5,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        169
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 44.5,
+      "end": 44.6,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        170
+      ]
+    },
+    {
+      "word": "COMMUNITY",
+      "start": 44.6,
+      "end": 44.84,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        171
+      ]
+    },
+    {
+      "word": "GREENHOUSE",
+      "start": 44.84,
+      "end": 45.76,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        172
+      ]
+    },
+    {
+      "word": "IT",
+      "start": 45.8,
+      "end": 45.88,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        173
+      ]
+    },
+    {
+      "word": "LANDED",
+      "start": 45.88,
+      "end": 46.14,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        174
+      ]
+    },
+    {
+      "word": "BENEATH",
+      "start": 46.14,
+      "end": 46.38,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        175
+      ]
+    },
+    {
+      "word": "A",
+      "start": 46.38,
+      "end": 46.58,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        176
+      ]
+    },
+    {
+      "word": "GIANT",
+      "start": 46.58,
+      "end": 46.76,
+      "owner": 8,
+      "quality": "actual",
+      "indices": [
+        177
+      ]
+    },
+    {
+      "word": "FLOWERPOT",
+      "start": 46.76,
+      "end": 47.462,
+      "owner": 8,
+      "quality": "grouped measured span",
+      "indices": [
+        178,
+        179
+      ]
+    },
+    {
+      "word": "WE",
+      "start": 48.04,
+      "end": 48.12,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        180
+      ]
+    },
+    {
+      "word": "LIFTED",
+      "start": 48.12,
+      "end": 48.32,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        181
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 48.32,
+      "end": 48.5,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        182
+      ]
+    },
+    {
+      "word": "POT",
+      "start": 48.5,
+      "end": 48.6,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        183
+      ]
+    },
+    {
+      "word": "TOGETHER",
+      "start": 48.6,
+      "end": 49.04,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        184
+      ]
+    },
+    {
+      "word": "BUT",
+      "start": 49.04,
+      "end": 49.1,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        185
+      ]
+    },
+    {
+      "word": "ITS",
+      "start": 49.1,
+      "end": 49.24,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        186
+      ]
+    },
+    {
+      "word": "BOTTOM",
+      "start": 49.24,
+      "end": 49.44,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        187
+      ]
+    },
+    {
+      "word": "OPENED",
+      "start": 49.44,
+      "end": 50.28,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        188
+      ]
+    },
+    {
+      "word": "A",
+      "start": 50.3,
+      "end": 50.36,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        189
+      ]
+    },
+    {
+      "word": "PAPER",
+      "start": 50.36,
+      "end": 50.58,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        190
+      ]
+    },
+    {
+      "word": "FORECAST",
+      "start": 50.58,
+      "end": 50.86,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        191
+      ]
+    },
+    {
+      "word": "SAID",
+      "start": 50.86,
+      "end": 51.14,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        192
+      ]
+    },
+    {
+      "word": "A",
+      "start": 51.14,
+      "end": 51.24,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        193
+      ]
+    },
+    {
+      "word": "HUGE",
+      "start": 51.24,
+      "end": 51.46,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        194
+      ]
+    },
+    {
+      "word": "RAINSTORM",
+      "start": 51.46,
+      "end": 51.88,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        195
+      ]
+    },
+    {
+      "word": "WAS",
+      "start": 51.88,
+      "end": 52.1,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        196
+      ]
+    },
+    {
+      "word": "COMING",
+      "start": 52.1,
+      "end": 52.28,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        197
+      ]
+    },
+    {
+      "word": "BEFORE",
+      "start": 52.28,
+      "end": 52.54,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        198
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 52.54,
+      "end": 52.7,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        199
+      ]
+    },
+    {
+      "word": "PARADE",
+      "start": 52.7,
+      "end": 53.155,
+      "owner": 9,
+      "quality": "actual",
+      "indices": [
+        200
+      ]
+    },
+    {
+      "word": "AT",
+      "start": 53.74,
+      "end": 53.84,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        201
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 53.84,
+      "end": 53.92,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        202
+      ]
+    },
+    {
+      "word": "WEATHER",
+      "start": 53.92,
+      "end": 54.06,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        203
+      ]
+    },
+    {
+      "word": "TOWER",
+      "start": 54.06,
+      "end": 54.5,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        204
+      ]
+    },
+    {
+      "word": "WE",
+      "start": 54.5,
+      "end": 54.56,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        205
+      ]
+    },
+    {
+      "word": "WATCHED",
+      "start": 54.56,
+      "end": 54.72,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        206
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 54.72,
+      "end": 54.88,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        207
+      ]
+    },
+    {
+      "word": "WIND",
+      "start": 54.88,
+      "end": 55.04,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        208
+      ]
+    },
+    {
+      "word": "INDICATOR",
+      "start": 55.04,
+      "end": 55.38,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        209
+      ]
+    },
+    {
+      "word": "SWING",
+      "start": 55.38,
+      "end": 56.2,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        210
+      ]
+    },
+    {
+      "word": "DARK",
+      "start": 56.4,
+      "end": 56.445,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        211
+      ]
+    },
+    {
+      "word": "CLOUDS",
+      "start": 56.4,
+      "end": 56.72,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        212
+      ]
+    },
+    {
+      "word": "WERE",
+      "start": 56.72,
+      "end": 56.88,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        213
+      ]
+    },
+    {
+      "word": "ALREADY",
+      "start": 56.88,
+      "end": 57.12,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        214
+      ]
+    },
+    {
+      "word": "ROLLING",
+      "start": 57.12,
+      "end": 57.42,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        215
+      ]
+    },
+    {
+      "word": "TOWARD",
+      "start": 57.42,
+      "end": 57.64,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        216
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 57.64,
+      "end": 57.8,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        217
+      ]
+    },
+    {
+      "word": "FESTIVAL",
+      "start": 57.8,
+      "end": 58.04,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        218
+      ]
+    },
+    {
+      "word": "SQUARE",
+      "start": 58.04,
+      "end": 58.61,
+      "owner": 10,
+      "quality": "actual",
+      "indices": [
+        219
+      ]
+    },
+    {
+      "word": "I",
+      "start": 59.16,
+      "end": 59.28,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        220
+      ]
+    },
+    {
+      "word": "TRIED",
+      "start": 59.28,
+      "end": 59.5,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        221
+      ]
+    },
+    {
+      "word": "TO",
+      "start": 59.5,
+      "end": 59.6,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        222
+      ]
+    },
+    {
+      "word": "GRAB",
+      "start": 59.6,
+      "end": 59.74,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        223
+      ]
+    },
+    {
+      "word": "A",
+      "start": 59.74,
+      "end": 59.9,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        224
+      ]
+    },
+    {
+      "word": "FLYING",
+      "start": 59.9,
+      "end": 60.16,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        225
+      ]
+    },
+    {
+      "word": "BLUE",
+      "start": 60.16,
+      "end": 60.4,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        226
+      ]
+    },
+    {
+      "word": "COVER",
+      "start": 60.4,
+      "end": 61.04,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        227
+      ]
+    },
+    {
+      "word": "MY",
+      "start": 61.04,
+      "end": 61.12,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        228
+      ]
+    },
+    {
+      "word": "RIVAL",
+      "start": 61.12,
+      "end": 61.34,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        229
+      ]
+    },
+    {
+      "word": "CAUGHT",
+      "start": 61.34,
+      "end": 61.6,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        230
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 61.6,
+      "end": 61.74,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        231
+      ]
+    },
+    {
+      "word": "OTHER",
+      "start": 61.78,
+      "end": 61.9,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        232
+      ]
+    },
+    {
+      "word": "CORNER",
+      "start": 61.9,
+      "end": 62.14,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        233
+      ]
+    },
+    {
+      "word": "AND",
+      "start": 62.14,
+      "end": 62.36,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        234
+      ]
+    },
+    {
+      "word": "WE",
+      "start": 62.36,
+      "end": 62.44,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        235
+      ]
+    },
+    {
+      "word": "STRETCHED",
+      "start": 62.44,
+      "end": 62.66,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        236
+      ]
+    },
+    {
+      "word": "IT",
+      "start": 62.66,
+      "end": 62.8,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        237
+      ]
+    },
+    {
+      "word": "ACROSS",
+      "start": 62.8,
+      "end": 62.98,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        238
+      ]
+    },
+    {
+      "word": "OUR",
+      "start": 62.98,
+      "end": 63.18,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        239
+      ]
+    },
+    {
+      "word": "CART",
+      "start": 63.18,
+      "end": 63.587,
+      "owner": 11,
+      "quality": "actual",
+      "indices": [
+        240
+      ]
+    },
+    {
+      "word": "WE",
+      "start": 64.083,
+      "end": 64.22,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        241
+      ]
+    },
+    {
+      "word": "REACHED",
+      "start": 64.22,
+      "end": 64.34,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        242
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 64.34,
+      "end": 64.5,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        243
+      ]
+    },
+    {
+      "word": "SQUARE",
+      "start": 64.5,
+      "end": 64.66,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        244
+      ]
+    },
+    {
+      "word": "JUST",
+      "start": 64.66,
+      "end": 64.9,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        245
+      ]
+    },
+    {
+      "word": "AS",
+      "start": 64.9,
+      "end": 65.1,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        246
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 65.1,
+      "end": 65.18,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        247
+      ]
+    },
+    {
+      "word": "RAIN",
+      "start": 65.18,
+      "end": 65.34,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        248
+      ]
+    },
+    {
+      "word": "FELL",
+      "start": 65.34,
+      "end": 66.02,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        249
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 66.12,
+      "end": 66.165,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        250
+      ]
+    },
+    {
+      "word": "FOUNTAIN",
+      "start": 66.12,
+      "end": 66.36,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        251
+      ]
+    },
+    {
+      "word": "PATH",
+      "start": 66.36,
+      "end": 66.64,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        252
+      ]
+    },
+    {
+      "word": "FLOODED",
+      "start": 66.64,
+      "end": 66.92,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        253
+      ]
+    },
+    {
+      "word": "AND",
+      "start": 66.92,
+      "end": 67.1,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        254
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 67.1,
+      "end": 67.2,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        255
+      ]
+    },
+    {
+      "word": "JUDGES",
+      "start": 67.2,
+      "end": 67.4,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        256
+      ]
+    },
+    {
+      "word": "TROPHY",
+      "start": 67.4,
+      "end": 67.72,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        257
+      ]
+    },
+    {
+      "word": "SLID",
+      "start": 67.72,
+      "end": 68.06,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        258
+      ]
+    },
+    {
+      "word": "TOWARD",
+      "start": 68.06,
+      "end": 68.26,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        259
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 68.26,
+      "end": 68.46,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        260
+      ]
+    },
+    {
+      "word": "EDGE",
+      "start": 68.46,
+      "end": 68.822,
+      "owner": 12,
+      "quality": "actual",
+      "indices": [
+        261
+      ]
+    },
+    {
+      "word": "I",
+      "start": 69.318,
+      "end": 69.46,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        262
+      ]
+    },
+    {
+      "word": "REACHED",
+      "start": 69.46,
+      "end": 69.6,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        263
+      ]
+    },
+    {
+      "word": "FOR",
+      "start": 69.6,
+      "end": 69.78,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        264
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 69.78,
+      "end": 69.86,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        265
+      ]
+    },
+    {
+      "word": "TROPHY",
+      "start": 69.86,
+      "end": 70.24,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        266
+      ]
+    },
+    {
+      "word": "BUT",
+      "start": 70.3,
+      "end": 70.345,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        267
+      ]
+    },
+    {
+      "word": "MY",
+      "start": 70.32,
+      "end": 70.46,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        268
+      ]
+    },
+    {
+      "word": "RIVAL",
+      "start": 70.46,
+      "end": 70.74,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        269
+      ]
+    },
+    {
+      "word": "HELD",
+      "start": 70.74,
+      "end": 70.94,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        270
+      ]
+    },
+    {
+      "word": "MY",
+      "start": 70.94,
+      "end": 71.16,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        271
+      ]
+    },
+    {
+      "word": "ARM",
+      "start": 71.16,
+      "end": 71.7,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        272
+      ]
+    },
+    {
+      "word": "TOGETHER",
+      "start": 71.7,
+      "end": 71.92,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        273
+      ]
+    },
+    {
+      "word": "WE",
+      "start": 71.92,
+      "end": 72.1,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        274
+      ]
+    },
+    {
+      "word": "CAUGHT",
+      "start": 72.1,
+      "end": 72.26,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        275
+      ]
+    },
+    {
+      "word": "IT",
+      "start": 72.26,
+      "end": 72.34,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        276
+      ]
+    },
+    {
+      "word": "BEFORE",
+      "start": 72.34,
+      "end": 72.54,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        277
+      ]
+    },
+    {
+      "word": "IT",
+      "start": 72.54,
+      "end": 72.68,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        278
+      ]
+    },
+    {
+      "word": "REACHED",
+      "start": 72.68,
+      "end": 72.8,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        279
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 72.8,
+      "end": 72.96,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        280
+      ]
+    },
+    {
+      "word": "PUDDLE",
+      "start": 72.96,
+      "end": 73.341,
+      "owner": 13,
+      "quality": "actual",
+      "indices": [
+        281
+      ]
+    },
+    {
+      "word": "WE",
+      "start": 73.885,
+      "end": 74.0,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        282
+      ]
+    },
+    {
+      "word": "PUSHED",
+      "start": 74.0,
+      "end": 74.16,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        283
+      ]
+    },
+    {
+      "word": "A",
+      "start": 74.16,
+      "end": 74.3,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        284
+      ]
+    },
+    {
+      "word": "BIG",
+      "start": 74.3,
+      "end": 74.42,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        285
+      ]
+    },
+    {
+      "word": "ROLLING",
+      "start": 74.42,
+      "end": 74.72,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        286
+      ]
+    },
+    {
+      "word": "PLANTER",
+      "start": 74.86,
+      "end": 75.1,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        287
+      ]
+    },
+    {
+      "word": "AWAY",
+      "start": 75.1,
+      "end": 75.32,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        288
+      ]
+    },
+    {
+      "word": "FROM",
+      "start": 75.32,
+      "end": 75.48,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        289
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 75.48,
+      "end": 75.6,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        290
+      ]
+    },
+    {
+      "word": "DRAIN",
+      "start": 75.6,
+      "end": 76.3,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        291
+      ]
+    },
+    {
+      "word": "WATER",
+      "start": 76.3,
+      "end": 76.52,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        292
+      ]
+    },
+    {
+      "word": "RUSHED",
+      "start": 76.52,
+      "end": 76.76,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        293
+      ]
+    },
+    {
+      "word": "INTO",
+      "start": 76.76,
+      "end": 76.92,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        294
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 76.92,
+      "end": 77.04,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        295
+      ]
+    },
+    {
+      "word": "GARDEN",
+      "start": 77.04,
+      "end": 77.24,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        296
+      ]
+    },
+    {
+      "word": "AND",
+      "start": 77.24,
+      "end": 77.44,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        297
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 77.44,
+      "end": 77.485,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        298
+      ]
+    },
+    {
+      "word": "SQUARE",
+      "start": 77.48,
+      "end": 77.68,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        299
+      ]
+    },
+    {
+      "word": "SLOWLY",
+      "start": 77.68,
+      "end": 78.0,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        300
+      ]
+    },
+    {
+      "word": "DRIED",
+      "start": 78.0,
+      "end": 78.573,
+      "owner": 14,
+      "quality": "actual",
+      "indices": [
+        301
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 79.093,
+      "end": 79.2,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        302
+      ]
+    },
+    {
+      "word": "CLOCK",
+      "start": 79.22,
+      "end": 79.38,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        303
+      ]
+    },
+    {
+      "word": "STRUCK",
+      "start": 79.38,
+      "end": 79.64,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        304
+      ]
+    },
+    {
+      "word": "NOON",
+      "start": 79.64,
+      "end": 80.28,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        305
+      ]
+    },
+    {
+      "word": "OUR",
+      "start": 80.28,
+      "end": 80.4,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        306
+      ]
+    },
+    {
+      "word": "CART",
+      "start": 80.4,
+      "end": 80.56,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        307
+      ]
+    },
+    {
+      "word": "ROLLED",
+      "start": 80.56,
+      "end": 80.78,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        308
+      ]
+    },
+    {
+      "word": "ONTO",
+      "start": 80.78,
+      "end": 80.98,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        309
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 80.98,
+      "end": 81.1,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        310
+      ]
+    },
+    {
+      "word": "FESTIVAL",
+      "start": 81.1,
+      "end": 81.34,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        311
+      ]
+    },
+    {
+      "word": "STAGE",
+      "start": 81.34,
+      "end": 81.66,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        312
+      ]
+    },
+    {
+      "word": "AND",
+      "start": 81.66,
+      "end": 81.92,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        313
+      ]
+    },
+    {
+      "word": "I",
+      "start": 81.92,
+      "end": 82.0,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        314
+      ]
+    },
+    {
+      "word": "PLACED",
+      "start": 82.0,
+      "end": 82.16,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        315
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 82.16,
+      "end": 82.3,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        316
+      ]
+    },
+    {
+      "word": "GOLDEN",
+      "start": 82.3,
+      "end": 82.5,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        317
+      ]
+    },
+    {
+      "word": "STAR",
+      "start": 82.5,
+      "end": 82.78,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        318
+      ]
+    },
+    {
+      "word": "IN",
+      "start": 82.78,
+      "end": 82.98,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        319
+      ]
+    },
+    {
+      "word": "ITS",
+      "start": 82.98,
+      "end": 83.08,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        320
+      ]
+    },
+    {
+      "word": "EMPTY",
+      "start": 83.08,
+      "end": 83.26,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        321
+      ]
+    },
+    {
+      "word": "SOCKET",
+      "start": 83.26,
+      "end": 83.798,
+      "owner": 15,
+      "quality": "actual",
+      "indices": [
+        322
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 84.36,
+      "end": 84.48,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        323
+      ]
+    },
+    {
+      "word": "LIGHTS",
+      "start": 84.48,
+      "end": 84.64,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        324
+      ]
+    },
+    {
+      "word": "FLICKERED",
+      "start": 84.64,
+      "end": 85.02,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        325
+      ]
+    },
+    {
+      "word": "ON",
+      "start": 85.02,
+      "end": 85.34,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        326
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 85.34,
+      "end": 85.44,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        327
+      ]
+    },
+    {
+      "word": "CROWD",
+      "start": 85.44,
+      "end": 85.6,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        328
+      ]
+    },
+    {
+      "word": "CHEERED",
+      "start": 85.6,
+      "end": 85.94,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        329
+      ]
+    },
+    {
+      "word": "AND",
+      "start": 85.94,
+      "end": 86.06,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        330
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 86.06,
+      "end": 86.16,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        331
+      ]
+    },
+    {
+      "word": "JUDGES",
+      "start": 86.16,
+      "end": 86.34,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        332
+      ]
+    },
+    {
+      "word": "HELD",
+      "start": 86.34,
+      "end": 86.58,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        333
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 86.58,
+      "end": 86.72,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        334
+      ]
+    },
+    {
+      "word": "TROPHY",
+      "start": 86.72,
+      "end": 86.9,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        335
+      ]
+    },
+    {
+      "word": "UP",
+      "start": 86.9,
+      "end": 87.12,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        336
+      ]
+    },
+    {
+      "word": "COMPLETELY",
+      "start": 87.12,
+      "end": 87.44,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        337
+      ]
+    },
+    {
+      "word": "UNDAMAGED",
+      "start": 87.44,
+      "end": 88.26,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        338
+      ]
+    },
+    {
+      "word": "WE",
+      "start": 88.26,
+      "end": 88.48,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        339
+      ]
+    },
+    {
+      "word": "HAD",
+      "start": 88.48,
+      "end": 88.56,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        340
+      ]
+    },
+    {
+      "word": "CHANGED",
+      "start": 88.56,
+      "end": 88.74,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        341
+      ]
+    },
+    {
+      "word": "TOMORROW",
+      "start": 88.74,
+      "end": 89.371,
+      "owner": 16,
+      "quality": "actual",
+      "indices": [
+        342
+      ]
+    },
+    {
+      "word": "BACK",
+      "start": 89.96,
+      "end": 90.12,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        343
+      ]
+    },
+    {
+      "word": "AT",
+      "start": 90.12,
+      "end": 90.24,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        344
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 90.24,
+      "end": 90.3,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        345
+      ]
+    },
+    {
+      "word": "MUSEUM",
+      "start": 90.3,
+      "end": 90.7,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        346
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 90.7,
+      "end": 90.78,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        347
+      ]
+    },
+    {
+      "word": "BROKEN",
+      "start": 90.78,
+      "end": 91.0,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        348
+      ]
+    },
+    {
+      "word": "TROPHY",
+      "start": 91.0,
+      "end": 91.28,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        349
+      ]
+    },
+    {
+      "word": "HAD VANISHED",
+      "start": 91.28,
+      "end": 92.16,
+      "owner": 17,
+      "quality": "grouped measured span",
+      "indices": [
+        350
+      ]
+    },
+    {
+      "word": "THERE",
+      "start": 92.16,
+      "end": 92.36,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        351
+      ]
+    },
+    {
+      "word": "WAS",
+      "start": 92.36,
+      "end": 92.44,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        352
+      ]
+    },
+    {
+      "word": "A",
+      "start": 92.44,
+      "end": 92.54,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        353
+      ]
+    },
+    {
+      "word": "SHINY",
+      "start": 92.54,
+      "end": 92.7,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        354
+      ]
+    },
+    {
+      "word": "NEW",
+      "start": 92.7,
+      "end": 92.96,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        355
+      ]
+    },
+    {
+      "word": "ONE",
+      "start": 92.96,
+      "end": 93.12,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        356
+      ]
+    },
+    {
+      "word": "WITH",
+      "start": 93.12,
+      "end": 93.26,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        357
+      ]
+    },
+    {
+      "word": "MY",
+      "start": 93.26,
+      "end": 93.4,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        358
+      ]
+    },
+    {
+      "word": "RIVAL'S",
+      "start": 93.4,
+      "end": 93.66,
+      "owner": 17,
+      "quality": "corrected actual ASR interval",
+      "indices": [
+        359
+      ]
+    },
+    {
+      "word": "NAME",
+      "start": 93.66,
+      "end": 93.92,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        360
+      ]
+    },
+    {
+      "word": "ENGRAVED",
+      "start": 93.92,
+      "end": 94.36,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        361
+      ]
+    },
+    {
+      "word": "ON",
+      "start": 94.36,
+      "end": 94.5,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        362
+      ]
+    },
+    {
+      "word": "IT",
+      "start": 94.5,
+      "end": 94.739,
+      "owner": 17,
+      "quality": "actual",
+      "indices": [
+        363
+      ]
+    },
+    {
+      "word": "I",
+      "start": 95.28,
+      "end": 95.4,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        364
+      ]
+    },
+    {
+      "word": "WASN'T",
+      "start": 95.4,
+      "end": 95.66,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        365
+      ]
+    },
+    {
+      "word": "JEALOUS",
+      "start": 95.66,
+      "end": 95.86,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        366
+      ]
+    },
+    {
+      "word": "ANYMORE",
+      "start": 95.86,
+      "end": 96.36,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        367
+      ]
+    },
+    {
+      "word": "HE'D",
+      "start": 96.36,
+      "end": 96.48,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        368
+      ]
+    },
+    {
+      "word": "SAVED",
+      "start": 96.48,
+      "end": 96.62,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        369
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 96.62,
+      "end": 96.78,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        370
+      ]
+    },
+    {
+      "word": "TROPHY",
+      "start": 96.78,
+      "end": 97.22,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        371
+      ]
+    },
+    {
+      "word": "THEN",
+      "start": 97.22,
+      "end": 97.3,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        372
+      ]
+    },
+    {
+      "word": "HE",
+      "start": 97.3,
+      "end": 97.38,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        373
+      ]
+    },
+    {
+      "word": "TURNED",
+      "start": 97.38,
+      "end": 97.52,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        374
+      ]
+    },
+    {
+      "word": "IT",
+      "start": 97.52,
+      "end": 97.64,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        375
+      ]
+    },
+    {
+      "word": "AROUND",
+      "start": 97.64,
+      "end": 98.14,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        376
+      ]
+    },
+    {
+      "word": "MY",
+      "start": 98.14,
+      "end": 98.26,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        377
+      ]
+    },
+    {
+      "word": "NAME",
+      "start": 98.26,
+      "end": 98.44,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        378
+      ]
+    },
+    {
+      "word": "WAS",
+      "start": 98.44,
+      "end": 98.6,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        379
+      ]
+    },
+    {
+      "word": "ENGRAVED",
+      "start": 98.6,
+      "end": 98.98,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        380
+      ]
+    },
+    {
+      "word": "ON",
+      "start": 98.98,
+      "end": 99.08,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        381
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 99.08,
+      "end": 99.18,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        382
+      ]
+    },
+    {
+      "word": "OTHER",
+      "start": 99.18,
+      "end": 99.3,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        383
+      ]
+    },
+    {
+      "word": "SIDE",
+      "start": 99.3,
+      "end": 99.784,
+      "owner": 18,
+      "quality": "actual",
+      "indices": [
+        384
+      ]
+    },
+    {
+      "word": "WE",
+      "start": 100.304,
+      "end": 100.44,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        385
+      ]
+    },
+    {
+      "word": "LAUGHED",
+      "start": 100.44,
+      "end": 100.6,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        386
+      ]
+    },
+    {
+      "word": "AND",
+      "start": 100.6,
+      "end": 100.8,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        387
+      ]
+    },
+    {
+      "word": "HELD",
+      "start": 100.8,
+      "end": 100.94,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        388
+      ]
+    },
+    {
+      "word": "IT",
+      "start": 100.94,
+      "end": 101.06,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        389
+      ]
+    },
+    {
+      "word": "TOGETHER",
+      "start": 101.06,
+      "end": 101.56,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        390
+      ]
+    },
+    {
+      "word": "THE",
+      "start": 101.56,
+      "end": 101.64,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        391
+      ]
+    },
+    {
+      "word": "MUSEUM'S",
+      "start": 101.64,
+      "end": 102.06,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        392
+      ]
+    },
+    {
+      "word": "NEXT",
+      "start": 102.06,
+      "end": 102.18,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        393
+      ]
+    },
+    {
+      "word": "DISPLAY",
+      "start": 102.18,
+      "end": 102.5,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        394
+      ]
+    },
+    {
+      "word": "CHANGED",
+      "start": 102.5,
+      "end": 102.84,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        395
+      ]
+    },
+    {
+      "word": "AGAIN",
+      "start": 102.84,
+      "end": 103.34,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        396
+      ]
+    },
+    {
+      "word": "THIS",
+      "start": 103.34,
+      "end": 103.48,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        397
+      ]
+    },
+    {
+      "word": "TIME",
+      "start": 103.48,
+      "end": 103.64,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        398
+      ]
+    },
+    {
+      "word": "OUR",
+      "start": 103.64,
+      "end": 103.82,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        399
+      ]
+    },
+    {
+      "word": "CART",
+      "start": 103.82,
+      "end": 104.0,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        400
+      ]
+    },
+    {
+      "word": "HAD",
+      "start": 104.0,
+      "end": 104.18,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        401
+      ]
+    },
+    {
+      "word": "TWO",
+      "start": 104.18,
+      "end": 104.36,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        402
+      ]
+    },
+    {
+      "word": "DRIVERS",
+      "start": 104.36,
+      "end": 104.78,
+      "owner": 19,
+      "quality": "corrected actual ASR interval",
+      "indices": [
+        403
+      ]
+    },
+    {
+      "word": "SEATS",
+      "start": 104.78,
+      "end": 105.128,
+      "owner": 19,
+      "quality": "actual",
+      "indices": [
+        404
+      ]
+    }
+  ]
+}

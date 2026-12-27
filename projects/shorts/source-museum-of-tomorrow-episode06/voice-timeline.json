@@ -1,0 +1,352 @@
+{
+  "duration": 106.23333333333333,
+  "metrics": {
+    "baseVoice": "am_eric",
+    "nativeSpeed": 1.0,
+    "exactFilter": "aresample=44100,asetrate=44100*1.36,aresample=44100,atempo=0.9191,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "neutralDuration": 132.43933333333334,
+    "processedDuration": 105.92646258503402,
+    "measuredDurationRatio": 1.2502950641537351,
+    "neutralPitch": {
+      "voicedFrames": 8190,
+      "medianF0": 154.8,
+      "p10": 118.2,
+      "p90": 200.0,
+      "stdHz": 31.8
+    },
+    "processedPitch": {
+      "voicedFrames": 6893,
+      "medianF0": 212.0,
+      "p10": 161.5,
+      "p90": 272.2,
+      "stdHz": 43.1
+    },
+    "wordCount": 405,
+    "estimatedSpokenWPM": 259.73,
+    "duration": 106.23333333333333
+  },
+  "lines": [
+    {
+      "index": 0,
+      "key": "broken_future",
+      "text": "My trophy was already smashed, and the competition hadn't even started! The strange museum was showing me tomorrow's disaster.",
+      "start": 0.12,
+      "end": 5.7178,
+      "gap": 0.624
+    },
+    {
+      "index": 1,
+      "key": "museum_rule",
+      "text": "In our town, the Museum of Tomorrow displays one object from the next day. You can still change what happens.",
+      "start": 6.3418,
+      "end": 10.967,
+      "gap": 0.496
+    },
+    {
+      "index": 2,
+      "key": "tiny_clue",
+      "text": "Under the cracked trophy, my rival spotted a tiny red wheel. It matched the newest invention in our school's parade.",
+      "start": 11.463,
+      "end": 16.2758,
+      "gap": 0.64
+    },
+    {
+      "index": 3,
+      "key": "workshop",
+      "text": "We ran to the workshop. Our festival cart had three wheels, and the fourth one was rattling beside the workbench.",
+      "start": 16.9158,
+      "end": 21.4214,
+      "gap": 0.5599999999999999
+    },
+    {
+      "index": 4,
+      "key": "fix_wheel",
+      "text": "I held the cart steady while my rival pushed the red wheel onto its axle. It clicked into place!",
+      "start": 21.9814,
+      "end": 25.9408,
+      "gap": 0.6
+    },
+    {
+      "index": 5,
+      "key": "runaway",
+      "text": "But the cart rolled downhill. We grabbed both handles and pulled it back just before it reached the schoolyard.",
+      "start": 26.5408,
+      "end": 30.7734,
+      "gap": 0.6799999999999999
+    },
+    {
+      "index": 6,
+      "key": "schoolyard",
+      "text": "The school dancers' colorful ribbons were tangled across the path. The cart couldn't pass, and the music was about to start.",
+      "start": 31.4534,
+      "end": 36.4198,
+      "gap": 0.5599999999999999
+    },
+    {
+      "index": 7,
+      "key": "untangle",
+      "text": "My rival held the pole while I unwrapped the ribbon. The dancers lifted their flags, and our cart finally slipped through.",
+      "start": 36.9798,
+      "end": 41.8778,
+      "gap": 0.576
+    },
+    {
+      "index": 8,
+      "key": "garden",
+      "text": "Then a golden star fell from the cart and bounced into the community greenhouse. It landed beneath a giant flowerpot.",
+      "start": 42.4538,
+      "end": 47.4374,
+      "gap": 0.624
+    },
+    {
+      "index": 9,
+      "key": "garden_lift",
+      "text": "We lifted the pot together, but its bottom opened. A paper forecast said a huge rainstorm was coming before the parade!",
+      "start": 48.0614,
+      "end": 53.1302,
+      "gap": 0.608
+    },
+    {
+      "index": 10,
+      "key": "weather",
+      "text": "At the weather tower, we watched the wind indicator swing. Dark clouds were already rolling toward the festival square.",
+      "start": 53.7382,
+      "end": 58.585,
+      "gap": 0.608
+    },
+    {
+      "index": 11,
+      "key": "shelter",
+      "text": "I tried to grab a flying blue cover. My rival caught the other corner, and we stretched it across our cart.",
+      "start": 59.193,
+      "end": 63.5622,
+      "gap": 0.576
+    },
+    {
+      "index": 12,
+      "key": "rain_plaza",
+      "text": "We reached the square just as the rain fell. The fountain path flooded, and the judges' trophy slid toward the edge.",
+      "start": 64.1382,
+      "end": 68.7974,
+      "gap": 0.576
+    },
+    {
+      "index": 13,
+      "key": "catch_trophy",
+      "text": "I reached for the trophy, but my rival held my arm. Together we caught it before it reached the puddle.",
+      "start": 69.3734,
+      "end": 73.3158,
+      "gap": 0.624
+    },
+    {
+      "index": 14,
+      "key": "drain",
+      "text": "We pushed a big rolling planter away from the drain. Water rushed into the garden and the square slowly dried.",
+      "start": 73.9398,
+      "end": 78.5478,
+      "gap": 0.6
+    },
+    {
+      "index": 15,
+      "key": "festival",
+      "text": "The clock struck noon. Our cart rolled onto the festival stage, and I placed the golden star in its empty socket.",
+      "start": 79.1478,
+      "end": 83.7728,
+      "gap": 0.624
+    },
+    {
+      "index": 16,
+      "key": "medal",
+      "text": "The lights flickered on. The crowd cheered, and the judges held the trophy up, completely undamaged. We had changed tomorrow!",
+      "start": 84.3968,
+      "end": 89.3462,
+      "gap": 0.64
+    },
+    {
+      "index": 17,
+      "key": "return",
+      "text": "Back at the museum, the broken trophy had vanished. There was a shiny new one, with my rival's name engraved on it.",
+      "start": 89.9862,
+      "end": 94.7136,
+      "gap": 0.608
+    },
+    {
+      "index": 18,
+      "key": "twist",
+      "text": "I wasn't jealous anymore. He'd saved the trophy. Then he turned it around. My name was engraved on the other side!",
+      "start": 95.3216,
+      "end": 99.759,
+      "gap": 0.6
+    },
+    {
+      "index": 19,
+      "key": "together",
+      "text": "We laughed and held it together. The museum's next display changed again. This time, our cart had two drivers' seats.",
+      "start": 100.359,
+      "end": 105.1034,
+      "gap": 0.8480000000000001
+    }
+  ],
+  "neutralLines": [
+    {
+      "index": 0,
+      "key": "broken_future",
+      "text": "My trophy was already smashed, and the competition hadn't even started! The strange museum was showing me tomorrow's disaster.",
+      "start": 0.15,
+      "end": 7.1473,
+      "gap": 0.78
+    },
+    {
+      "index": 1,
+      "key": "museum_rule",
+      "text": "In our town, the Museum of Tomorrow displays one object from the next day. You can still change what happens.",
+      "start": 7.9273,
+      "end": 13.7087,
+      "gap": 0.62
+    },
+    {
+      "index": 2,
+      "key": "tiny_clue",
+      "text": "Under the cracked trophy, my rival spotted a tiny red wheel. It matched the newest invention in our school's parade.",
+      "start": 14.3287,
+      "end": 20.3447,
+      "gap": 0.8
+    },
+    {
+      "index": 3,
+      "key": "workshop",
+      "text": "We ran to the workshop. Our festival cart had three wheels, and the fourth one was rattling beside the workbench.",
+      "start": 21.1447,
+      "end": 26.7767,
+      "gap": 0.7
+    },
+    {
+      "index": 4,
+      "key": "fix_wheel",
+      "text": "I held the cart steady while my rival pushed the red wheel onto its axle. It clicked into place!",
+      "start": 27.4767,
+      "end": 32.426,
+      "gap": 0.75
+    },
+    {
+      "index": 5,
+      "key": "runaway",
+      "text": "But the cart rolled downhill. We grabbed both handles and pulled it back just before it reached the schoolyard.",
+      "start": 33.176,
+      "end": 38.4667,
+      "gap": 0.85
+    },
+    {
+      "index": 6,
+      "key": "schoolyard",
+      "text": "The school dancers' colorful ribbons were tangled across the path. The cart couldn't pass, and the music was about to start.",
+      "start": 39.3167,
+      "end": 45.5247,
+      "gap": 0.7
+    },
+    {
+      "index": 7,
+      "key": "untangle",
+      "text": "My rival held the pole while I unwrapped the ribbon. The dancers lifted their flags, and our cart finally slipped through.",
+      "start": 46.2247,
+      "end": 52.3473,
+      "gap": 0.72
+    },
+    {
+      "index": 8,
+      "key": "garden",
+      "text": "Then a golden star fell from the cart and bounced into the community greenhouse. It landed beneath a giant flowerpot.",
+      "start": 53.0673,
+      "end": 59.2967,
+      "gap": 0.78
+    },
+    {
+      "index": 9,
+      "key": "garden_lift",
+      "text": "We lifted the pot together, but its bottom opened. A paper forecast said a huge rainstorm was coming before the parade!",
+      "start": 60.0767,
+      "end": 66.4127,
+      "gap": 0.76
+    },
+    {
+      "index": 10,
+      "key": "weather",
+      "text": "At the weather tower, we watched the wind indicator swing. Dark clouds were already rolling toward the festival square.",
+      "start": 67.1727,
+      "end": 73.2313,
+      "gap": 0.76
+    },
+    {
+      "index": 11,
+      "key": "shelter",
+      "text": "I tried to grab a flying blue cover. My rival caught the other corner, and we stretched it across our cart.",
+      "start": 73.9913,
+      "end": 79.4527,
+      "gap": 0.72
+    },
+    {
+      "index": 12,
+      "key": "rain_plaza",
+      "text": "We reached the square just as the rain fell. The fountain path flooded, and the judges' trophy slid toward the edge.",
+      "start": 80.1727,
+      "end": 85.9967,
+      "gap": 0.72
+    },
+    {
+      "index": 13,
+      "key": "catch_trophy",
+      "text": "I reached for the trophy, but my rival held my arm. Together we caught it before it reached the puddle.",
+      "start": 86.7167,
+      "end": 91.6447,
+      "gap": 0.78
+    },
+    {
+      "index": 14,
+      "key": "drain",
+      "text": "We pushed a big rolling planter away from the drain. Water rushed into the garden and the square slowly dried.",
+      "start": 92.4247,
+      "end": 98.1847,
+      "gap": 0.75
+    },
+    {
+      "index": 15,
+      "key": "festival",
+      "text": "The clock struck noon. Our cart rolled onto the festival stage, and I placed the golden star in its empty socket.",
+      "start": 98.9347,
+      "end": 104.716,
+      "gap": 0.78
+    },
+    {
+      "index": 16,
+      "key": "medal",
+      "text": "The lights flickered on. The crowd cheered, and the judges held the trophy up, completely undamaged. We had changed tomorrow!",
+      "start": 105.496,
+      "end": 111.6827,
+      "gap": 0.8
+    },
+    {
+      "index": 17,
+      "key": "return",
+      "text": "Back at the museum, the broken trophy had vanished. There was a shiny new one, with my rival's name engraved on it.",
+      "start": 112.4827,
+      "end": 118.392,
+      "gap": 0.76
+    },
+    {
+      "index": 18,
+      "key": "twist",
+      "text": "I wasn't jealous anymore. He'd saved the trophy. Then he turned it around. My name was engraved on the other side!",
+      "start": 119.152,
+      "end": 124.6987,
+      "gap": 0.75
+    },
+    {
+      "index": 19,
+      "key": "together",
+      "text": "We laughed and held it together. The museum's next display changed again. This time, our cart had two drivers' seats.",
+      "start": 125.4487,
+      "end": 131.3793,
+      "gap": 1.06
+    }
+  ]
+}

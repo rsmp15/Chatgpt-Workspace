@@ -1,0 +1,339 @@
+{
+  "exported": 3187,
+  "fps": 30,
+  "maxNativeClockOffsetFrames": 1,
+  "exactMatches": 2639,
+  "meanAbsoluteFrames": 0.17194854094759962,
+  "nativeSegments": [
+    {
+      "label": "a",
+      "manifest": {
+        "schema_version": "1.0",
+        "recording_id": "EED9192F-832F-47D5-8CBE-9579387A384F",
+        "creation_timestamp_ms": 1798350914376,
+        "status": "completed",
+        "video": {
+          "file": "wob-3720000037.mp4",
+          "duration_seconds": 20.46,
+          "width": 720,
+          "height": 1280,
+          "codec": "h264",
+          "audio": true,
+          "encoded_frame_count": 616
+        },
+        "timing": {
+          "file": "pts.json",
+          "time_base": "1/90000",
+          "origin": "first_encoded_frame",
+          "game_clock_alignment": "not_configured"
+        },
+        "capture_health": {
+          "observed_capture_drops": 0,
+          "warnings": []
+        }
+      },
+      "firstClock": 0,
+      "lastClock": 600
+    },
+    {
+      "label": "b",
+      "manifest": {
+        "schema_version": "1.0",
+        "recording_id": "11429286-21BD-4EC2-860F-8DAB7228C859",
+        "creation_timestamp_ms": 1798350942294,
+        "status": "completed",
+        "video": {
+          "file": "wob-3720000038.mp4",
+          "duration_seconds": 20.695,
+          "width": 720,
+          "height": 1280,
+          "codec": "h264",
+          "audio": true,
+          "encoded_frame_count": 623
+        },
+        "timing": {
+          "file": "pts.json",
+          "time_base": "1/90000",
+          "origin": "first_encoded_frame",
+          "game_clock_alignment": "not_configured"
+        },
+        "capture_health": {
+          "observed_capture_drops": 0,
+          "warnings": []
+        }
+      },
+      "firstClock": 594,
+      "lastClock": 1200
+    },
+    {
+      "label": "c",
+      "manifest": {
+        "schema_version": "1.0",
+        "recording_id": "4E45FDE5-8749-4F1A-9355-BE622335C134",
+        "creation_timestamp_ms": 1798350970609,
+        "status": "completed",
+        "video": {
+          "file": "wob-3720000039.mp4",
+          "duration_seconds": 13.342,
+          "width": 720,
+          "height": 1280,
+          "codec": "h264",
+          "audio": true,
+          "encoded_frame_count": 400
+        },
+        "timing": {
+          "file": "pts.json",
+          "time_base": "1/90000",
+          "origin": "first_encoded_frame",
+          "game_clock_alignment": "not_configured"
+        },
+        "capture_health": {
+          "observed_capture_drops": 0,
+          "warnings": []
+        }
+      },
+      "firstClock": 1194,
+      "lastClock": 1590
+    },
+    {
+      "label": "d",
+      "manifest": {
+        "schema_version": "1.0",
+        "recording_id": "A0766C0F-8A26-41D0-A1D9-20B3C8C0A9B1",
+        "creation_timestamp_ms": 1798350998602,
+        "status": "completed",
+        "video": {
+          "file": "wob-3720000040.mp4",
+          "duration_seconds": 20.659,
+          "width": 720,
+          "height": 1280,
+          "codec": "h264",
+          "audio": true,
+          "encoded_frame_count": 621
+        },
+        "timing": {
+          "file": "pts.json",
+          "time_base": "1/90000",
+          "origin": "first_encoded_frame",
+          "game_clock_alignment": "not_configured"
+        },
+        "capture_health": {
+          "observed_capture_drops": 0,
+          "warnings": []
+        }
+      },
+      "firstClock": 1794,
+      "lastClock": 2400
+    },
+    {
+      "label": "e",
+      "manifest": {
+        "schema_version": "1.0",
+        "recording_id": "0E05586F-9CF3-46E9-A596-6A5101881023",
+        "creation_timestamp_ms": 1798351026619,
+        "status": "completed",
+        "video": {
+          "file": "wob-3720000041.mp4",
+          "duration_seconds": 20.784,
+          "width": 720,
+          "height": 1280,
+          "codec": "h264",
+          "audio": true,
+          "encoded_frame_count": 625
+        },
+        "timing": {
+          "file": "pts.json",
+          "time_base": "1/90000",
+          "origin": "first_encoded_frame",
+          "game_clock_alignment": "not_configured"
+        },
+        "capture_health": {
+          "observed_capture_drops": 0,
+          "warnings": []
+        }
+      },
+      "firstClock": 2394,
+      "lastClock": 3000
+    },
+    {
+      "label": "f",
+      "manifest": {
+        "schema_version": "1.0",
+        "recording_id": "02C3786F-EAD8-4736-8D96-F10D31F733EE",
+        "creation_timestamp_ms": 1798351055265,
+        "status": "completed",
+        "video": {
+          "file": "wob-3720000043.mp4",
+          "duration_seconds": 6.893,
+          "width": 720,
+          "height": 1280,
+          "codec": "h264",
+          "audio": true,
+          "encoded_frame_count": 209
+        },
+        "timing": {
+          "file": "pts.json",
+          "time_base": "1/90000",
+          "origin": "first_encoded_frame",
+          "game_clock_alignment": "not_configured"
+        },
+        "capture_health": {
+          "observed_capture_drops": 0,
+          "warnings": []
+        }
+      },
+      "firstClock": 2994,
+      "lastClock": 3187
+    },
+    {
+      "label": "g",
+      "manifest": {
+        "schema_version": "1.0",
+        "recording_id": "33F697CF-ED31-41AC-AC17-5C5D0F552D5D",
+        "creation_timestamp_ms": 1798351093780,
+        "status": "completed",
+        "video": {
+          "file": "wob-3720000044.mp4",
+          "duration_seconds": 7.63,
+          "width": 720,
+          "height": 1280,
+          "codec": "h264",
+          "audio": true,
+          "encoded_frame_count": 230
+        },
+        "timing": {
+          "file": "pts.json",
+          "time_base": "1/90000",
+          "origin": "first_encoded_frame",
+          "game_clock_alignment": "not_configured"
+        },
+        "capture_health": {
+          "observed_capture_drops": 0,
+          "warnings": []
+        }
+      },
+      "firstClock": 1584,
+      "lastClock": 1800
+    },
+    {
+      "label": "h",
+      "manifest": {
+        "schema_version": "1.0",
+        "recording_id": "73BFF548-E4CB-46AA-8438-1024AA408107",
+        "creation_timestamp_ms": 1798351349555,
+        "status": "completed",
+        "video": {
+          "file": "wob-11956000010.mp4",
+          "duration_seconds": 1.416,
+          "width": 720,
+          "height": 1280,
+          "codec": "h264",
+          "audio": true,
+          "encoded_frame_count": 44
+        },
+        "timing": {
+          "file": "pts.json",
+          "time_base": "1/90000",
+          "origin": "first_encoded_frame",
+          "game_clock_alignment": "not_configured"
+        },
+        "capture_health": {
+          "observed_capture_drops": 0,
+          "warnings": []
+        }
+      },
+      "firstClock": 569,
+      "lastClock": 598
+    },
+    {
+      "label": "i",
+      "manifest": {
+        "schema_version": "1.0",
+        "recording_id": "238C13F5-42FF-4CCC-9F18-21FEE1616FFE",
+        "creation_timestamp_ms": 1798351358946,
+        "status": "completed",
+        "video": {
+          "file": "wob-11956000011.mp4",
+          "duration_seconds": 2.099,
+          "width": 720,
+          "height": 1280,
+          "codec": "h264",
+          "audio": true,
+          "encoded_frame_count": 64
+        },
+        "timing": {
+          "file": "pts.json",
+          "time_base": "1/90000",
+          "origin": "first_encoded_frame",
+          "game_clock_alignment": "not_configured"
+        },
+        "capture_health": {
+          "observed_capture_drops": 0,
+          "warnings": []
+        }
+      },
+      "firstClock": 900,
+      "lastClock": 948
+    },
+    {
+      "label": "j",
+      "manifest": {
+        "schema_version": "1.0",
+        "recording_id": "B7413DF7-E67A-455E-AEFF-8D7997AB5C4B",
+        "creation_timestamp_ms": 1798351369387,
+        "status": "completed",
+        "video": {
+          "file": "wob-11956000012.mp4",
+          "duration_seconds": 6.657,
+          "width": 720,
+          "height": 1280,
+          "codec": "h264",
+          "audio": true,
+          "encoded_frame_count": 201
+        },
+        "timing": {
+          "file": "pts.json",
+          "time_base": "1/90000",
+          "origin": "first_encoded_frame",
+          "game_clock_alignment": "not_configured"
+        },
+        "capture_health": {
+          "observed_capture_drops": 0,
+          "warnings": []
+        }
+      },
+      "firstClock": 1339,
+      "lastClock": 1524
+    },
+    {
+      "label": "k",
+      "manifest": {
+        "schema_version": "1.0",
+        "recording_id": "79BEFFAC-F4D6-4275-BF8D-C5405EFB82A1",
+        "creation_timestamp_ms": 1798351383583,
+        "status": "completed",
+        "video": {
+          "file": "wob-11956000013.mp4",
+          "duration_seconds": 7.197,
+          "width": 720,
+          "height": 1280,
+          "codec": "h264",
+          "audio": true,
+          "encoded_frame_count": 217
+        },
+        "timing": {
+          "file": "pts.json",
+          "time_base": "1/90000",
+          "origin": "first_encoded_frame",
+          "game_clock_alignment": "not_configured"
+        },
+        "capture_health": {
+          "observed_capture_drops": 0,
+          "warnings": []
+        }
+      },
+      "firstClock": 2333,
+      "lastClock": 2537
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+[
+  {
+    "beat": 1,
+    "physicalPhase": 0.28,
+    "time": 1.759,
+    "name": "trophy exhibit shimmer",
+    "kind": "sweep"
+  },
+  {
+    "beat": 3,
+    "physicalPhase": 0.18,
+    "time": 12.385,
+    "name": "wheel rolls out",
+    "kind": "hit"
+  },
+  {
+    "beat": 3,
+    "physicalPhase": 0.73,
+    "time": 15.384,
+    "name": "wheel reaches floor",
+    "kind": "hit"
+  },
+  {
+    "beat": 4,
+    "physicalPhase": 0.38,
+    "time": 18.781,
+    "name": "workshop arrival",
+    "kind": "puff"
+  },
+  {
+    "beat": 5,
+    "physicalPhase": 0.29,
+    "time": 23.243,
+    "name": "wheel approaches axle",
+    "kind": "puff"
+  },
+  {
+    "beat": 5,
+    "physicalPhase": 0.72,
+    "time": 25.204,
+    "name": "axle clicks",
+    "kind": "hit"
+  },
+  {
+    "beat": 6,
+    "physicalPhase": 0.12,
+    "time": 27.07,
+    "name": "cart starts rolling",
+    "kind": "sweep"
+  },
+  {
+    "beat": 6,
+    "physicalPhase": 0.28,
+    "time": 27.856,
+    "name": "grab handles",
+    "kind": "hit"
+  },
+  {
+    "beat": 6,
+    "physicalPhase": 0.68,
+    "time": 29.821,
+    "name": "wheels stop",
+    "kind": "hit"
+  },
+  {
+    "beat": 7,
+    "physicalPhase": 0.25,
+    "time": 32.775,
+    "name": "ribbon flutters",
+    "kind": "puff"
+  },
+  {
+    "beat": 8,
+    "physicalPhase": 0.28,
+    "time": 38.453,
+    "name": "ribbon held",
+    "kind": "puff"
+  },
+  {
+    "beat": 8,
+    "physicalPhase": 0.76,
+    "time": 41.08,
+    "name": "free ribbon",
+    "kind": "sweep"
+  },
+  {
+    "beat": 9,
+    "physicalPhase": 0.13,
+    "time": 43.123,
+    "name": "star slips",
+    "kind": "hit"
+  },
+  {
+    "beat": 9,
+    "physicalPhase": 0.74,
+    "time": 46.543,
+    "name": "star lands",
+    "kind": "hit"
+  },
+  {
+    "beat": 10,
+    "physicalPhase": 0.22,
+    "time": 49.25,
+    "name": "pot lifted",
+    "kind": "hit"
+  },
+  {
+    "beat": 10,
+    "physicalPhase": 0.67,
+    "time": 51.805,
+    "name": "paper forecast unfolds",
+    "kind": "puff"
+  },
+  {
+    "beat": 11,
+    "physicalPhase": 0.25,
+    "time": 55.042,
+    "name": "wind rattles gauge",
+    "kind": "sweep"
+  },
+  {
+    "beat": 12,
+    "physicalPhase": 0.3,
+    "time": 60.617,
+    "name": "catch flying cover",
+    "kind": "puff"
+  },
+  {
+    "beat": 12,
+    "physicalPhase": 0.66,
+    "time": 62.397,
+    "name": "cover stretches",
+    "kind": "puff"
+  },
+  {
+    "beat": 13,
+    "physicalPhase": 0.1,
+    "time": 64.602,
+    "name": "rain begins",
+    "kind": "puff"
+  },
+  {
+    "beat": 13,
+    "physicalPhase": 0.55,
+    "time": 66.957,
+    "name": "trophy scrapes",
+    "kind": "sweep"
+  },
+  {
+    "beat": 14,
+    "physicalPhase": 0.33,
+    "time": 70.82,
+    "name": "two handed catch",
+    "kind": "hit"
+  },
+  {
+    "beat": 14,
+    "physicalPhase": 0.7,
+    "time": 72.51,
+    "name": "trophy safely raised",
+    "kind": "sweep"
+  },
+  {
+    "beat": 15,
+    "physicalPhase": 0.23,
+    "time": 75.078,
+    "name": "planter slides",
+    "kind": "sweep"
+  },
+  {
+    "beat": 15,
+    "physicalPhase": 0.55,
+    "time": 76.744,
+    "name": "water drains",
+    "kind": "puff"
+  },
+  {
+    "beat": 16,
+    "physicalPhase": 0.14,
+    "time": 79.823,
+    "name": "cart arrives",
+    "kind": "hit"
+  },
+  {
+    "beat": 16,
+    "physicalPhase": 0.62,
+    "time": 82.342,
+    "name": "star approaching",
+    "kind": "puff"
+  },
+  {
+    "beat": 16,
+    "physicalPhase": 0.89,
+    "time": 83.76,
+    "name": "star clicks into socket",
+    "kind": "hit"
+  },
+  {
+    "beat": 17,
+    "physicalPhase": 0.37,
+    "time": 86.405,
+    "name": "trophy rises",
+    "kind": "sweep"
+  },
+  {
+    "beat": 17,
+    "physicalPhase": 0.7,
+    "time": 88.249,
+    "name": "festival light payoff",
+    "kind": "hit"
+  },
+  {
+    "beat": 18,
+    "physicalPhase": 0.42,
+    "time": 92.167,
+    "name": "museum shimmer",
+    "kind": "sweep"
+  },
+  {
+    "beat": 19,
+    "physicalPhase": 0.61,
+    "time": 98.335,
+    "name": "name revealed",
+    "kind": "sweep"
+  },
+  {
+    "beat": 20,
+    "physicalPhase": 0.15,
+    "time": 101.189,
+    "name": "two hands hold trophy",
+    "kind": "hit"
+  }
+]

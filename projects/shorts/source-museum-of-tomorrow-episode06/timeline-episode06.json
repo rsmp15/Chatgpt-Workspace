@@ -1,0 +1,959 @@
+{
+  "duration": 106.23333333333333,
+  "beats": [
+    {
+      "a": 0,
+      "b": 6.282,
+      "key": "broken_future",
+      "text": "My trophy was already smashed, and the competition hadn't even started! The strange museum was showing me tomorrow's disaster."
+    },
+    {
+      "a": 6.282,
+      "b": 11.403,
+      "key": "museum_rule",
+      "text": "In our town, the Museum of Tomorrow displays one object from the next day. You can still change what happens."
+    },
+    {
+      "a": 11.403,
+      "b": 16.856,
+      "key": "tiny_clue",
+      "text": "Under the cracked trophy, my rival spotted a tiny red wheel. It matched the newest invention in our school's parade."
+    },
+    {
+      "a": 16.856,
+      "b": 21.921,
+      "key": "workshop",
+      "text": "We ran to the workshop. Our festival cart had three wheels, and the fourth one was rattling beside the workbench."
+    },
+    {
+      "a": 21.921,
+      "b": 26.481,
+      "key": "fix_wheel",
+      "text": "I held the cart steady while my rival pushed the red wheel onto its axle. It clicked into place!"
+    },
+    {
+      "a": 26.481,
+      "b": 31.393,
+      "key": "runaway",
+      "text": "But the cart rolled downhill. We grabbed both handles and pulled it back just before it reached the schoolyard."
+    },
+    {
+      "a": 31.393,
+      "b": 36.92,
+      "key": "schoolyard",
+      "text": "The school dancers' colorful ribbons were tangled across the path. The cart couldn't pass, and the music was about to start."
+    },
+    {
+      "a": 36.92,
+      "b": 42.394,
+      "key": "untangle",
+      "text": "My rival held the pole while I unwrapped the ribbon. The dancers lifted their flags, and our cart finally slipped through."
+    },
+    {
+      "a": 42.394,
+      "b": 48.001,
+      "key": "garden",
+      "text": "Then a golden star fell from the cart and bounced into the community greenhouse. It landed beneath a giant flowerpot."
+    },
+    {
+      "a": 48.001,
+      "b": 53.678,
+      "key": "garden_lift",
+      "text": "We lifted the pot together, but its bottom opened. A paper forecast said a huge rainstorm was coming before the parade!"
+    },
+    {
+      "a": 53.678,
+      "b": 59.133,
+      "key": "weather",
+      "text": "At the weather tower, we watched the wind indicator swing. Dark clouds were already rolling toward the festival square."
+    },
+    {
+      "a": 59.133,
+      "b": 64.078,
+      "key": "shelter",
+      "text": "I tried to grab a flying blue cover. My rival caught the other corner, and we stretched it across our cart."
+    },
+    {
+      "a": 64.078,
+      "b": 69.313,
+      "key": "rain_plaza",
+      "text": "We reached the square just as the rain fell. The fountain path flooded, and the judges' trophy slid toward the edge."
+    },
+    {
+      "a": 69.313,
+      "b": 73.88,
+      "key": "catch_trophy",
+      "text": "I reached for the trophy, but my rival held my arm. Together we caught it before it reached the puddle."
+    },
+    {
+      "a": 73.88,
+      "b": 79.088,
+      "key": "drain",
+      "text": "We pushed a big rolling planter away from the drain. Water rushed into the garden and the square slowly dried."
+    },
+    {
+      "a": 79.088,
+      "b": 84.337,
+      "key": "festival",
+      "text": "The clock struck noon. Our cart rolled onto the festival stage, and I placed the golden star in its empty socket."
+    },
+    {
+      "a": 84.337,
+      "b": 89.926,
+      "key": "medal",
+      "text": "The lights flickered on. The crowd cheered, and the judges held the trophy up, completely undamaged. We had changed tomorrow!"
+    },
+    {
+      "a": 89.926,
+      "b": 95.262,
+      "key": "return",
+      "text": "Back at the museum, the broken trophy had vanished. There was a shiny new one, with my rival's name engraved on it."
+    },
+    {
+      "a": 95.262,
+      "b": 100.299,
+      "key": "twist",
+      "text": "I wasn't jealous anymore. He'd saved the trophy. Then he turned it around. My name was engraved on the other side!"
+    },
+    {
+      "a": 100.299,
+      "b": 106.233,
+      "key": "together",
+      "text": "We laughed and held it together. The museum's next display changed again. This time, our cart had two drivers' seats."
+    }
+  ],
+  "shots": [
+    {
+      "name": "01-01-widefront",
+      "mode": "widefront",
+      "a": 0,
+      "b": 0.96,
+      "beat": 1,
+      "anchor": "my trophy"
+    },
+    {
+      "name": "01-02-prop",
+      "mode": "prop",
+      "a": 0.96,
+      "b": 1.68,
+      "beat": 1,
+      "anchor": "smashed"
+    },
+    {
+      "name": "01-03-lead",
+      "mode": "lead",
+      "a": 1.68,
+      "b": 3.72,
+      "beat": 1,
+      "anchor": "competition"
+    },
+    {
+      "name": "01-04-rival",
+      "mode": "rival",
+      "a": 3.72,
+      "b": 4.64,
+      "beat": 1,
+      "anchor": "strange museum"
+    },
+    {
+      "name": "01-05-sign",
+      "mode": "sign",
+      "a": 4.64,
+      "b": 6.282,
+      "beat": 1,
+      "anchor": "tomorrow"
+    },
+    {
+      "name": "02-01-establish",
+      "mode": "establish",
+      "a": 6.282,
+      "b": 6.9,
+      "beat": 2,
+      "anchor": "in our town"
+    },
+    {
+      "name": "02-02-sign",
+      "mode": "sign",
+      "a": 6.9,
+      "b": 7.52,
+      "beat": 2,
+      "anchor": "museum"
+    },
+    {
+      "name": "02-03-prop",
+      "mode": "prop",
+      "a": 7.52,
+      "b": 10.02,
+      "beat": 2,
+      "anchor": "displays"
+    },
+    {
+      "name": "02-04-contact",
+      "mode": "contact",
+      "a": 10.02,
+      "b": 10.45,
+      "beat": 2,
+      "anchor": "change"
+    },
+    {
+      "name": "02-05-front",
+      "mode": "front",
+      "a": 10.45,
+      "b": 11.403,
+      "beat": 2,
+      "anchor": "happens"
+    },
+    {
+      "name": "03-01-prop",
+      "mode": "prop",
+      "a": 11.403,
+      "b": 12.42,
+      "beat": 3,
+      "anchor": "cracked trophy"
+    },
+    {
+      "name": "03-02-rival",
+      "mode": "rival",
+      "a": 12.42,
+      "b": 13.58,
+      "beat": 3,
+      "anchor": "rival"
+    },
+    {
+      "name": "03-03-hands",
+      "mode": "hands",
+      "a": 13.58,
+      "b": 14.32,
+      "beat": 3,
+      "anchor": "red wheel"
+    },
+    {
+      "name": "03-04-low",
+      "mode": "low",
+      "a": 14.32,
+      "b": 15.82,
+      "beat": 3,
+      "anchor": "matched"
+    },
+    {
+      "name": "03-05-front",
+      "mode": "front",
+      "a": 15.82,
+      "b": 16.856,
+      "beat": 3,
+      "anchor": "parade"
+    },
+    {
+      "name": "04-01-establish",
+      "mode": "establish",
+      "a": 16.856,
+      "b": 17.869,
+      "beat": 4,
+      "anchor": "workshop"
+    },
+    {
+      "name": "04-02-track",
+      "mode": "track",
+      "a": 17.869,
+      "b": 18.56,
+      "beat": 4,
+      "anchor": "ran"
+    },
+    {
+      "name": "04-03-prop",
+      "mode": "prop",
+      "a": 18.56,
+      "b": 19.2,
+      "beat": 4,
+      "anchor": "festival cart"
+    },
+    {
+      "name": "04-04-low",
+      "mode": "low",
+      "a": 19.2,
+      "b": 19.72,
+      "beat": 4,
+      "anchor": "three wheels"
+    },
+    {
+      "name": "04-05-hands",
+      "mode": "hands",
+      "a": 19.72,
+      "b": 21.921,
+      "beat": 4,
+      "anchor": "fourth"
+    },
+    {
+      "name": "05-01-side",
+      "mode": "side",
+      "a": 21.921,
+      "b": 22.48,
+      "beat": 5,
+      "anchor": "held"
+    },
+    {
+      "name": "05-02-contact",
+      "mode": "contact",
+      "a": 22.48,
+      "b": 23.32,
+      "beat": 5,
+      "anchor": "steady"
+    },
+    {
+      "name": "05-03-hands",
+      "mode": "hands",
+      "a": 23.32,
+      "b": 24.42,
+      "beat": 5,
+      "anchor": "pushed"
+    },
+    {
+      "name": "05-04-prop",
+      "mode": "prop",
+      "a": 24.42,
+      "b": 25.12,
+      "beat": 5,
+      "anchor": "axle"
+    },
+    {
+      "name": "05-05-rival",
+      "mode": "rival",
+      "a": 25.12,
+      "b": 26.481,
+      "beat": 5,
+      "anchor": "clicked"
+    },
+    {
+      "name": "06-01-widefront",
+      "mode": "widefront",
+      "a": 26.481,
+      "b": 27.1,
+      "beat": 6,
+      "anchor": "cart rolled"
+    },
+    {
+      "name": "06-02-low",
+      "mode": "low",
+      "a": 27.1,
+      "b": 28.0,
+      "beat": 6,
+      "anchor": "downhill"
+    },
+    {
+      "name": "06-03-contact",
+      "mode": "contact",
+      "a": 28.0,
+      "b": 28.46,
+      "beat": 6,
+      "anchor": "grabbed"
+    },
+    {
+      "name": "06-04-side",
+      "mode": "side",
+      "a": 28.46,
+      "b": 28.94,
+      "beat": 6,
+      "anchor": "handles"
+    },
+    {
+      "name": "06-05-track",
+      "mode": "track",
+      "a": 28.94,
+      "b": 30.22,
+      "beat": 6,
+      "anchor": "pulled"
+    },
+    {
+      "name": "06-06-front",
+      "mode": "front",
+      "a": 30.22,
+      "b": 31.393,
+      "beat": 6,
+      "anchor": "schoolyard"
+    },
+    {
+      "name": "07-01-establish",
+      "mode": "establish",
+      "a": 31.393,
+      "b": 32.44,
+      "beat": 7,
+      "anchor": "school dancers"
+    },
+    {
+      "name": "07-02-prop",
+      "mode": "prop",
+      "a": 32.44,
+      "b": 32.98,
+      "beat": 7,
+      "anchor": "ribbons"
+    },
+    {
+      "name": "07-03-high",
+      "mode": "high",
+      "a": 32.98,
+      "b": 34.58,
+      "beat": 7,
+      "anchor": "tangled"
+    },
+    {
+      "name": "07-04-rival",
+      "mode": "rival",
+      "a": 34.58,
+      "b": 35.42,
+      "beat": 7,
+      "anchor": "couldn"
+    },
+    {
+      "name": "07-05-side",
+      "mode": "side",
+      "a": 35.42,
+      "b": 36.92,
+      "beat": 7,
+      "anchor": "music"
+    },
+    {
+      "name": "08-01-side",
+      "mode": "side",
+      "a": 36.92,
+      "b": 37.74,
+      "beat": 8,
+      "anchor": "rival held"
+    },
+    {
+      "name": "08-02-contact",
+      "mode": "contact",
+      "a": 37.74,
+      "b": 38.2,
+      "beat": 8,
+      "anchor": "pole"
+    },
+    {
+      "name": "08-03-hands",
+      "mode": "hands",
+      "a": 38.2,
+      "b": 38.64,
+      "beat": 8,
+      "anchor": "unwrapped"
+    },
+    {
+      "name": "08-04-prop",
+      "mode": "prop",
+      "a": 38.64,
+      "b": 39.6,
+      "beat": 8,
+      "anchor": "ribbon"
+    },
+    {
+      "name": "08-05-track",
+      "mode": "track",
+      "a": 39.6,
+      "b": 41.44,
+      "beat": 8,
+      "anchor": "lifted"
+    },
+    {
+      "name": "08-06-front",
+      "mode": "front",
+      "a": 41.44,
+      "b": 42.394,
+      "beat": 8,
+      "anchor": "through"
+    },
+    {
+      "name": "09-01-establish",
+      "mode": "establish",
+      "a": 42.394,
+      "b": 43.14,
+      "beat": 9,
+      "anchor": "golden star"
+    },
+    {
+      "name": "09-02-prop",
+      "mode": "prop",
+      "a": 43.14,
+      "b": 44.06,
+      "beat": 9,
+      "anchor": "fell"
+    },
+    {
+      "name": "09-03-low",
+      "mode": "low",
+      "a": 44.06,
+      "b": 44.84,
+      "beat": 9,
+      "anchor": "bounced"
+    },
+    {
+      "name": "09-04-track",
+      "mode": "track",
+      "a": 44.84,
+      "b": 46.76,
+      "beat": 9,
+      "anchor": "greenhouse"
+    },
+    {
+      "name": "09-05-hands",
+      "mode": "hands",
+      "a": 46.76,
+      "b": 48.001,
+      "beat": 9,
+      "anchor": "flowerpot"
+    },
+    {
+      "name": "10-01-side",
+      "mode": "side",
+      "a": 48.001,
+      "b": 48.6,
+      "beat": 10,
+      "anchor": "lifted"
+    },
+    {
+      "name": "10-02-contact",
+      "mode": "contact",
+      "a": 48.6,
+      "b": 49.24,
+      "beat": 10,
+      "anchor": "together"
+    },
+    {
+      "name": "10-03-low",
+      "mode": "low",
+      "a": 49.24,
+      "b": 50.58,
+      "beat": 10,
+      "anchor": "bottom"
+    },
+    {
+      "name": "10-04-prop",
+      "mode": "prop",
+      "a": 50.58,
+      "b": 51.46,
+      "beat": 10,
+      "anchor": "forecast"
+    },
+    {
+      "name": "10-05-rival",
+      "mode": "rival",
+      "a": 51.46,
+      "b": 53.678,
+      "beat": 10,
+      "anchor": "rainstorm"
+    },
+    {
+      "name": "11-01-establish",
+      "mode": "establish",
+      "a": 53.678,
+      "b": 55.04,
+      "beat": 11,
+      "anchor": "weather tower"
+    },
+    {
+      "name": "11-02-prop",
+      "mode": "prop",
+      "a": 55.04,
+      "b": 55.86,
+      "beat": 11,
+      "anchor": "indicator"
+    },
+    {
+      "name": "11-03-high",
+      "mode": "high",
+      "a": 55.86,
+      "b": 56.4,
+      "beat": 11,
+      "anchor": "swing"
+    },
+    {
+      "name": "11-04-lead",
+      "mode": "lead",
+      "a": 56.4,
+      "b": 58.04,
+      "beat": 11,
+      "anchor": "dark clouds"
+    },
+    {
+      "name": "11-05-sign",
+      "mode": "sign",
+      "a": 58.04,
+      "b": 59.133,
+      "beat": 11,
+      "anchor": "festival square"
+    },
+    {
+      "name": "12-01-widefront",
+      "mode": "widefront",
+      "a": 59.133,
+      "b": 59.9,
+      "beat": 12,
+      "anchor": "tried"
+    },
+    {
+      "name": "12-02-prop",
+      "mode": "prop",
+      "a": 59.9,
+      "b": 61.34,
+      "beat": 12,
+      "anchor": "flying blue"
+    },
+    {
+      "name": "12-03-contact",
+      "mode": "contact",
+      "a": 61.34,
+      "b": 61.9,
+      "beat": 12,
+      "anchor": "caught"
+    },
+    {
+      "name": "12-04-hands",
+      "mode": "hands",
+      "a": 61.9,
+      "b": 62.44,
+      "beat": 12,
+      "anchor": "corner"
+    },
+    {
+      "name": "12-05-high",
+      "mode": "high",
+      "a": 62.44,
+      "b": 63.18,
+      "beat": 12,
+      "anchor": "stretched"
+    },
+    {
+      "name": "12-06-rival",
+      "mode": "rival",
+      "a": 63.18,
+      "b": 64.078,
+      "beat": 12,
+      "anchor": "cart"
+    },
+    {
+      "name": "13-01-establish",
+      "mode": "establish",
+      "a": 64.078,
+      "b": 65.18,
+      "beat": 13,
+      "anchor": "square"
+    },
+    {
+      "name": "13-02-widefront",
+      "mode": "widefront",
+      "a": 65.18,
+      "b": 66.64,
+      "beat": 13,
+      "anchor": "rain"
+    },
+    {
+      "name": "13-03-high",
+      "mode": "high",
+      "a": 66.64,
+      "b": 67.4,
+      "beat": 13,
+      "anchor": "flooded"
+    },
+    {
+      "name": "13-04-prop",
+      "mode": "prop",
+      "a": 67.4,
+      "b": 68.46,
+      "beat": 13,
+      "anchor": "trophy"
+    },
+    {
+      "name": "13-05-low",
+      "mode": "low",
+      "a": 68.46,
+      "b": 69.313,
+      "beat": 13,
+      "anchor": "edge"
+    },
+    {
+      "name": "14-01-side",
+      "mode": "side",
+      "a": 69.313,
+      "b": 70.74,
+      "beat": 14,
+      "anchor": "reached"
+    },
+    {
+      "name": "14-02-contact",
+      "mode": "contact",
+      "a": 70.74,
+      "b": 71.17,
+      "beat": 14,
+      "anchor": "held"
+    },
+    {
+      "name": "14-03-hands",
+      "mode": "hands",
+      "a": 71.17,
+      "b": 72.1,
+      "beat": 14,
+      "anchor": "arm"
+    },
+    {
+      "name": "14-04-prop",
+      "mode": "prop",
+      "a": 72.1,
+      "b": 72.96,
+      "beat": 14,
+      "anchor": "caught"
+    },
+    {
+      "name": "14-05-rival",
+      "mode": "rival",
+      "a": 72.96,
+      "b": 73.88,
+      "beat": 14,
+      "anchor": "puddle"
+    },
+    {
+      "name": "15-01-widefront",
+      "mode": "widefront",
+      "a": 73.88,
+      "b": 74.86,
+      "beat": 15,
+      "anchor": "pushed"
+    },
+    {
+      "name": "15-02-side",
+      "mode": "side",
+      "a": 74.86,
+      "b": 75.6,
+      "beat": 15,
+      "anchor": "planter"
+    },
+    {
+      "name": "15-03-hands",
+      "mode": "hands",
+      "a": 75.6,
+      "b": 76.52,
+      "beat": 15,
+      "anchor": "drain"
+    },
+    {
+      "name": "15-04-high",
+      "mode": "high",
+      "a": 76.52,
+      "b": 78.0,
+      "beat": 15,
+      "anchor": "water rushed"
+    },
+    {
+      "name": "15-05-prop",
+      "mode": "prop",
+      "a": 78.0,
+      "b": 79.088,
+      "beat": 15,
+      "anchor": "dried"
+    },
+    {
+      "name": "16-01-establish",
+      "mode": "establish",
+      "a": 79.088,
+      "b": 80.4,
+      "beat": 16,
+      "anchor": "clock"
+    },
+    {
+      "name": "16-02-track",
+      "mode": "track",
+      "a": 80.4,
+      "b": 81.1,
+      "beat": 16,
+      "anchor": "cart rolled"
+    },
+    {
+      "name": "16-03-widefront",
+      "mode": "widefront",
+      "a": 81.1,
+      "b": 82.3,
+      "beat": 16,
+      "anchor": "festival stage"
+    },
+    {
+      "name": "16-04-hands",
+      "mode": "hands",
+      "a": 82.3,
+      "b": 83.26,
+      "beat": 16,
+      "anchor": "golden star"
+    },
+    {
+      "name": "16-05-prop",
+      "mode": "prop",
+      "a": 83.26,
+      "b": 83.69,
+      "beat": 16,
+      "anchor": "socket"
+    },
+    {
+      "name": "16-06-rival",
+      "mode": "rival",
+      "a": 83.69,
+      "b": 84.337,
+      "beat": 16,
+      "anchor": "socket"
+    },
+    {
+      "name": "17-01-widefront",
+      "mode": "widefront",
+      "a": 84.337,
+      "b": 85.455,
+      "beat": 17,
+      "anchor": "lights"
+    },
+    {
+      "name": "17-02-prop",
+      "mode": "prop",
+      "a": 85.455,
+      "b": 86.72,
+      "beat": 17,
+      "anchor": "flickered"
+    },
+    {
+      "name": "17-03-contact",
+      "mode": "contact",
+      "a": 86.72,
+      "b": 87.44,
+      "beat": 17,
+      "anchor": "trophy"
+    },
+    {
+      "name": "17-04-lead",
+      "mode": "lead",
+      "a": 87.44,
+      "b": 88.74,
+      "beat": 17,
+      "anchor": "undamaged"
+    },
+    {
+      "name": "17-05-rival",
+      "mode": "rival",
+      "a": 88.74,
+      "b": 89.926,
+      "beat": 17,
+      "anchor": "tomorrow"
+    },
+    {
+      "name": "18-01-establish",
+      "mode": "establish",
+      "a": 89.926,
+      "b": 91.28,
+      "beat": 18,
+      "anchor": "museum"
+    },
+    {
+      "name": "18-02-prop",
+      "mode": "prop",
+      "a": 91.28,
+      "b": 92.54,
+      "beat": 18,
+      "anchor": "vanished"
+    },
+    {
+      "name": "18-03-widefront",
+      "mode": "widefront",
+      "a": 92.54,
+      "b": 93.66,
+      "beat": 18,
+      "anchor": "shiny"
+    },
+    {
+      "name": "18-04-hands",
+      "mode": "hands",
+      "a": 93.66,
+      "b": 94.195,
+      "beat": 18,
+      "anchor": "name"
+    },
+    {
+      "name": "18-05-rival",
+      "mode": "rival",
+      "a": 94.195,
+      "b": 95.262,
+      "beat": 18,
+      "anchor": "engraved"
+    },
+    {
+      "name": "19-01-front",
+      "mode": "front",
+      "a": 95.262,
+      "b": 96.48,
+      "beat": 19,
+      "anchor": "jealous"
+    },
+    {
+      "name": "19-02-rival",
+      "mode": "rival",
+      "a": 96.48,
+      "b": 97.38,
+      "beat": 19,
+      "anchor": "saved"
+    },
+    {
+      "name": "19-03-contact",
+      "mode": "contact",
+      "a": 97.38,
+      "b": 98.284,
+      "beat": 19,
+      "anchor": "turned"
+    },
+    {
+      "name": "19-04-prop",
+      "mode": "prop",
+      "a": 98.284,
+      "b": 99.292,
+      "beat": 19,
+      "anchor": "around"
+    },
+    {
+      "name": "19-05-lead",
+      "mode": "lead",
+      "a": 99.292,
+      "b": 100.299,
+      "beat": 19,
+      "anchor": "my name"
+    },
+    {
+      "name": "20-01-side",
+      "mode": "side",
+      "a": 100.299,
+      "b": 101.06,
+      "beat": 20,
+      "anchor": "laughed"
+    },
+    {
+      "name": "20-02-contact",
+      "mode": "contact",
+      "a": 101.06,
+      "b": 102.18,
+      "beat": 20,
+      "anchor": "together"
+    },
+    {
+      "name": "20-03-prop",
+      "mode": "prop",
+      "a": 102.18,
+      "b": 103.82,
+      "beat": 20,
+      "anchor": "display"
+    },
+    {
+      "name": "20-04-establish",
+      "mode": "establish",
+      "a": 103.82,
+      "b": 104.36,
+      "beat": 20,
+      "anchor": "cart"
+    },
+    {
+      "name": "20-05-cart",
+      "mode": "cart",
+      "a": 104.36,
+      "b": 106.233,
+      "beat": 20,
+      "anchor": "two drivers"
+    }
+  ]
+}
