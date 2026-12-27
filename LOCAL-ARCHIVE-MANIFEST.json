@@ -1,5 +1,141 @@
 [
   {
+    "name": "Bubbles-Approved-Narration-Production-Checkpoint.zip",
+    "bytes": 21976127,
+    "sha256": "3af926714c398833600a3d84e0f787477220ce8add316a3a2c37f919bab73e1e",
+    "check": true
+  },
+  {
+    "name": "Bubbles-Midnight-Engine-Source-Code.zip",
+    "bytes": 840925,
+    "sha256": "7de28bec9d7115be06685827da9f31e9ae582a4b4486ea9f37c555af3c3c2fab",
+    "check": true
+  },
+  {
+    "name": "Every-Door-Cinematic-Production-Source.zip",
+    "bytes": 3471811,
+    "sha256": "840437dde2ddfc8e3b6b17e6c0c541d6d812c2bce45ea5a763808e72e13bccfe",
+    "check": true
+  },
+  {
+    "name": "Selene-RC3-no-spend-QA-evidence.zip",
+    "bytes": 575231,
+    "sha256": "55fce852b83a4bdbec824be18a95bdb6ac7613091fe189c7b81bf2d4924bf4a4",
+    "check": true
+  },
+  {
+    "name": "QA-report.json",
+    "bytes": 1365,
+    "sha256": "e53bdb74cb7d34abf73f9352af4fd413c05620a2952ba6dcc58906c65ab2789d",
+    "check": true
+  },
+  {
+    "name": "Every-Door-Leads-Somewhere-Cinematic.mp4",
+    "bytes": 54531243,
+    "sha256": "c70a5cc00b942ca1edc61f425e9b3614f2ace7579c8d44a27bd910936be8894f",
+    "check": true,
+    "video_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 720,
+          "height": 1280
+        }
+      ],
+      "format": {
+        "duration": "138.333333"
+      }
+    }
+  },
+  {
+    "name": "Bubbles-Midnight-Engine-Final.mp4",
+    "bytes": 78901738,
+    "sha256": "2e701a6d661c5b0f327073264977160e3451a482ab70e87e8bf5e4d79b9c1404",
+    "check": true,
+    "video_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920
+        }
+      ],
+      "format": {
+        "duration": "99.800000"
+      }
+    }
+  },
+  {
+    "name": "The-Boy-Who-Could-Wake-Stone-Final.mp4",
+    "bytes": 53920003,
+    "sha256": "ceabce61185da6fce461ae0032dd6310e4e5b2015a5878d3f91e6015d15921d7",
+    "check": true,
+    "video_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 720,
+          "height": 1280,
+          "side_data_list": [
+            {}
+          ]
+        }
+      ],
+      "format": {
+        "duration": "91.791667"
+      }
+    }
+  },
+  {
+    "name": "The-Remote-V4-Principal.mp4",
+    "bytes": 30831945,
+    "sha256": "26c20149ba203b0e5b16e99f30d8bdfc288782577353b3bbec54030c02516281",
+    "check": true,
+    "video_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 720,
+          "height": 1280
+        }
+      ],
+      "format": {
+        "duration": "83.500000"
+      }
+    }
+  },
+  {
+    "name": "Three-Impossible-Gadgets-V2.mp4",
+    "bytes": 52825882,
+    "sha256": "b7225ba332ef7c73a3ec36192cf98edea64437a4024bc2a8bed9c4a197a3325f",
+    "check": true,
+    "video_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 720,
+          "height": 1280,
+          "side_data_list": [
+            {}
+          ]
+        }
+      ],
+      "format": {
+        "duration": "120.000000"
+      }
+    }
+  },
+  {
     "name": "Stone-Guardian-Editable-Production.zip",
     "bytes": 47439015,
     "sha256": "549f29026f81ecb22905a47605d93d0d054d157fcfcd4f6d7841ea91ef6cd633",

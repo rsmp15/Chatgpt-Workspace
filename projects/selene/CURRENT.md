@@ -12,3 +12,5 @@ Recovery: clone Rafael into a new directory (authorize independent access); chec
 
 ## Launch prompts
 Four lane-specific copy/paste briefs: [FOUR-WORKSTREAMS.md](FOUR-WORKSTREAMS.md). Use isolated new worktrees from exact RC3, each has scoped ownership. All provider spends, live publishing, deployments and credentials require separate authorization. No duplicate writers. Current owner priority is Shorts; this handover is preservation, not a request to restart Selene.
+
+The exact delivered Selene-RC3-no-spend-QA-evidence.zip was recovered to the owner's D: continuity archive, CRC-tested, alongside the recovery notes; see [local archive](../../LOCAL-ARCHIVE.md).
