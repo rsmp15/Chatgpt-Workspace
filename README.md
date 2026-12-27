@@ -4,7 +4,7 @@ Private, owner-authorized continuity repository for Ritesh's projects. This is a
 ## Start here
 - [PROJECTS.md](PROJECTS.md) - current project map.
 - [Original Shorts](projects/shorts/CURRENT.md) - PRIMARY ACTIVE project; V5 native baseline, production plan, original story register, selected editable sources.
-- [Selene RC3](projects/selene/CURRENT.md) - verified exact-tree recovery patch and [four workstream prompts](projects/selene/FOUR-WORKSTREAMS.md); staging not released.
+- [Selene RC5](projects/selene/CURRENT.md) - integrated recovery candidate, separate RC4 rollback and outstanding offline QA; staging not released.
 - [Film City](projects/film-city/CURRENT.md) - Three.js local scene toolkit handover and selected source snapshot.
 - [WORKFLOW.md](WORKFLOW.md) - how to maintain this backup.
 - Other historic projects remain mapped below.
