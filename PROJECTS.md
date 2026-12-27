@@ -5,7 +5,7 @@ Dated, portable index. Read the latest handover and verify the actual repo/envir
 | Project | Repository / location | Current state | Next step |
 |---|---|---|---|
 | Original Shorts | Native Roblox Studio, local Windows | ACTIVE PRIMARY: Gravity Umbrella V5 complete; exact recurring Dummy, native acting, articulated robin. Episodes 2, 3 and 4 delivered; Episode 5 The Door for Two planned, next up. | [Current handover](projects/shorts/CURRENT.md), [workflow](projects/shorts/CHANNEL-PRODUCTION.md), [story register](projects/shorts/STORY-REGISTER.md). |
-| Selene | [rsmp15/Rafael](https://github.com/rsmp15/Rafael) | RC3 d8aba599 clean; 776 app, 179 release, 22 worker checks and 118 browser checkpoints; not deployed. | [Verified RC3 recovery](projects/selene/CURRENT.md) and [four workstream briefs](projects/selene/FOUR-WORKSTREAMS.md). |
+| Selene | [rsmp15/Rafael](https://github.com/rsmp15/Rafael) | RC5 258a6f9 recovery saved after all six specialist commits merged; full QA incomplete, credits stopped, not deployed. | [RC5 recovery and remaining checks](projects/selene/CURRENT.md). |
 | Film City V3 | Local Windows Three.js project | Original source preserved, selected snapshot, R2 partial verification. | [Current handover](projects/film-city/CURRENT.md). |
 | Guru Mandap | Local client video edit | V5 delivered, song synced. | [Handover](projects/client-reel/HANDOVER.md). |
 | TypeScript bank | 2 delivered PDFs | Complete, 3480 questions. | [Handover](projects/typescript-bank/HANDOVER.md). |
